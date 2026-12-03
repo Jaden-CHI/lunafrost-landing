@@ -35,8 +35,12 @@ export const metadata: Metadata = {
   },
   description: "AI 트렌드, 앱 개발, 콘텐츠 전략을 탐구하는 Moonyth의 공간입니다.",
   icons: {
-    icon: "/favicon.png",
-    apple: "/favicon.png",
+    icon: [
+      { url: "/brand/lunafrost-favicon-32.png", type: "image/png", sizes: "32x32" },
+      { url: "/brand/lunafrost-favicon-48.png", type: "image/png", sizes: "48x48" },
+      { url: "/favicon.png?v=lunafrost-color-20261203", type: "image/png", sizes: "512x512" },
+    ],
+    apple: { url: "/brand/lunafrost-apple-touch-icon.png", sizes: "180x180", type: "image/png" },
   },
   openGraph: {
     type: "website",
