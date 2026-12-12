@@ -36,6 +36,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     },
     {
+      url: "https://moonyth.app/tools/moageul",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: "https://moonyth.app/apps",
       lastModified: new Date(),
       changeFrequency: "weekly",

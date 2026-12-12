@@ -13,10 +13,24 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: "/tools/moageul",
+        destination: "/tools/moageul/index.html",
+      },
+      {
         source: "/stream-converter",
         destination: "/stream-converter/index.html",
       },
     ];
+  },
+  async headers() {
+    return [{
+      source: "/tools/moageul/:path*",
+      headers: [
+        { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' blob:; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'" },
+        { key: "X-Content-Type-Options", value: "nosniff" },
+        { key: "Referrer-Policy", value: "no-referrer" },
+      ],
+    }];
   },
   async redirects() {
     return [];

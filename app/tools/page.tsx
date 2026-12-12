@@ -28,6 +28,33 @@ export default function ToolsPage() {
         </div>
 
         <a
+          href="/tools/moageul"
+          className="group mb-6 block rounded-[24px] border p-6 no-underline transition duration-300 hover:-translate-y-1 sm:p-8"
+          style={{ borderColor: "var(--border)", background: "var(--surface)" }}
+        >
+          <div className="mb-4 font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em]" style={{ color: "var(--tertiary)" }}>
+            Web Tool · Document Editor · Beta
+          </div>
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <h2 className="font-[family-name:var(--font-inter)] text-2xl font-semibold" style={{ color: "var(--text)" }}>
+                모아글
+              </h2>
+              <p className="mt-2 max-w-2xl text-base leading-[1.75]" style={{ color: "var(--text-muted)" }}>
+                설치 없이 HWP·HWPX 문서를 열고, 수정하고, 사본으로 저장하세요.
+                문서는 서버에 업로드하지 않고 브라우저에서 처리합니다.
+              </p>
+              <p className="mt-3 text-sm" style={{ color: "var(--text-muted)" }}>
+                데스크톱 Chrome·Edge 권장 · 복잡한 서식은 저장본 확인 필요
+              </p>
+            </div>
+            <span className="shrink-0 text-sm font-medium" style={{ color: "var(--tertiary)" }}>
+              편집기 열기
+            </span>
+          </div>
+        </a>
+
+        <a
           href="/stream-converter"
           className="group block rounded-[24px] border p-6 no-underline transition duration-300 hover:-translate-y-1 sm:p-8"
           style={{ borderColor: "var(--border)", background: "var(--surface)" }}
