@@ -16,8 +16,8 @@
   <title>모아글 · HWP·HWPX 웹 편집기</title>
 <meta name="description" content="설치 없이 HWP·HWPX 파일을 열고 수정·저장하세요. 문서는 브라우저에서 처리됩니다." />
 <link rel="canonical" href="https://moonyth.app/tools/moageul" />
-  <script type="module" crossorigin src="/tools/moageul/assets/index-BYrSfGIy.js"></script>
-  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-C3hXKh5c.css">
+  <script type="module" crossorigin src="/tools/moageul/assets/index-BrVbyVju.js"></script>
+  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-DT5QHFTh.css">
 </head>
 <body>
   <div id="studio-root">
@@ -444,6 +444,7 @@
       </div>
       <div class="moa-menu-end">
         <div id="moa-intro"><span>HWP · HWPX 파일을 편집 영역에 끌어놓으세요.</span><button id="moa-dismiss" aria-label="시작 안내 닫기">×</button></div>
+        <div id="moa-edit" role="group" aria-label="빠른 편집" hidden></div>
         <a class="moa-back" href="/tools" aria-label="AI 도구로 돌아가기"><span aria-hidden="true">←</span> AI 도구</a>
       </div>
       <button type="button" id="toolbox-basic-toggle" class="menu-command menu-toolbox-toggle active" data-cmd="view:toolbox-basic" aria-controls="icon-toolbar" aria-expanded="true" aria-label="기본 도구 상자 접기" title="기본 도구 상자 접기 (Ctrl+F1)" data-i18n-aria-label="command.view.toolboxBasic.ariaLabel" data-i18n-title="command.view.toolboxBasic.tooltip"></button>
@@ -745,7 +746,9 @@
 <h2 id="moa-help-title">모아글 사용 안내</h2>
 <p>‘파일 열기’를 누르거나 HWP·HWPX 문서를 편집 영역에 끌어놓으세요. 편집한 문서는 ‘사본 저장’에서 형식을 선택해 내려받을 수 있습니다. 원본은 그대로 유지됩니다.</p>
 <p>문서는 이 브라우저에서 처리됩니다. 복구용 임시본은 이 브라우저의 저장 공간에 남을 수 있으며, 다운로드한 파일을 대신하지 않습니다.</p>
-<p>기본 글자·문단·표 편집을 지원하는 첫 버전입니다. 복잡한 서식과 글꼴은 한컴 한글과 다를 수 있으니 중요한 문서는 저장본을 확인하세요. 암호 문서는 저장할 수 없습니다.</p>
+<p>표 안에서 ‘범위 선택’을 누른 뒤 방향키로 셀을 늘려 합칠 수 있습니다. Esc로 선택을 풉니다. 그림을 선택하면 방향키로 이동하고 Shift와 방향키로 크기를 조절합니다.</p>
+<p>서식이 있는 글은 Ctrl/Cmd + V로 붙여넣으세요. ‘붙이기’ 버튼을 쓰면 브라우저에서 클립보드 권한을 요청할 수 있습니다.</p>
+<p>복잡한 서식과 글꼴은 한컴 한글과 다를 수 있으니 중요한 문서는 저장본을 확인하세요. 암호 문서는 저장할 수 없습니다.</p>
 <p>인쇄를 누르면 미리보기가 열립니다. 인쇄 창에서 PDF로 저장할 수 있습니다. 문서의 용지 크기를 적용하고 배율을 100%로 맞춰 주세요.</p>
 <p>단축키: Ctrl/Cmd + O 열기 · Ctrl/Cmd + S 저장 · Ctrl/Cmd + Z 실행 취소</p>
 <p><a href="/tools/moageul/LICENSE.txt" target="_blank" rel="noopener">MIT 라이선스</a> · <a href="/tools/moageul/THIRD_PARTY_LICENSES.txt" target="_blank" rel="noopener">오픈소스 고지</a></p><small>모아글 0.1.0 · rhwp 0.9.2 기반 · MIT<br>Chrome / Edge 데스크톱 권장</small>
