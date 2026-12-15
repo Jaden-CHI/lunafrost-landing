@@ -5,30 +5,37 @@
   <base href="/tools/moageul/" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="theme-color" content="#2b6cb0" />
+  <meta name="theme-color" content="#fcfbf8" />
   <!-- 다크테마 FOUC 방지 — 확장 CSP가 인라인 스크립트를 금지하므로 외부 파일로 분리(#1444).
        module/defer 금지(동기 로드)로 번들 전 즉시 실행되어 FOUC 방지를 유지한다. -->
   <script src="/tools/moageul/theme-init.js"></script>
   <!-- 언어팩: 번들 전에 <html lang> 을 고른 로케일로 — 영어 사용자의 첫 페인트 깜빡임 방지 -->
   <script src="/tools/moageul/locale-init.js"></script>
-  <link rel="icon" href="/tools/moageul/favicon.ico" />
-  <link rel="apple-touch-icon" href="/tools/moageul/icons/icon-256.png" />
+  <link rel="icon" type="image/svg+xml" href="/tools/moageul/moageul.svg" />
+
   <title>모아글 · HWP·HWPX 웹 편집기</title>
 <meta name="description" content="설치 없이 HWP·HWPX 파일을 열고 수정·저장하세요. 문서는 브라우저에서 처리됩니다." />
 <link rel="canonical" href="https://moonyth.app/tools/moageul" />
-  <script type="module" crossorigin src="/tools/moageul/assets/index-ORZyCzFK.js"></script>
-  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-Wbclth-R.css">
+  <script type="module" crossorigin src="/tools/moageul/assets/index-BH5OUaBv.js"></script>
+  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-G_Pgb6a8.css">
 </head>
 <body>
   <div id="studio-root">
     <header id="studio-header">
     <div id="moa-bar">
-      <a href="/tools" aria-label="AI 도구로 돌아가기" style="color:inherit;font-size:13px;text-decoration:none;margin-right:12px">AI 도구</a><div class="moa-brand"><span class="moa-mark" aria-hidden="true">ㅁ</span><div><strong>모아글</strong><small>LOCAL EDITOR</small></div></div>
-      <div class="moa-document"><span id="moa-document-name">문서 편집기 준비 중</span><span id="moa-document-state" role="status">첫 실행은 잠시 걸릴 수 있습니다.</span></div>
-      <div class="moa-actions"><span class="moa-local">● 문서는 브라우저에서 처리</span><button data-moa-command="file:new-doc" disabled>새 문서</button><button data-moa-command="file:open" disabled>파일 열기</button><button data-moa-command="file:save" class="moa-primary" disabled>사본 저장</button><button id="moa-help" aria-label="사용 안내">?</button></div>
+      <div class="moa-brand"><img src="/tools/moageul/moageul-editorial.png" alt="모아글" width="1774" height="887" /></div>
+      <div class="moa-document">
+        <span id="moa-document-name">문서 편집기 준비 중</span>
+        <span id="moa-document-state" role="status">첫 실행은 잠시 걸릴 수 있습니다.</span>
+      </div>
+      <span class="moa-local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 4 9 8 11 4-2 8-6 8-11V5Z M8.5 11.5l2.5 2.6 4.8-5"/></svg>문서는 브라우저에서 처리</span>
+      <div class="moa-actions">
+        <button data-moa-command="file:new-doc" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>새 문서</button>
+        <button data-moa-command="file:open" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19V5h7l2 2h9v4M2 19l3-8h17l-3 8Z"/></svg>파일 열기</button>
+        <button data-moa-command="file:save" class="moa-primary" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>사본 저장</button>
+        <button id="moa-help" aria-label="사용 안내" title="사용 안내"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.3 9a2.7 2.7 0 1 1 4.3 2.2c-1 .7-1.6 1-1.6 2.4M12 17v.1"/></svg></button>
+      </div>
     </div>
-    <div id="moa-intro"><p><strong>문서를 열고, 바로 이어 쓰세요.</strong> HWP · HWPX 파일을 열거나 아래로 끌어놓으세요. 원본은 그대로 보관됩니다.</p><button id="moa-dismiss" aria-label="시작 안내 닫기">닫기</button></div>
-
       <h1 class="visually-hidden" data-i18n="ui.studioHeader.srLabel">모아글 문서 편집기</h1>
     <!-- 메뉴바 -->
     <nav id="menu-bar" aria-label="주 메뉴" data-i18n-aria-label="ui.menuBar.ariaLabel">
@@ -434,6 +441,10 @@
           <div class="md-item" data-cmd="tool:options"><span class="md-icon"></span><span class="md-label" data-i18n="command.tool.options.label">환경 설정</span></div>
         </div>
       </div>
+      <div class="moa-menu-end">
+        <div id="moa-intro"><span>HWP · HWPX 파일을 편집 영역에 끌어놓으세요.</span><button id="moa-dismiss" aria-label="시작 안내 닫기">×</button></div>
+        <a class="moa-back" href="/tools" aria-label="AI 도구로 돌아가기"><span aria-hidden="true">←</span> AI 도구</a>
+      </div>
       <button type="button" id="toolbox-basic-toggle" class="menu-command menu-toolbox-toggle active" data-cmd="view:toolbox-basic" aria-controls="icon-toolbar" aria-expanded="true" aria-label="기본 도구 상자 접기" title="기본 도구 상자 접기 (Ctrl+F1)" data-i18n-aria-label="command.view.toolboxBasic.ariaLabel" data-i18n-title="command.view.toolboxBasic.tooltip"></button>
     </nav>
 
@@ -445,42 +456,42 @@
       <div id="icon-toolbar-viewport" class="tb-scroll-viewport" role="group" aria-label="기본 도구 상자 명령" tabindex="0" data-i18n-aria-label="ui.iconToolbarViewport.ariaLabel.x772688">
         <div class="tb-scroll-track">
       <div class="tb-group">
-        <button class="tb-btn" title="오려두기 (Ctrl+X)" data-i18n-title="ui.iconToolbarViewport.tooltip.x408313"><span class="tb-sprite icon-cut"></span><span class="tb-label" data-i18n-lines="ui.iconToolbarViewport.toolbarLabel.x05c63e">오려<br/>두기</span></button>
-        <button class="tb-btn" title="복사하기 (Ctrl+C)" data-i18n-title="ui.iconToolbarViewport.tooltip.xfbf194"><span class="tb-sprite icon-copy"></span><span class="tb-label" data-i18n-lines="ui.iconToolbarViewport.toolbarLabel.x06e1ec">복사<br/>하기</span></button>
-        <button class="tb-btn tb-paste" title="붙이기 (Ctrl+V)" data-i18n-title="ui.iconToolbarViewport.tooltip.x0821b2">
-          <span class="tb-sprite icon-paste"></span><span class="tb-label" data-i18n="ui.iconToolbarViewport.toolbarLabel.x5d1ad0">붙이기</span>
+        <button class="tb-btn" data-cmd="edit:cut" title="오려두기 (Ctrl+X)" data-i18n-title="ui.iconToolbarViewport.tooltip.x408313"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm0 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM9 8l12 12M9 16 21 4"/></svg><span class="tb-label" data-i18n-lines="ui.iconToolbarViewport.toolbarLabel.x05c63e">오려<br/>두기</span></button>
+        <button class="tb-btn" data-cmd="edit:copy" title="복사하기 (Ctrl+C)" data-i18n-title="ui.iconToolbarViewport.tooltip.xfbf194"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v13H8zM15 5V3H3v13h2"/></svg><span class="tb-label" data-i18n-lines="ui.iconToolbarViewport.toolbarLabel.x06e1ec">복사<br/>하기</span></button>
+        <button class="tb-btn tb-paste" data-cmd="edit:paste" title="붙이기 (Ctrl+V)" data-i18n-title="ui.iconToolbarViewport.tooltip.x0821b2">
+          <svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5H4v16h16V5h-4M8 3h8v4H8zM8 12h8m-8 4h6"/></svg><span class="tb-label" data-i18n="ui.iconToolbarViewport.toolbarLabel.x5d1ad0">붙이기</span>
         </button>
-        <button class="tb-btn" data-cmd="edit:format-copy" title="모양 복사 (Alt+C)" data-i18n-title="command.edit.formatCopy.tooltip"><span class="tb-sprite icon-format-copy"></span><span class="tb-label" data-i18n-lines="command.edit.formatCopy.toolbarLabel">모양<br/>복사</span></button>
+        <button class="tb-btn" data-cmd="edit:format-copy" title="모양 복사 (Alt+C)" data-i18n-title="command.edit.formatCopy.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h15v6H3zM18 6h3v7H11v3m-2 0h4v6H9z"/></svg><span class="tb-label" data-i18n-lines="command.edit.formatCopy.toolbarLabel">모양<br/>복사</span></button>
       </div>
       <span class="tb-sep"></span>
       <div class="tb-group">
-        <button class="tb-btn" data-cmd="view:ctrl-mark" title="조판 부호" data-i18n-title="command.view.ctrlMark.tooltip"><span class="tb-sprite icon-ctrl-mark"></span><span class="tb-label" data-i18n-lines="command.view.ctrlMark.toolbarLabel">조판<br/>부호</span></button>
-        <button class="tb-btn" data-cmd="view:para-mark" title="문단 부호" data-i18n-title="command.view.paraMark.tooltip"><span class="tb-sprite icon-para-mark"></span><span class="tb-label" data-i18n-lines="command.view.paraMark.toolbarLabel">문단<br/>부호</span></button>
-        <button class="tb-btn" data-cmd="view:toggle-grid" title="격자 보기" data-i18n-title="command.view.toggleGrid.tooltip"><span class="tb-sprite icon-grid"></span><span class="tb-label" data-i18n-lines="command.view.toggleGrid.toolbarLabel">격자<br/>보기</span></button>
+        <button class="tb-btn" data-cmd="view:ctrl-mark" title="조판 부호" data-i18n-title="command.view.ctrlMark.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 21V4H9a5 5 0 0 0 0 10h4M11 4h9m-3 0v17"/></svg><span class="tb-label" data-i18n-lines="command.view.ctrlMark.toolbarLabel">조판<br/>부호</span></button>
+        <button class="tb-btn" data-cmd="view:para-mark" title="문단 부호" data-i18n-title="command.view.paraMark.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v10H4m5-5-5 5 5 5"/></svg><span class="tb-label" data-i18n-lines="command.view.paraMark.toolbarLabel">문단<br/>부호</span></button>
+        <button class="tb-btn" data-cmd="view:toggle-grid" title="격자 보기" data-i18n-title="command.view.toggleGrid.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18m6-18v18M3 9h18M3 15h18"/></svg><span class="tb-label" data-i18n-lines="command.view.toggleGrid.toolbarLabel">격자<br/>보기</span></button>
       </div>
       <span class="tb-sep"></span>
       <div class="tb-group">
-        <button class="tb-btn" id="tb-char-format" data-cmd="format:char-shape" title="글자 모양" data-i18n-title="command.format.charShape.tooltip"><span class="tb-sprite icon-char-shape"></span><span class="tb-label" data-i18n-lines="command.format.charShape.toolbarLabel">글자<br/>모양</span></button>
-        <button class="tb-btn" data-cmd="format:para-shape" title="문단 모양" data-i18n-title="command.format.paraShape.tooltip"><span class="tb-sprite icon-para-shape"></span><span class="tb-label" data-i18n-lines="command.format.paraShape.toolbarLabel">문단<br/>모양</span></button>
+        <button class="tb-btn" id="tb-char-format" data-cmd="format:char-shape" title="글자 모양" data-i18n-title="command.format.charShape.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19 10 4l7 15M6 13h8m0 7h7m-1-9v5"/></svg><span class="tb-label" data-i18n-lines="command.format.charShape.toolbarLabel">글자<br/>모양</span></button>
+        <button class="tb-btn" data-cmd="format:para-shape" title="문단 모양" data-i18n-title="command.format.paraShape.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 10h13M3 15h18M3 20h13"/></svg><span class="tb-label" data-i18n-lines="command.format.paraShape.toolbarLabel">문단<br/>모양</span></button>
       </div>
       <span class="tb-sep"></span>
       <div class="tb-group">
-        <button class="tb-btn" id="tb-numbering" data-cmd="format:toggle-numbering" title="문단 번호" data-i18n-title="command.format.toggleNumbering.tooltip"><span class="tb-icon-text">1.</span><span class="tb-label" data-i18n-lines="command.format.toggleNumbering.toolbarLabel">문단<br/>번호</span></button>
-        <button class="tb-btn" id="tb-bullet" title="글머리표" data-i18n-title="ui.tbBullet.tooltip"><span class="tb-icon-text">●</span><span class="tb-label" data-i18n-lines="ui.tbBullet.toolbarLabel">글머리<br/>표</span></button>
-        <button class="tb-btn" id="tb-level-up" data-cmd="format:level-increase" title="한 수준 증가" data-i18n-title="command.format.levelIncrease.tooltip"><span class="tb-icon-text">⇤</span><span class="tb-label" data-i18n="command.format.levelIncrease.toolbarLabel">수준▲</span></button>
-        <button class="tb-btn" id="tb-level-down" data-cmd="format:level-decrease" title="한 수준 감소" data-i18n-title="command.format.levelDecrease.tooltip"><span class="tb-icon-text">⇥</span><span class="tb-label" data-i18n="command.format.levelDecrease.toolbarLabel">수준▼</span></button>
+        <button class="tb-btn" id="tb-numbering" data-cmd="format:toggle-numbering" title="문단 번호" data-i18n-title="command.format.toggleNumbering.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l2-1v5M3 9h4m-4 6c0-3 5-3 4 0l-4 5h4M11 6h10M11 12h10M11 18h10"/></svg><span class="tb-label" data-i18n-lines="command.format.toggleNumbering.toolbarLabel">문단<br/>번호</span></button>
+        <button class="tb-btn" id="tb-bullet" title="글머리표" data-i18n-title="ui.tbBullet.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h2v2H3zM3 11h2v2H3zM3 17h2v2H3zM10 6h11M10 12h11M10 18h11"/></svg><span class="tb-label" data-i18n-lines="ui.tbBullet.toolbarLabel">글머리<br/>표</span></button>
+        <button class="tb-btn" id="tb-level-up" data-cmd="format:level-increase" title="한 수준 증가" data-i18n-title="command.format.levelIncrease.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 19h16M12 10h8m-8 4h8M8 9l-4 3 4 3"/></svg><span class="tb-label" data-i18n="command.format.levelIncrease.toolbarLabel">수준▲</span></button>
+        <button class="tb-btn" id="tb-level-down" data-cmd="format:level-decrease" title="한 수준 감소" data-i18n-title="command.format.levelDecrease.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 19h16M12 10h8m-8 4h8M4 9l4 3-4 3"/></svg><span class="tb-label" data-i18n="command.format.levelDecrease.toolbarLabel">수준▼</span></button>
       </div>
       <span class="tb-sep"></span>
       <div class="tb-group">
-        <button class="tb-btn" data-cmd="table:create" title="표" data-i18n-title="command.table.create.tooltip"><span class="tb-sprite icon-table"></span><span class="tb-label" data-i18n="command.table.create.toolbarLabel">표 ▾</span></button>
-        <button class="tb-btn" id="tb-shape" data-cmd="insert:shape" title="도형" data-i18n-title="command.insert.shape.tooltip"><span class="tb-sprite icon-shape"></span><span class="tb-label" data-i18n="command.insert.shape.toolbarLabel">도형 ▾</span></button>
-        <button class="tb-btn" data-cmd="insert:image" title="그림" data-i18n-title="command.insert.image.tooltip"><span class="tb-sprite icon-image"></span><span class="tb-label" data-i18n="command.insert.image.toolbarLabel">그림</span></button>
+        <button class="tb-btn" data-cmd="table:create" title="표" data-i18n-title="command.table.create.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 9h20M2 14.5h20M9 9v11"/></svg><span class="tb-label" data-i18n="command.table.create.toolbarLabel">표 ▾</span></button>
+        <button class="tb-btn" id="tb-shape" data-cmd="insert:shape" title="도형" data-i18n-title="command.insert.shape.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 10V3H3v12h6m12 0a6 6 0 1 1-12 0 6 6 0 0 1 12 0Z"/></svg><span class="tb-label" data-i18n="command.insert.shape.toolbarLabel">도형 ▾</span></button>
+        <button class="tb-btn" data-cmd="insert:image" title="그림" data-i18n-title="command.insert.image.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4h19v16h-19zM3 17l5-5 4 4 4-5 5 6M12 9a1.4 1.4 0 1 0-2.8 0 1.4 1.4 0 0 0 2.8 0Z"/></svg><span class="tb-label" data-i18n="command.insert.image.toolbarLabel">그림</span></button>
       </div>
       <span class="tb-sep"></span>
       <div class="tb-group">
-        <button class="tb-btn" title="개체 속성 (P)" data-cmd="format:object-properties" data-i18n-title="command.format.objectProperties.tooltip"><span class="tb-sprite icon-obj-props"></span><span class="tb-label" data-i18n-lines="command.format.objectProperties.toolbarLabel">개체<br/>속성</span></button>
-        <button class="tb-btn" title="문자표 (Alt+F10)" data-cmd="insert:symbols" data-i18n-title="command.insert.symbols.tooltip"><span class="tb-sprite icon-symbols"></span><span class="tb-label" data-i18n="command.insert.symbols.toolbarLabel">문자표</span></button>
-        <button class="tb-btn" data-cmd="insert:hyperlink" title="하이퍼링크" data-i18n-title="command.insert.hyperlink.tooltip"><span class="tb-sprite icon-hyperlink"></span><span class="tb-label" data-i18n-lines="command.insert.hyperlink.toolbarLabel">하이퍼<br/>링크</span></button>
+        <button class="tb-btn" title="개체 속성 (P)" data-cmd="format:object-properties" data-i18n-title="command.format.objectProperties.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h4v4H3zM17 3h4v4h-4zM3 17h4v4H3zM17 17h4v4h-4zM7 5h10M5 7v10M19 7v10M7 19h10"/></svg><span class="tb-label" data-i18n-lines="command.format.objectProperties.toolbarLabel">개체<br/>속성</span></button>
+        <button class="tb-btn" title="문자표 (Alt+F10)" data-cmd="insert:symbols" data-i18n-title="command.insert.symbols.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17v3h7v-2c-8-3-6-15 2-15s10 12 2 15v2h7v-3"/></svg><span class="tb-label" data-i18n="command.insert.symbols.toolbarLabel">문자표</span></button>
+        <button class="tb-btn" data-cmd="insert:hyperlink" title="하이퍼링크" data-i18n-title="command.insert.hyperlink.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8a5 5 0 0 0-6 1l-4 4a5 5 0 0 0 7 7l2-2m-3-2a5 5 0 0 0 6-1l4-4a5 5 0 0 0-7-7l-2 2"/></svg><span class="tb-label" data-i18n-lines="command.insert.hyperlink.toolbarLabel">하이퍼<br/>링크</span></button>
       </div>
       <span class="tb-sep"></span>
       <div class="tb-group tb-rotate-group" hidden>
@@ -491,12 +502,12 @@
         <span class="tb-sep"></span>
       </div>
       <div class="tb-group">
-        <button class="tb-btn" data-cmd="page:header-create" title="머리말" data-i18n-title="command.page.headerCreate.tooltip"><span class="tb-sprite icon-header"></span><span class="tb-label" data-i18n="command.page.headerCreate.toolbarLabel">머리말</span></button>
-        <button class="tb-btn" data-cmd="page:footer-create" title="꼬리말" data-i18n-title="command.page.footerCreate.tooltip"><span class="tb-sprite icon-footer"></span><span class="tb-label" data-i18n="command.page.footerCreate.toolbarLabel">꼬리말</span></button>
-        <button class="tb-btn" data-cmd="insert:footnote" title="각주" data-i18n-title="command.insert.footnote.tooltip.x195a3d"><span class="tb-sprite icon-footnote"></span><span class="tb-label" data-i18n="command.insert.footnote.toolbarLabel.x195a3d">각주</span></button>
-        <button class="tb-btn" data-cmd="insert:endnote" title="미주" data-i18n-title="command.insert.endnote.tooltip.x25a949"><span class="tb-sprite icon-endnote"></span><span class="tb-label" data-i18n="command.insert.endnote.toolbarLabel.x25a949">미주</span></button>
+        <button class="tb-btn" data-cmd="page:header-create" title="머리말" data-i18n-title="command.page.headerCreate.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5h16v19H4zM4 9h16M8 6h8"/></svg><span class="tb-label" data-i18n="command.page.headerCreate.toolbarLabel">머리말</span></button>
+        <button class="tb-btn" data-cmd="page:footer-create" title="꼬리말" data-i18n-title="command.page.footerCreate.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5h16v19H4zM4 15h16M8 18h8"/></svg><span class="tb-label" data-i18n="command.page.footerCreate.toolbarLabel">꼬리말</span></button>
+        <button class="tb-btn" data-cmd="insert:footnote" title="각주" data-i18n-title="command.insert.footnote.tooltip.x195a3d"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM8 7h8M8 11h5M8 16h3m2 1 2-2v3"/></svg><span class="tb-label" data-i18n="command.insert.footnote.toolbarLabel.x195a3d">각주</span></button>
+        <button class="tb-btn" data-cmd="insert:endnote" title="미주" data-i18n-title="command.insert.endnote.tooltip.x25a949"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM8 7h8M8 11h6M8 15h8m-8 3h5"/></svg><span class="tb-label" data-i18n="command.insert.endnote.toolbarLabel.x25a949">미주</span></button>
         <div class="tb-split">
-          <button class="tb-btn tb-split-main" title="찾기 (Ctrl+F)" data-cmd="edit:find" data-i18n-title="command.edit.find.tooltip"><span class="tb-sprite icon-find"></span><span class="tb-label" data-i18n="command.edit.find.toolbarLabel">찾기</span></button>
+          <button class="tb-btn tb-split-main" title="찾기 (Ctrl+F)" data-cmd="edit:find" data-i18n-title="command.edit.find.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 10.5a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM16 16l5 5"/></svg><span class="tb-label" data-i18n="command.edit.find.toolbarLabel">찾기</span></button>
           <button class="tb-btn tb-split-arrow" title="찾기 메뉴" aria-haspopup="menu" aria-expanded="false" data-i18n-title="ui.iconToolbarViewport.tooltip.xbaf454"><span class="tb-arrow-icon">▾</span></button>
           <div class="tb-split-menu" role="menu" aria-label="찾기 메뉴" data-i18n-aria-label="ui.iconToolbarViewport.ariaLabel.xbaf454">
             <button type="button" class="tb-split-item" role="menuitem" data-cmd="edit:find" data-i18n="command.edit.find.splitLabel">찾기(F) <span class="tb-split-shortcut">Ctrl+F</span></button>
@@ -508,8 +519,8 @@
             <button type="button" class="tb-split-item" role="menuitem" data-cmd="edit:goto" data-i18n="command.edit.goto.splitLabel">찾아가기(G) <span class="tb-split-shortcut">Alt+G</span></button>
           </div>
         </div>
-        <button class="tb-btn" data-cmd="edit:document-history" title="문서 이력 관리 (Ctrl+Shift+H)" data-i18n-title="command.edit.documentHistory.tooltip"><span class="tb-icon-text">⧉</span><span class="tb-label" data-i18n-lines="command.edit.documentHistory.toolbarLabel">이력<br/>관리</span></button>
-        <button class="tb-btn" data-cmd="edit:compare-documents" title="문서 비교 (Alt+Shift+V)" data-i18n-title="command.edit.compareDocuments.tooltip"><span class="tb-icon-text">≍</span><span class="tb-label" data-i18n-lines="command.edit.compareDocuments.toolbarLabel">문서<br/>비교</span></button>
+        <button class="tb-btn" data-cmd="edit:document-history" title="문서 이력 관리 (Ctrl+Shift+H)" data-i18n-title="command.edit.documentHistory.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.5 10a9 9 0 1 1 1 7M12 7v5l4 2"/></svg><span class="tb-label" data-i18n-lines="command.edit.documentHistory.toolbarLabel">이력<br/>관리</span></button>
+        <button class="tb-btn" data-cmd="edit:compare-documents" title="문서 비교 (Alt+Shift+V)" data-i18n-title="command.edit.compareDocuments.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h8v16H2zM14 4h8v16h-8zM5 9h2m10 0h2M5 13h2m10 2h2"/></svg><span class="tb-label" data-i18n-lines="command.edit.compareDocuments.toolbarLabel">문서<br/>비교</span></button>
       </div>
       <!-- 머리말/꼬리말 편집 모드 전용 도구상자 (숨김) -->
       <div class="tb-group tb-headerfooter-group" hidden>
@@ -530,9 +541,9 @@
       <div class="tb-group tb-mode-group tb-note-group" hidden>
         <span class="tb-note-label" data-i18n="ui.iconToolbarViewport.toolbarLabel.x30a9c4">주석</span>
         <span class="tb-sep"></span>
-        <button class="tb-btn" data-cmd="insert:footnote" title="각주" data-i18n-title="command.insert.footnote.tooltip.x195a3d"><span class="tb-sprite icon-footnote"></span><span class="tb-label" data-i18n="command.insert.footnote.toolbarLabel.x195a3d">각주</span></button>
-        <button class="tb-btn" data-cmd="insert:endnote" title="미주" data-i18n-title="command.insert.endnote.tooltip.x25a949"><span class="tb-sprite icon-endnote"></span><span class="tb-label" data-i18n="command.insert.endnote.toolbarLabel.x25a949">미주</span></button>
-        <button class="tb-btn" data-cmd="insert:endnote-shape" title="각주/미주 모양" data-i18n-title="command.insert.endnoteShape.tooltip"><span class="tb-sprite icon-endnote"></span><span class="tb-label" data-i18n-lines="command.insert.endnoteShape.toolbarLabel">각주/미주<br/>모양</span></button>
+        <button class="tb-btn" data-cmd="insert:footnote" title="각주" data-i18n-title="command.insert.footnote.tooltip.x195a3d"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM8 7h8M8 11h5M8 16h3m2 1 2-2v3"/></svg><span class="tb-label" data-i18n="command.insert.footnote.toolbarLabel.x195a3d">각주</span></button>
+        <button class="tb-btn" data-cmd="insert:endnote" title="미주" data-i18n-title="command.insert.endnote.tooltip.x25a949"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM8 7h8M8 11h6M8 15h8m-8 3h5"/></svg><span class="tb-label" data-i18n="command.insert.endnote.toolbarLabel.x25a949">미주</span></button>
+        <button class="tb-btn" data-cmd="insert:endnote-shape" title="각주/미주 모양" data-i18n-title="command.insert.endnoteShape.tooltip"><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM8 7h8M8 11h6M8 15h8m-8 3h5"/></svg><span class="tb-label" data-i18n-lines="command.insert.endnoteShape.toolbarLabel">각주/미주<br/>모양</span></button>
         <span class="tb-sep"></span>
         <button class="tb-btn tb-note-close" data-cmd="insert:note-close" title="닫기 (Shift+Esc)" data-i18n-title="command.insert.noteClose.tooltip"><span class="tb-icon-text">×</span><span class="tb-label" data-i18n="command.insert.noteClose.toolbarLabel">닫기</span></button>
       </div>
@@ -730,8 +741,8 @@
     </footer>
   </div>
   <dialog id="moa-help-dialog" class="moa-dialog" aria-labelledby="moa-help-title">
-<h2 id="moa-help-title">내 컴퓨터에서 쓰는 한글 편집기</h2>
-<p>파일 열기 → 문서에서 수정 → 사본 저장 순서로 사용하세요. 저장 창에서 HWP 또는 HWPX 형식을 선택할 수 있습니다.</p>
+<h2 id="moa-help-title">모아글 사용 안내</h2>
+<p>‘파일 열기’를 누르거나 HWP·HWPX 문서를 편집 영역에 끌어놓으세요. 편집한 문서는 ‘사본 저장’에서 형식을 선택해 내려받을 수 있습니다. 원본은 그대로 유지됩니다.</p>
 <p>문서는 이 브라우저에서 처리됩니다. 복구용 임시본은 이 브라우저의 저장 공간에 남을 수 있으며, 다운로드한 파일을 대신하지 않습니다.</p>
 <p>기본 글자·문단·표 편집을 지원하는 첫 버전입니다. 복잡한 서식과 글꼴은 한컴 한글과 다를 수 있으니 중요한 문서는 저장본을 확인하세요. 암호 문서는 저장할 수 없습니다.</p>
 <p>단축키: Ctrl/Cmd + O 열기 · Ctrl/Cmd + S 저장 · Ctrl/Cmd + Z 실행 취소</p>

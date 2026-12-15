@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import type { Metadata } from "next";
@@ -37,8 +38,15 @@ export default function ToolsPage() {
           </div>
           <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <h2 className="font-[family-name:var(--font-inter)] text-2xl font-semibold" style={{ color: "var(--text)" }}>
-                모아글
+              <h2 className="relative h-9 w-[108px] overflow-hidden">
+                <Image
+                  src="/tools/moageul/moageul-editorial.png"
+                  alt="모아글"
+                  width={1774}
+                  height={887}
+                  sizes="148px"
+                  className="absolute -left-[18%] -top-[54%] h-auto w-[136%] max-w-none"
+                />
               </h2>
               <p className="mt-2 max-w-2xl text-base leading-[1.75]" style={{ color: "var(--text-muted)" }}>
                 설치 없이 HWP·HWPX 문서를 열고, 수정하고, 사본으로 저장하세요.
