@@ -16,8 +16,8 @@
   <title>모아글 · HWP·HWPX 웹 편집기</title>
 <meta name="description" content="설치 없이 HWP·HWPX 파일을 열고 수정·저장하세요. 문서는 브라우저에서 처리됩니다." />
 <link rel="canonical" href="https://moonyth.app/tools/moageul" />
-  <script type="module" crossorigin src="/tools/moageul/assets/index-BrVbyVju.js"></script>
-  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-DT5QHFTh.css">
+  <script type="module" crossorigin src="/tools/moageul/assets/index-CEsGOaEE.js"></script>
+  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-BS2PI8Eu.css">
 </head>
 <body>
   <div id="studio-root">
@@ -31,6 +31,7 @@
       <span class="moa-local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 4 9 8 11 4-2 8-6 8-11V5Z M8.5 11.5l2.5 2.6 4.8-5"/></svg>문서는 브라우저에서 처리</span>
       <div class="moa-actions">
         <button data-moa-command="file:new-doc" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>새 문서</button>
+        <button id="moa-office-open" aria-haspopup="dialog" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM4 9h16M10 9v12M7 6h5"/></svg>실무 서식</button>
         <button data-moa-command="file:open" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19V5h7l2 2h9v4M2 19l3-8h17l-3 8Z"/></svg>파일 열기</button>
         <button data-moa-command="file:print" title="인쇄 미리보기 및 PDF 저장" aria-label="인쇄 미리보기 및 PDF 저장" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></svg><span>인쇄</span></button>
         <button data-moa-command="file:save" class="moa-primary" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>사본 저장</button>
@@ -742,10 +743,57 @@
       </span>
     </footer>
   </div>
+  <dialog id="moa-office" class="moa-dialog" aria-labelledby="moa-office-title">
+    <div class="office-top"><h2 id="moa-office-title">실무 서식</h2><button type="button" id="office-close" aria-label="실무 서식 닫기">×</button></div>
+    <nav aria-label="실무 서식 메뉴">
+      <button type="button" data-office="forms" aria-pressed="true">새 문서 만들기</button>
+      <button type="button" data-office="styles">스타일</button>
+      <button type="button" data-office="lists">자동 번호</button>
+      <button type="button" data-office="find">찾아 바꾸기 ↗</button>
+    </nav>
+    <form id="office-forms">
+      <div class="office-columns">
+        <div>
+          <label>문서 종류<select id="office-kind"></select></label>
+          <label>제목<input id="office-title" maxlength="100"></label>
+          <label>기관·부서명<input id="office-name" maxlength="48" placeholder="기관명"></label>
+          <div id="office-recipient-row" class="office-pair">
+            <label>수신<input id="office-recipient" maxlength="64" placeholder="수신 기관"></label>
+            <label>발신 명의<input id="office-issuer" maxlength="48" placeholder="기관장 직위"></label>
+          </div>
+          <div class="office-pair">
+            <label>작성일<input id="office-date" maxlength="24"></label>
+            <label>담당자<input id="office-owner" maxlength="32" placeholder="이름"></label>
+          </div>
+        </div>
+        <div class="office-sheet" aria-label="내용 미리보기"><div id="office-preview"></div></div>
+      </div>
+      <div class="moa-dialog-actions"><small>작성 예시입니다. 대괄호 안의 내용을 채워 주세요.</small><button class="moa-primary">새 문서 만들기</button></div>
+    </form>
+    <form id="office-styles" hidden>
+      <p>커서가 있는 문단이나 선택한 문단에 적용합니다.</p>
+      <label>문서의 문단 스타일<select id="office-style"></select></label>
+      <div id="office-sample" class="moa-note"></div>
+      <div class="moa-dialog-actions"><button type="button" id="office-manage">스타일 편집·삭제</button><button class="moa-primary" id="office-apply-style">스타일 적용</button></div>
+      <label>현재 글자·문단 모양을 새 스타일로 저장<input id="office-style-name" maxlength="40" placeholder="새 스타일 이름"></label>
+      <button id="office-save-style" type="button">현재 모양 저장</button>
+    </form>
+    <form id="office-lists" hidden>
+      <p>커서가 있는 문단이나 선택한 문단에 번호를 매깁니다. Enter를 누르면 다음 번호가 이어집니다.</p>
+      <label>번호 모양<select id="office-list"></select></label>
+      <div class="office-pair">
+        <label>단계<select id="office-level"></select></label>
+        <label>시작 번호<input id="office-start" type="number" min="1" max="999" value="1" required></label>
+      </div>
+      <div class="moa-dialog-actions"><button id="office-clear-list" type="button">번호 해제</button><button class="moa-primary">번호 적용</button></div>
+    </form>
+    <p id="office-message" role="alert" hidden></p>
+  </dialog>
   <dialog id="moa-help-dialog" class="moa-dialog" aria-labelledby="moa-help-title">
 <h2 id="moa-help-title">모아글 사용 안내</h2>
 <p>‘파일 열기’를 누르거나 HWP·HWPX 문서를 편집 영역에 끌어놓으세요. 편집한 문서는 ‘사본 저장’에서 형식을 선택해 내려받을 수 있습니다. 원본은 그대로 유지됩니다.</p>
 <p>문서는 이 브라우저에서 처리됩니다. 복구용 임시본은 이 브라우저의 저장 공간에 남을 수 있으며, 다운로드한 파일을 대신하지 않습니다.</p>
+<p>‘실무 서식’에서 공문·회의록·보고서·계획서를 새로 만들거나 편집 중인 문단에 스타일과 자동 번호를 적용할 수 있습니다.</p>
 <p>표 안에서 ‘범위 선택’을 누른 뒤 방향키로 셀을 늘려 합칠 수 있습니다. Esc로 선택을 풉니다. 그림을 선택하면 방향키로 이동하고 Shift와 방향키로 크기를 조절합니다.</p>
 <p>서식이 있는 글은 Ctrl/Cmd + V로 붙여넣으세요. ‘붙이기’ 버튼을 쓰면 브라우저에서 클립보드 권한을 요청할 수 있습니다.</p>
 <p>복잡한 서식과 글꼴은 한컴 한글과 다를 수 있으니 중요한 문서는 저장본을 확인하세요. 암호 문서는 저장할 수 없습니다.</p>
