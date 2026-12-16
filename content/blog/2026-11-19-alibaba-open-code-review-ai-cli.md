@@ -16,75 +16,7 @@ description: >-
 cover: /images/posts/daily-2026-11-19/commons-182489025.webp
 published: true
 automated: true
-sources:
-  - 'https://trendshift.io/'
-  - 'https://en.wikipedia.org/wiki/TLDR_Pages'
-  - 'https://githot.dev/en'
-  - 'https://trending.magikaru.com/'
-  - 'https://gittrend.io/'
-  - >-
-    https://coddykit.com/blog/the-state-of-ai-agents-november-2026-what-30-days-and-200-repositories-reveal-ab-5130034
-  - 'https://gitstock.org/trending/2026-11-17'
-  - 'https://github.day/trending'
-  - 'https://ghtrends.dev/daily/'
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/606'
-  - 'https://note.com/fujimotec/n/n64766439579a?hl=en'
-  - 'https://github.com/explore'
-  - 'https://en.wikipedia.org/wiki/Codeberg'
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025
-  - 'https://en.wikipedia.org/wiki/Atom_(text_editor)'
-  - >-
-    https://www.coddykit.com/blog/the-state-of-ai-agents-november-2026-what-30-days-and-200-repositories-reveal-ab-5130034
-  - 'https://www.agenorit.com.au/insights/top-github-repositories'
-  - 'https://github.com/raiscui/gh-trends/releases/tag/daily-2026-11-18'
-  - 'https://dev.co/devops/open-source/arcane'
-  - >-
-    https://dev.to/arshtechpro/arcane-a-developers-guide-to-the-open-source-docker-management-ui-4g76
-  - 'https://github.com/getarcaneapp/arcane'
-  - 'https://github.com/getarcaneapp/arcane/blob/main/README.md'
-  - 'https://github.com/getarcaneapp'
-  - 'https://portainer-templates.as93.net/arcane'
-  - >-
-    https://www.it-connect.tech/arcane-a-powerful-open-source-solution-for-managing-docker-containers/
-  - 'https://www.antwacode.com/blog/en/arcane-modern-docker-management-ui'
-  - 'https://getarcane.app/'
-  - 'https://www.ithub.directory/containers-kubernetes/arcane-docker'
-  - 'https://github.com/521Peter/qwen-code'
-  - 'https://github.com/QwenLM/qwen-code'
-  - 'https://github.com/QwenLM/qwen-code/blob/main/README.md'
-  - 'https://github.com/QwenLM/qwen-code/tree/v1.0.0-preview'
-  - 'https://github.com/LelandJin/qwen-code'
-  - 'https://github.com/QwenLM/qwen-code?via=macaiapps'
-  - >-
-    https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-java/qwencode/README.md
-  - >-
-    https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md
-  - 'https://github.com/QwenLM/qwen-code/releases'
-  - >-
-    https://explainx.ai/blog/qwen-code-open-source-terminal-coding-agent-github-trending-guide-2026
-  - 'https://github.com/alibaba/open-code-review/blob/main/README.md'
-  - 'https://github.com/alibaba/open-code-review/blob/main/README.ru-RU.md'
-  - >-
-    https://github.com/alibaba/open-code-review/blob/main/docs/i18n/README.zh-CN.md
-  - >-
-    https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/README.md
-  - 'https://github.com/alibaba/open-code-review/blob/main/README.ja-JP.md'
-  - 'https://github.com/alibaba/open-code-review?aid=recBdDjRMiibwliNt'
-  - >-
-    https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/opencode/README.md
-  - 'https://zentor.ai/blog/alibaba-open-code-review'
-  - 'https://alibaba.github.io/open-code-review/'
-  - 'https://raw.githubusercontent.com/alibaba/open-code-review/main/README.md'
-  - 'https://www.star-history.com/alibaba/open-code-review/'
-  - 'https://en.wikipedia.org/wiki/Qwen'
-  - 'https://note.com/kling_lab/n/nfe09aeb03a1a?hl=en'
-  - 'https://en.wikipedia.org/wiki/Sky_Map'
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=512957&slug=open-code-review-alibaba-s-battle-tested-ai-code-review-tool-with-11-801-github-
-  - 'https://en.wikipedia.org/wiki/OpenTofu'
-  - 'https://en.wikipedia.org/wiki/Codex_(AI_agent)'
-  - 'https://en.wikipedia.org/wiki/OpenSearch_(software)'
+sources: ["https://github.com/alibaba/open-code-review/blob/main/README.md","https://alibaba.github.io/open-code-review/","https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/README.md","https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/opencode/README.md","https://www.coddykit.com/pages/blog-detail?id=512957&slug=open-code-review-alibaba-s-battle-tested-ai-code-review-tool-with-11-801-github-","https://zentor.ai/blog/alibaba-open-code-review","https://note.com/fujimotec/n/n64766439579a?hl=en","https://gitstock.org/trending/2026-11-17","https://github.com/alibaba/open-code-review","https://github.com/alibaba/open-code-review/releases"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -210,6 +142,12 @@ GitHub Actions 및 GitLab CI와의 공식 연동을 지원합니다. PR 생성 �
 
 ---
 
+## 리뷰 도구가 같은 문제를 세 번 말할 때
+
+한 줄의 날짜 변환 오류를 정적 검사와 AI 리뷰가 동시에 지적하면 댓글 수만 세는 평가는 중복을 보상한다. 파일명·관련 함수·실패 조건으로 묶어 실제 수정할 문제 단위로 센다.
+
+비교용 변경에는 윤년 처리 오류 하나와 의도한 변수명 변경 하나를 넣는다. 오류를 발견했는지와 정상 변경을 막았는지 따로 기록한다. 반복 경고는 요약으로 보내고 재현 입력이 있는 지적을 먼저 보여 준다.
+
 ## 주의할 점
 
 - **LLM 비용**: `open-code-review` 자체는 Apache-2.0 무료 오픈소스이지만, LLM API 호출 비용은 선택한 프로바이더 요금을 따릅니다.
@@ -221,64 +159,5 @@ GitHub Actions 및 GitLab CI와의 공식 연동을 지원합니다. PR 생성 �
 ## 정리
 
 `open-code-review`는 "LLM이 모든 걸 알아서 한다"는 단순 접근 대신, 결정론적 파이프라인이 정확도와 비용을 잡고 LLM이 의미 판단만 담당하는 구조로 설계되었습니다. 2년간의 내부 운영 이력과 40개 이상의 언어 지원, 주요 AI 에이전트 플러그인 생태계가 갖춰진 점은 실무 도입을 고민하는 개발자에게 충분한 출발점이 될 것입니다.
-
-
-## 참고 자료
-- [참고 자료 1](https://trendshift.io/)
-- [참고 자료 2](https://en.wikipedia.org/wiki/TLDR_Pages)
-- [참고 자료 3](https://githot.dev/en)
-- [참고 자료 4](https://trending.magikaru.com/)
-- [참고 자료 5](https://gittrend.io/)
-- [참고 자료 6](https://coddykit.com/blog/the-state-of-ai-agents-november-2026-what-30-days-and-200-repositories-reveal-ab-5130034)
-- [참고 자료 7](https://gitstock.org/trending/2026-11-17)
-- [참고 자료 8](https://github.day/trending)
-- [참고 자료 9](https://ghtrends.dev/daily/)
-- [참고 자료 10](https://github.com/marc-ko/daily-trending-repo/issues/606)
-- [참고 자료 11](https://note.com/fujimotec/n/n64766439579a?hl=en)
-- [참고 자료 12](https://github.com/explore)
-- [참고 자료 13](https://en.wikipedia.org/wiki/Codeberg)
-- [참고 자료 14](https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025)
-- [참고 자료 15](https://en.wikipedia.org/wiki/Atom_(text_editor))
-- [참고 자료 16](https://www.coddykit.com/blog/the-state-of-ai-agents-november-2026-what-30-days-and-200-repositories-reveal-ab-5130034)
-- [참고 자료 17](https://www.agenorit.com.au/insights/top-github-repositories)
-- [참고 자료 18](https://github.com/raiscui/gh-trends/releases/tag/daily-2026-11-18)
-- [참고 자료 19](https://dev.co/devops/open-source/arcane)
-- [참고 자료 20](https://dev.to/arshtechpro/arcane-a-developers-guide-to-the-open-source-docker-management-ui-4g76)
-- [참고 자료 21](https://github.com/getarcaneapp/arcane)
-- [참고 자료 22](https://github.com/getarcaneapp/arcane/blob/main/README.md)
-- [참고 자료 23](https://github.com/getarcaneapp)
-- [참고 자료 24](https://portainer-templates.as93.net/arcane)
-- [참고 자료 25](https://www.it-connect.tech/arcane-a-powerful-open-source-solution-for-managing-docker-containers/)
-- [참고 자료 26](https://www.antwacode.com/blog/en/arcane-modern-docker-management-ui)
-- [참고 자료 27](https://getarcane.app/)
-- [참고 자료 28](https://www.ithub.directory/containers-kubernetes/arcane-docker)
-- [참고 자료 29](https://github.com/521Peter/qwen-code)
-- [참고 자료 30](https://github.com/QwenLM/qwen-code)
-- [참고 자료 31](https://github.com/QwenLM/qwen-code/blob/main/README.md)
-- [참고 자료 32](https://github.com/QwenLM/qwen-code/tree/v1.0.0-preview)
-- [참고 자료 33](https://github.com/LelandJin/qwen-code)
-- [참고 자료 34](https://github.com/QwenLM/qwen-code?via=macaiapps)
-- [참고 자료 35](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-java/qwencode/README.md)
-- [참고 자료 36](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
-- [참고 자료 37](https://github.com/QwenLM/qwen-code/releases)
-- [참고 자료 38](https://explainx.ai/blog/qwen-code-open-source-terminal-coding-agent-github-trending-guide-2026)
-- [참고 자료 39](https://github.com/alibaba/open-code-review/blob/main/README.md)
-- [참고 자료 40](https://github.com/alibaba/open-code-review/blob/main/README.ru-RU.md)
-- [참고 자료 41](https://github.com/alibaba/open-code-review/blob/main/docs/i18n/README.zh-CN.md)
-- [참고 자료 42](https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/README.md)
-- [참고 자료 43](https://github.com/alibaba/open-code-review/blob/main/README.ja-JP.md)
-- [참고 자료 44](https://github.com/alibaba/open-code-review?aid=recBdDjRMiibwliNt)
-- [참고 자료 45](https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/opencode/README.md)
-- [참고 자료 46](https://zentor.ai/blog/alibaba-open-code-review)
-- [참고 자료 47](https://alibaba.github.io/open-code-review/)
-- [참고 자료 48](https://raw.githubusercontent.com/alibaba/open-code-review/main/README.md)
-- [참고 자료 49](https://www.star-history.com/alibaba/open-code-review/)
-- [참고 자료 50](https://en.wikipedia.org/wiki/Qwen)
-- [참고 자료 51](https://note.com/kling_lab/n/nfe09aeb03a1a?hl=en)
-- [참고 자료 52](https://en.wikipedia.org/wiki/Sky_Map)
-- [참고 자료 53](https://www.coddykit.com/pages/blog-detail?id=512957&slug=open-code-review-alibaba-s-battle-tested-ai-code-review-tool-with-11-801-github-)
-- [참고 자료 54](https://en.wikipedia.org/wiki/OpenTofu)
-- [참고 자료 55](https://en.wikipedia.org/wiki/Codex_(AI_agent))
-- [참고 자료 56](https://en.wikipedia.org/wiki/OpenSearch_(software))
 
 커버 이미지: [Beckett LeClair](https://commons.wikimedia.org/w/index.php?curid=182489025) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

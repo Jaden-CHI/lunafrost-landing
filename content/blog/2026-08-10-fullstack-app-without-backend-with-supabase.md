@@ -8,7 +8,6 @@ description: "Supabase를 활용해 별도의 백엔드 서버 없이 인증, �
 cover: "/images/posts/fullstack-app-without-backend-with-supabase/data-servers.webp"
 published: true
 ---
-
 # Supabase로 백엔드 없이 풀스택 앱 만들기
 
 "백엔드를 직접 짜야 한다"는 생각이 사이드 프로젝트의 발목을 잡은 경험, 한 번쯤 있지 않으신가요? Express 서버 세팅, 인증 로직 구현, DB 스키마 설계... 시작도 전에 지쳐버리는 그 느낌. Supabase는 바로 그 문제를 정면으로 해결합니다.
@@ -48,21 +47,22 @@ const supabase = createClient(
 
 환경변수 두 개만 있으면 프론트엔드에서 DB와 직접 통신할 준비가 완료됩니다.
 
-## 인증 구현: 10줄 이하로 끝내기
+## 인증 구현: 가입과 로그인 예시
 
 전통적인 방식이라면 JWT 발급 로직, 리프레시 토큰 관리, 미들웨어 설정까지 수십 줄의 코드가 필요합니다. Supabase에서는 다릅니다:
 
 ```typescript
+// 입력 폼에서 받은 passwordFromForm을 사용하며, 각 요청은 별도 이벤트에서 실행합니다.
 // 회원가입
-const { data, error } = await supabase.auth.signUp({
+const signup = await supabase.auth.signUp({
   email: 'user@example.com',
-  password: 'password123'
+  password: passwordFromForm
 })
 
 // 로그인
-const { data, error } = await supabase.auth.signInWithPassword({
+const login = await supabase.auth.signInWithPassword({
   email: 'user@example.com',
-  password: 'password123'
+  password: passwordFromForm
 })
 
 // 현재 유저 확인
@@ -78,13 +78,14 @@ const { data: { user } } = await supabase.auth.getUser()
 예를 들어, 사용자가 자신의 데이터만 읽을 수 있도록 정책을 설정할 수 있습니다:
 
 ```sql
+ALTER TABLE public.posts ENABLE ROW LEVEL SECURITY;
 -- 본인 데이터만 조회 허용
 CREATE POLICY "users can view own data"
   ON posts FOR SELECT
   USING (auth.uid() = user_id);
 ```
 
-이 한 줄의 SQL 정책으로 서버 미들웨어 없이도 데이터 접근 제어가 완성됩니다. RLS를 활성화하면 anon key가 노출되더라도 권한 없는 데이터 접근은 DB 레벨에서 차단됩니다.
+이 예시는 posts 테이블에 user_id가 있다는 전제로 작성한 조회 정책입니다. 기존 정책과 테이블 권한도 함께 확인해야 합니다. 쓰기 작업은 [Supabase의 작업별 정책 안내](https://supabase.com/docs/guides/database/postgres/row-level-security)에 따라 별도로 설계합니다.
 
 ## 실시간 기능 구현
 
@@ -105,15 +106,21 @@ const channel = supabase
 
 PostgreSQL의 변경 이벤트를 WebSocket으로 구독하는 구조입니다. DB에 데이터가 삽입되는 순간 연결된 모든 클라이언트에 실시간으로 전파됩니다.
 
+## 할 일 한 건으로 읽기와 쓰기 구분하기
+
+예를 들어 A가 만든 ‘세금계산서 확인’이라는 할 일을 B의 목록에서 숨겼다고 하자. 화면의 필터만으로는 데이터 접근 권한이 바뀌지 않는다. 테스트 프로젝트에 가상의 계정 두 개를 만들어 같은 조회를 실행하고, A에게만 해당 행이 보이는지 확인한다.
+
+그다음에는 A가 자신의 할 일 제목을 바꿀 수 있는지 따로 본다. 조회 정책만 정의한 상태에서 수정이 안 된다고 공개 범위를 넓히면 안 된다. 생성·수정·삭제 각각에 필요한 권한과 소유자 조건을 구분해 두면 실시간 화면의 문제와 저장 실패도 구별하기 쉽다.
+
 ## 언제 Supabase가 최선의 선택인가
 
-Supabase가 모든 상황의 정답은 아닙니다. 복잡한 비즈니스 로직이나 대규모 트랜잭션 처리가 필요하다면 여전히 전용 백엔드가 필요할 수 있습니다. 그러나 다음 시나리오라면 Supabase는 압도적으로 효율적입니다:
+Supabase가 모든 상황의 정답은 아닙니다. 복잡한 비즈니스 로직이나 대규모 트랜잭션 처리가 필요하다면 여전히 전용 백엔드가 필요할 수 있습니다. 다음 상황에서는 별도 서버를 만들기 전에 관리형 기능부터 검토해 볼 수 있습니다:
 
 - **빠른 MVP 검증**이 필요한 사이드 프로젝트
 - 1인 개발자 또는 소규모 팀의 SaaS 제품
 - 관계형 데이터 모델이 필요한 앱
 - 실시간 기능이 포함된 협업 도구
 
-인프라 고민 없이 아이디어를 코드로 빠르게 옮기고 싶다면, Supabase는 현재 존재하는 가장 강력한 도구 중 하나입니다. 백엔드를 직접 짜는 시간을 아껴 실제 사용자 가치를 만드는 데 집중하세요.
+시작 전에 소유자별 접근 규칙과 백업 복구 책임자를 정해 두세요. 별도 서버를 작성하지 않는다는 것과 백엔드 운영 책임이 없다는 것은 다릅니다.
 
 커버 이미지: [imgix](https://unsplash.com/photos/black-imgix-server-system-pgdaAwf6IJg) · [Unsplash License](https://unsplash.com/license). 데이터 서버 자료 사진이며 Supabase 제품 화면은 아닙니다.

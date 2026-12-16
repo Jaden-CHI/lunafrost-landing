@@ -15,63 +15,7 @@ description: >-
 cover: /images/posts/daily-2026-11-29/commons-166659933.webp
 published: true
 automated: true
-sources:
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://note.com/masahiko_studio/n/nd05750f7c299?hl=en'
-  - 'https://en.wikipedia.org/wiki/Nemotron'
-  - 'https://headsupai.io/ai-news-and-updates/this-month'
-  - 'https://tooldirectory.ai/blog/ai-tools-news-november-2026'
-  - 'https://iadecider.com/ai-news/2026/11'
-  - >-
-    https://innerwebsolutions.com/blog/ai-platform-statistics-november-2026-edition
-  - 'https://hellogrowth.ai/en/blog/ai-news-november-2026'
-  - 'https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html'
-  - 'https://en.wikipedia.org/wiki/Google_Antigravity'
-  - 'https://en.wikipedia.org/wiki/Claude_(language_model)'
-  - 'https://releasebot.io/updates/openai'
-  - 'https://en.wikipedia.org/wiki/GPT-5.5'
-  - >-
-    https://www.thehansindia.com/tech/upcoming-ai-updates-in-november-2026-major-developments-to-watch-1137527
-  - >-
-    https://dev.to/hiroki-ii-ai/ai-daily-digest-november-27-2026-gpt-56-gets-a-sunset-date-anthropic-rewrites-its-api-in-d86
-  - 'https://en.wikipedia.org/wiki/Anthropic'
-  - 'https://en.wikipedia.org/wiki/OpenAI_and_unions'
-  - >-
-    https://dev.to/paullovelace/github-copilot-just-stopped-being-a-vs-code-thing-bn2
-  - >-
-    https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/
-  - >-
-    https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9/
-  - 'https://github.blog/changelog/'
-  - 'https://www.agentcodex.dev/agents/github-copilot'
-  - 'https://www.aiformortals.co/ai-tools/github-copilot'
-  - >-
-    https://shattered.io/github-copilot-pricing-ai-credits-claude-codex-agents-2026/
-  - 'https://shattered.io/github-copilot-xcode-jetbrains-air-two-days-2026/'
-  - >-
-    https://tech.hub.ms/github-copilot/roundups/weekly-github-copilot-roundup-2026-11-16
-  - 'https://techbytes.app/posts/github-copilot-weekly-releases-november-2/'
-  - 'https://mer.vin/news/mai-code-2-and-six-more-mai-models-what-developers-get/'
-  - 'https://vdf.ai/blog/github-copilot-pricing/'
-  - 'https://enjoy.dev/blog/mai-code-2/'
-  - 'https://en.wikipedia.org/wiki/GitHub_Copilot'
-  - 'https://www.everydev.ai/tools/mai-code'
-  - 'https://en.wikipedia.org/wiki/Microsoft_AI'
-  - 'https://remyndai.com/blog/what-is-mai-code-2/'
-  - 'https://felloai.com/mai-code-2/'
-  - >-
-    https://shattered.io/mai-code-2-github-copilot-vs-code-jetbrains-two-models-seven-plans-nov-27/
-  - >-
-    https://fourweekmba.com/ai-claude-code-gets-mcp-server-skills-7-days-after-vs-code/
-  - 'https://releasebot.io/updates/anthropic/claude-code'
-  - 'https://releasebot.io/updates/anthropic'
-  - 'https://en.wikipedia.org/wiki/Claude_Mythos'
-  - 'https://en.wikipedia.org/wiki/Model_Context_Protocol'
-  - 'https://www.thecodew.com/2026/11/developer-tools-watch-november-26.html'
-  - >-
-    https://www.matthewswong.com/en/blog/skills-over-mcp-tasks-elicitation-file-uploads/
-  - 'https://news.sulat.com/2026/11/25/claude-mcp-skills/'
-  - 'https://dataphoenix.info/news/claude-skills-over-mcp-public-beta'
+sources: ["https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/","https://releasebot.io/updates/anthropic/claude-code"]
 editorialLane: updates
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -178,56 +122,14 @@ Microsoft는 "GPT-6.1 Sol 대비 98% 성능을 40% 비용으로"라는 수치를
 
 ---
 
+## 자동 완성과 저장소 단위 수정을 따로 채점하기
+
+한 줄의 날짜 형식을 바꾸는 과제와 공용 날짜 함수를 교체해 호출부까지 수정하는 과제를 구분한다. 첫 과제는 제안을 받아들이기까지의 시간, 두 번째는 수정하지 못한 호출부와 추가 리뷰 횟수가 중요하다.
+
+두 과제를 동일한 저장소 상태에서 시작하고 자동 완성으로 고친 줄 수를 점수로 쓰지 않는다. 공용 함수 한 곳만 바꿔 해결한 쪽이 열 파일에 같은 코드를 추가한 쪽보다 유지하기 쉬울 수 있다.
+
 ## 정리
 
 MAI Code 2 출시는 Microsoft가 Copilot의 모델 공급망 일부를 직접 통제하기 시작했다는 신호입니다. 개발자 입장에서 당장 확인해야 할 것은 두 가지입니다. 첫째, 현재 플랜에서 어느 모델을 쓸 수 있는지(특히 Flash의 Free 플랜 지원). 둘째, MAI-Code-1.1-Flash를 명시적으로 사용 중이라면 12월 18일 전에 전환 완료. 프로모션 가격은 2027년 5월까지만 유지되므로, 비용 추정도 그 이후를 기준으로 다시 계산해 두는 것이 좋습니다.
-
-
-## 참고 자료
-- [참고 자료 1](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 2](https://note.com/masahiko_studio/n/nd05750f7c299?hl=en)
-- [참고 자료 3](https://en.wikipedia.org/wiki/Nemotron)
-- [참고 자료 4](https://headsupai.io/ai-news-and-updates/this-month)
-- [참고 자료 5](https://tooldirectory.ai/blog/ai-tools-news-november-2026)
-- [참고 자료 6](https://iadecider.com/ai-news/2026/11)
-- [참고 자료 7](https://innerwebsolutions.com/blog/ai-platform-statistics-november-2026-edition)
-- [참고 자료 8](https://hellogrowth.ai/en/blog/ai-news-november-2026)
-- [참고 자료 9](https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html)
-- [참고 자료 10](https://en.wikipedia.org/wiki/Google_Antigravity)
-- [참고 자료 11](https://en.wikipedia.org/wiki/Claude_(language_model))
-- [참고 자료 12](https://releasebot.io/updates/openai)
-- [참고 자료 13](https://en.wikipedia.org/wiki/GPT-5.5)
-- [참고 자료 14](https://www.thehansindia.com/tech/upcoming-ai-updates-in-november-2026-major-developments-to-watch-1137527)
-- [참고 자료 15](https://dev.to/hiroki-ii-ai/ai-daily-digest-november-27-2026-gpt-56-gets-a-sunset-date-anthropic-rewrites-its-api-in-d86)
-- [참고 자료 16](https://en.wikipedia.org/wiki/Anthropic)
-- [참고 자료 17](https://en.wikipedia.org/wiki/OpenAI_and_unions)
-- [참고 자료 18](https://dev.to/paullovelace/github-copilot-just-stopped-being-a-vs-code-thing-bn2)
-- [참고 자료 19](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/)
-- [참고 자료 20](https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9/)
-- [참고 자료 21](https://github.blog/changelog/)
-- [참고 자료 22](https://www.agentcodex.dev/agents/github-copilot)
-- [참고 자료 23](https://www.aiformortals.co/ai-tools/github-copilot)
-- [참고 자료 24](https://shattered.io/github-copilot-pricing-ai-credits-claude-codex-agents-2026/)
-- [참고 자료 25](https://shattered.io/github-copilot-xcode-jetbrains-air-two-days-2026/)
-- [참고 자료 26](https://tech.hub.ms/github-copilot/roundups/weekly-github-copilot-roundup-2026-11-16)
-- [참고 자료 27](https://techbytes.app/posts/github-copilot-weekly-releases-november-2/)
-- [참고 자료 28](https://mer.vin/news/mai-code-2-and-six-more-mai-models-what-developers-get/)
-- [참고 자료 29](https://vdf.ai/blog/github-copilot-pricing/)
-- [참고 자료 30](https://enjoy.dev/blog/mai-code-2/)
-- [참고 자료 31](https://en.wikipedia.org/wiki/GitHub_Copilot)
-- [참고 자료 32](https://www.everydev.ai/tools/mai-code)
-- [참고 자료 33](https://en.wikipedia.org/wiki/Microsoft_AI)
-- [참고 자료 34](https://remyndai.com/blog/what-is-mai-code-2/)
-- [참고 자료 35](https://felloai.com/mai-code-2/)
-- [참고 자료 36](https://shattered.io/mai-code-2-github-copilot-vs-code-jetbrains-two-models-seven-plans-nov-27/)
-- [참고 자료 37](https://fourweekmba.com/ai-claude-code-gets-mcp-server-skills-7-days-after-vs-code/)
-- [참고 자료 38](https://releasebot.io/updates/anthropic/claude-code)
-- [참고 자료 39](https://releasebot.io/updates/anthropic)
-- [참고 자료 40](https://en.wikipedia.org/wiki/Claude_Mythos)
-- [참고 자료 41](https://en.wikipedia.org/wiki/Model_Context_Protocol)
-- [참고 자료 42](https://www.thecodew.com/2026/11/developer-tools-watch-november-26.html)
-- [참고 자료 43](https://www.matthewswong.com/en/blog/skills-over-mcp-tasks-elicitation-file-uploads/)
-- [참고 자료 44](https://news.sulat.com/2026/11/25/claude-mcp-skills/)
-- [참고 자료 45](https://dataphoenix.info/news/claude-skills-over-mcp-public-beta)
 
 커버 이미지: [PolarManne](https://commons.wikimedia.org/w/index.php?curid=166659933) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

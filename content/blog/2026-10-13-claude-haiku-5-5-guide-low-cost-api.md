@@ -16,39 +16,7 @@ description: >-
 cover: /images/posts/claude-haiku-5-5-guide-low-cost-api/commons-95608092.webp
 published: true
 automated: true
-sources:
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://openai.com/index/devday-2026-recap/'
-  - >-
-    https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://developers.openai.com/codex/changelog'
-  - 'https://developer.android.com/jetpack/androidx/releases/core'
-  - 'https://flutter.dev/blog'
-  - >-
-    https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - 'https://openai.com/news/product-releases/'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://code.claude.com/docs/en/whats-new'
-  - 'https://code.claude.com/docs/en/whats-new/2026-w16'
-  - 'https://code.claude.com/docs/en/changelog'
-  - 'https://code.claude.com/docs/en/whats-new/2026-w27'
-  - 'https://code.claude.com/docs/en/whats-new/2026-w14'
-  - 'https://code.claude.com/docs/en/whats-new/2026-w28'
-  - 'https://docs.anthropic.com/en/release-notes/overview'
-  - 'https://claude.com/blog/code-w-claude-sf-2026-sf'
-  - 'https://platform.claude.com/docs/en/models/haiku-5-5/overview'
-  - 'https://www.anthropic.com/claude-haiku-5-5'
-  - 'https://platform.claude.com/docs/en/about-claude/pricing'
-  - 'https://www.anthropic.com/claude/haiku'
-  - 'https://platform.claude.com/docs/en/models/haiku-4-5/overview'
-  - 'https://vercel.com/ai-gateway/models/claude-haiku-5.5'
-  - 'https://platform.claude.com/docs/en/models/opus-5/overview'
-  - 'https://claude.com/pricing'
-  - 'https://platform.claude.com/docs/en/models/opus-4-5/overview'
-  - 'https://platform.claude.com/docs/en/models/sonnet-5/overview'
+sources: ["https://www.anthropic.com/claude-haiku-5-5","https://platform.claude.com/docs/en/about-claude/pricing","https://platform.claude.com/docs/en/models/haiku-5-5/overview","https://support.claude.com/en/articles/12138966-release-notes","https://code.claude.com/docs/en/changelog"]
 recoveredAt: '2026-10-19T04:50:26.833Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -213,35 +181,10 @@ Haiku 5.5는 **호출 횟수가 많고 응답 길이가 짧으며 실시간성�
 
 [Claude Code 변경 로그](https://code.claude.com/docs/en/changelog)에 따르면 `claude-haiku-5-5`는 Anthropic API에서 기본 Haiku 모델로 지정되어 있으므로, Claude Code 사용자라면 이미 이 모델을 쓰고 있을 가능성이 높습니다.
 
-## 참고 자료
-- [공식 자료 1](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 2](https://openai.com/index/devday-2026-recap/)
-- [공식 자료 3](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
-- [공식 자료 4](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 5](https://developers.openai.com/codex/changelog)
-- [공식 자료 6](https://developer.android.com/jetpack/androidx/releases/core)
-- [공식 자료 7](https://flutter.dev/blog)
-- [공식 자료 8](https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/)
-- [공식 자료 9](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 10](https://openai.com/news/product-releases/)
-- [공식 자료 11](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 12](https://code.claude.com/docs/en/whats-new)
-- [공식 자료 13](https://code.claude.com/docs/en/whats-new/2026-w16)
-- [공식 자료 14](https://code.claude.com/docs/en/changelog)
-- [공식 자료 15](https://code.claude.com/docs/en/whats-new/2026-w27)
-- [공식 자료 16](https://code.claude.com/docs/en/whats-new/2026-w14)
-- [공식 자료 17](https://code.claude.com/docs/en/whats-new/2026-w28)
-- [공식 자료 18](https://docs.anthropic.com/en/release-notes/overview)
-- [공식 자료 19](https://claude.com/blog/code-w-claude-sf-2026-sf)
-- [공식 자료 20](https://platform.claude.com/docs/en/models/haiku-5-5/overview)
-- [공식 자료 21](https://www.anthropic.com/claude-haiku-5-5)
-- [공식 자료 22](https://platform.claude.com/docs/en/about-claude/pricing)
-- [공식 자료 23](https://www.anthropic.com/claude/haiku)
-- [공식 자료 24](https://platform.claude.com/docs/en/models/haiku-4-5/overview)
-- [공식 자료 25](https://vercel.com/ai-gateway/models/claude-haiku-5.5)
-- [공식 자료 26](https://platform.claude.com/docs/en/models/opus-5/overview)
-- [공식 자료 27](https://claude.com/pricing)
-- [공식 자료 28](https://platform.claude.com/docs/en/models/opus-4-5/overview)
-- [공식 자료 29](https://platform.claude.com/docs/en/models/sonnet-5/overview)
+## 저렴한 분류가 비싼 검토로 바뀌는 지점
+
+가령 하루 1,000건을 분류할 때 모델을 바꾸면 재검토 비율이 2%에서 5%가 된다고 가정하자. 하루 30건을 더 확인해야 하고 건당 2분이면 추가 작업은 1시간이다. 실제 모델의 오류율이 아니라 예산을 세우기 위한 계산이다.
+
+두 모델에 같은 문의 묶음을 주고 자동 처리된 건수, 사람이 고친 건수, 재시도 횟수를 기록한다. 하루 API 절감액과 추가 한 시간의 인건비를 같은 단위로 환산하면 작은 모델로 옮길 업무와 그대로 둘 업무를 나눌 수 있다.
 
 커버 이미지: [mikemacmarketing](https://commons.wikimedia.org/w/index.php?curid=95608092) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

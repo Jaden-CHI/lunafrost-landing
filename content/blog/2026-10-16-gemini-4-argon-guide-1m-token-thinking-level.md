@@ -19,56 +19,7 @@ cover: >-
   /images/posts/gemini-4-argon-guide-1m-token-thinking-level/commons-127063241.webp
 published: true
 automated: true
-sources:
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - >-
-    https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://community.openai.com/c/announcements/6'
-  - 'https://flutter.dev/blog'
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - 'https://developer.android.com/jetpack/androidx/releases/compose-material3'
-  - 'https://github.blog/changelog/'
-  - 'https://developer.apple.com/news/'
-  - 'https://developer.apple.com/news/releases/'
-  - 'https://openai.com/index/devday-2026-recap/'
-  - 'https://developer.apple.com/news/releases/?id=06182026b'
-  - 'https://developer.android.com/about/versions/17/qpr2/release-notes'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/
-  - 'https://developer.android.com/latest-updates'
-  - 'https://developer.android.com/studio/releases'
-  - 'https://openai.com/products/release-notes/'
-  - >-
-    https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/
-  - 'https://developers.googleblog.com/gemini-4-argon-for-robotics/'
-  - >-
-    https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/
-  - 'https://ai.google.dev/gemini-api/docs/models/gemini-4-argon'
-  - 'https://github.blog/changelog/2026-10-13-gemini-4-argon-in-github-copilot/'
-  - 'https://ai.google.dev/gemini-api/docs/latest-model'
-  - 'https://vercel.com/changelog/gemini-4-argon-now-available-on-ai-gateway'
-  - 'https://developers.googleblog.com/'
-  - >-
-    https://blog.google/intl/id-id/products/explore-get-answers/gemini-4-argon-dirancang-untuk-memecahkan-masalah-paling-kompleks/
-  - >-
-    https://community.openai.com/t/ultrafast-is-rolling-out-today-for-gpt-6-1-sol-in-the-api-codex-and-chatgpt-work/1404475
-  - 'https://developers.openai.com/api/docs/models/gpt-6.1-sol'
-  - 'https://openai.com/index/introducing-gpt-6-1-sol/'
-  - 'https://developers.openai.com/api/docs/pricing'
-  - >-
-    https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-20-974ac0734e053853
-  - 'https://developers.openai.com/api/docs/guides/ultrafast-mode'
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006
-  - 'https://openai.com/api-fast-mode/'
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006/7
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006/15
+sources: ["https://ai.google.dev/gemini-api/docs/changelog","https://ai.google.dev/gemini-api/docs/models/gemini-4-argon","https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/","https://ai.google.dev/gemini-api/docs/latest-model","https://vercel.com/changelog/gemini-4-argon-now-available-on-ai-gateway","https://github.blog/changelog/2026-10-13-gemini-4-argon-in-github-copilot/","https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"]
 recoveredAt: '2026-10-19T04:50:38.252Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -198,6 +149,12 @@ const result = streamText({
 
 ---
 
+## 긴 문서에서 놓친 문장과 잘못 추론한 답 구별하기
+
+가상의 배송 약관 첫 장에는 ‘기본 배송비 3천 원’, 마지막 장에는 ‘도서 지역은 별도 견적’이라고 쓴다. 제주 주문의 최종 배송비를 물었을 때 3천 원이라고 단정하면 먼저 근거 문장을 두 개 다 찾았는지 본다.
+
+예외 문장을 못 찾았다면 문서 위치를 바꿔 다시 묻고, 둘 다 찾았는데 결론이 틀렸다면 우선순위 규칙을 명확히 한다. 입력 길이나 사고 설정만 늘려서는 어느 단계가 원인인지 알기 어렵다.
+
 ## 실제 성능: 수치로 확인된 것만
 
 [Google 공식 블로그](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/)는 Google 내부 플랫폼 Antigravity에서 Argon을 사용한 팀들이 에이전트 코드 제출을 35% 이상 늘리면서 코드 롤백은 약 1/3 줄였다고 밝혔습니다.
@@ -222,46 +179,5 @@ const result = streamText({
 ## 어떤 상황에 어떤 설정을 쓸까
 
 빠른 의사결정을 위한 간단한 기준입니다. 배치 분류나 텍스트 변환처럼 비용이 중요한 작업은 `thinking_level: "low"`, 코드 리뷰나 API 연동 같은 일반 개발 업무는 `"medium"`, 알고리즘 설계·수학적 증명·대규모 리팩토링 계획처럼 정확도가 최우선인 작업은 `"high"`를 선택하면 됩니다. GitHub Copilot 환경이라면 모델 선택만으로도 Argon의 추론 능력을 바로 활용할 수 있습니다.
-
-
-## 참고 자료
-- [공식 자료 1](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 2](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 3](https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/)
-- [공식 자료 4](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 5](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 6](https://community.openai.com/c/announcements/6)
-- [공식 자료 7](https://flutter.dev/blog)
-- [공식 자료 8](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 9](https://developer.android.com/jetpack/androidx/releases/compose-material3)
-- [공식 자료 10](https://github.blog/changelog/)
-- [공식 자료 11](https://developer.apple.com/news/)
-- [공식 자료 12](https://developer.apple.com/news/releases/)
-- [공식 자료 13](https://openai.com/index/devday-2026-recap/)
-- [공식 자료 14](https://developer.apple.com/news/releases/?id=06182026b)
-- [공식 자료 15](https://developer.android.com/about/versions/17/qpr2/release-notes)
-- [공식 자료 16](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/)
-- [공식 자료 17](https://developer.android.com/latest-updates)
-- [공식 자료 18](https://developer.android.com/studio/releases)
-- [공식 자료 19](https://openai.com/products/release-notes/)
-- [공식 자료 20](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/)
-- [공식 자료 21](https://developers.googleblog.com/gemini-4-argon-for-robotics/)
-- [공식 자료 22](https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/)
-- [공식 자료 23](https://ai.google.dev/gemini-api/docs/models/gemini-4-argon)
-- [공식 자료 24](https://github.blog/changelog/2026-10-13-gemini-4-argon-in-github-copilot/)
-- [공식 자료 25](https://ai.google.dev/gemini-api/docs/latest-model)
-- [공식 자료 26](https://vercel.com/changelog/gemini-4-argon-now-available-on-ai-gateway)
-- [공식 자료 27](https://developers.googleblog.com/)
-- [공식 자료 28](https://blog.google/intl/id-id/products/explore-get-answers/gemini-4-argon-dirancang-untuk-memecahkan-masalah-paling-kompleks/)
-- [공식 자료 29](https://community.openai.com/t/ultrafast-is-rolling-out-today-for-gpt-6-1-sol-in-the-api-codex-and-chatgpt-work/1404475)
-- [공식 자료 30](https://developers.openai.com/api/docs/models/gpt-6.1-sol)
-- [공식 자료 31](https://openai.com/index/introducing-gpt-6-1-sol/)
-- [공식 자료 32](https://developers.openai.com/api/docs/pricing)
-- [공식 자료 33](https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-20-974ac0734e053853)
-- [공식 자료 34](https://developers.openai.com/api/docs/guides/ultrafast-mode)
-- [공식 자료 35](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006)
-- [공식 자료 36](https://openai.com/api-fast-mode/)
-- [공식 자료 37](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006/7)
-- [공식 자료 38](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006/15)
 
 커버 이미지: [Dave Ruske](https://commons.wikimedia.org/w/index.php?curid=127063241) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

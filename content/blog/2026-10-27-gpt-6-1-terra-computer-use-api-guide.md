@@ -17,33 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-10-27/commons-40028752.webp
 published: true
 automated: true
-sources:
-  - 'https://openai.com/news/product-releases/'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://openai.com/products/release-notes/'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://community.openai.com/c/announcements/6'
-  - >-
-    https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/
-  - 'https://www.anthropic.com/news'
-  - >-
-    https://github.blog/changelog/2025-12-01-copilot-spaces-public-spaces-and-code-view-support/
-  - 'https://developer.android.com/jetpack/androidx/releases/compose-material3'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://help.openai.com/en/articles/9624314-model-release-notes'
-  - 'https://openai.com/index/gpt-5-6/'
-  - 'https://developers.openai.com/api/docs/models/gpt-6.1-terra'
-  - 'https://openai.com/index/introducing-gpt-6-1-terra/'
-  - 'https://github.blog/changelog/2026-10-26-gpt-6-1-terra-in-github-copilot/'
-  - >-
-    https://community.openai.com/t/gpt-6-1-terra-delivering-fast-and-capable-computer-use-at-a-lower-price/1409900
-  - 'https://deploymentsafety.openai.com/gpt-6-1-terra'
-  - 'https://vercel.com/ai-gateway/models/gpt-6.1-terra'
-  - 'https://vercel.com/ai-gateway/models/gpt-6.1-terra-fast'
-  - 'https://vercel.com/changelog/gpt-6-1-terra-now-available-on-ai-gateway'
-  - 'https://openai.com/api/'
+sources: ["https://openai.com/index/introducing-gpt-6-1-terra/","https://developers.openai.com/api/docs/models/gpt-6.1-terra","https://openai.com/api/","https://vercel.com/ai-gateway/models/gpt-6.1-terra","https://vercel.com/ai-gateway/models/gpt-6.1-terra-fast","https://github.blog/changelog/2026-10-26-gpt-6-1-terra-in-github-copilot/"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: c-g.
@@ -187,34 +161,14 @@ Copilot Enterprise 및 Business 플랜 관리자는 **Copilot 설정 → 모델 
 
 ---
 
+## 화면 조작을 평가할 때 클릭 성공과 업무 성공 구분하기
+
+견적서 세 건을 임시 저장하는 과제를 만든다. 저장 버튼이 눌린 횟수 대신 목록을 다시 열었을 때 고객명·통화·수량이 맞는 초안이 정확히 세 건인지 센다. 두 번째 저장 직후 확인 창을 늦게 띄우면 중복 클릭도 살필 수 있다.
+
+발송 버튼은 시험 범위에서 제외하고 발송 직전 미리보기에서 멈추게 한다. 잘못 저장한 문서를 복구하는 시간까지 포함하면 단순 클릭 횟수로는 보이지 않는 검토 비용이 드러난다.
+
 ## 정리
 
 GPT-6.1 Terra는 가격, 속도, 에이전트 기능 세 축에서 균형을 맞춘 모델이다. 특히 **Computer Use와 Tool Calling을 실운영에서 쓰고 싶은 개발자**에게는 비용 측면에서 현실적인 선택지가 됐다. Vercel AI Gateway나 GitHub Copilot과의 통합이 공식 지원되므로, 기존 스택에 큰 변경 없이 도입을 검토해볼 수 있다.
-
-
-## 참고 자료
-- [공식 자료 1](https://openai.com/news/product-releases/)
-- [공식 자료 2](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 3](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 4](https://openai.com/products/release-notes/)
-- [공식 자료 5](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 6](https://community.openai.com/c/announcements/6)
-- [공식 자료 7](https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/)
-- [공식 자료 8](https://www.anthropic.com/news)
-- [공식 자료 9](https://github.blog/changelog/2025-12-01-copilot-spaces-public-spaces-and-code-view-support/)
-- [공식 자료 10](https://developer.android.com/jetpack/androidx/releases/compose-material3)
-- [공식 자료 11](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 12](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 13](https://help.openai.com/en/articles/9624314-model-release-notes)
-- [공식 자료 14](https://openai.com/index/gpt-5-6/)
-- [공식 자료 15](https://developers.openai.com/api/docs/models/gpt-6.1-terra)
-- [공식 자료 16](https://openai.com/index/introducing-gpt-6-1-terra/)
-- [공식 자료 17](https://github.blog/changelog/2026-10-26-gpt-6-1-terra-in-github-copilot/)
-- [공식 자료 18](https://community.openai.com/t/gpt-6-1-terra-delivering-fast-and-capable-computer-use-at-a-lower-price/1409900)
-- [공식 자료 19](https://deploymentsafety.openai.com/gpt-6-1-terra)
-- [공식 자료 20](https://vercel.com/ai-gateway/models/gpt-6.1-terra)
-- [공식 자료 21](https://vercel.com/ai-gateway/models/gpt-6.1-terra-fast)
-- [공식 자료 22](https://vercel.com/changelog/gpt-6-1-terra-now-available-on-ai-gateway)
-- [공식 자료 23](https://openai.com/api/)
 
 커버 이미지: [c-g.](https://commons.wikimedia.org/w/index.php?curid=40028752) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

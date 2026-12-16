@@ -19,64 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-11-14/commons-105212008.webp
 published: true
 automated: true
-sources:
-  - >-
-    https://dev.to/karleeov/top-5-trending-dev-tools-and-tutorials-for-november-1-2026-j1n
-  - 'https://en.wikipedia.org/wiki/OpenSUSE'
-  - 'https://github.com/harryzhanghk123/daily-open-source-2026-11-01'
-  - 'https://github.com/harryzhanghk123/daily-open-source-2026-11-06'
-  - 'https://github.com/harryzhanghk123/daily-open-source-2026-11-03'
-  - 'https://github.com/harryzhanghk123/daily-open-source-2026-11-08'
-  - >-
-    https://dev.to/akshaykurve/15-open-source-tools-every-developer-should-try-in-2026-d26
-  - 'https://graffersid.com/best-open-source-developer-tools/'
-  - 'https://daily.dev/blog/best-free-developer-tools/'
-  - 'https://www.shakudo.io/blog/best-ai-coding-assistants'
-  - 'https://blog.logrocket.com/ai-dev-tool-power-rankings/'
-  - 'https://en.wikipedia.org/wiki/Anysphere'
-  - 'https://en.wikipedia.org/wiki/Cognition_AI'
-  - 'https://www.producthunt.com/categories/ai-coding-agents'
-  - 'https://en.wikipedia.org/wiki/Cursor_(code_editor)'
-  - >-
-    https://winbuzzer.com/2026/11/12/google-launches-gemini-4-hydrogen-for-faster-ai-coding-xcxwbn/
-  - >-
-    https://www.josedacruz.com/2026/11/11/github-weekly-ai-agent-tools-trending-right-now-november-2-november-8-2026/
-  - 'https://www.buildmvpfast.com/articles/best-llms-2026-guide/coding-ai'
-  - 'https://www.unite.ai/best-llm-tools-to-run-models-locally/'
-  - 'https://pinggy.io/blog/top_5_local_llm_tools_and_models/'
-  - 'https://en.wikipedia.org/wiki/Ollama'
-  - >-
-    https://medium.com/@dremfind/the-best-local-ai-tools-in-2026-27-and-which-one-to-start-with-747a6f00fd43
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://en.wikipedia.org/wiki/Garak_(software)'
-  - 'https://www.storagereview.com/best/local-llm-tools'
-  - 'https://devtoollab.com/blog/top-5-local-llm-tools-models'
-  - 'https://en.wikipedia.org/wiki/Llama.cpp'
-  - 'https://github.com/HenryZ838978/deepseek-harness'
-  - >-
-    https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/mcp/mcp-client/README.md
-  - 'https://github.com/deepseek-ai/deepseek-harness/releases'
-  - >-
-    https://github.com/deepseek-ai/deepseek-harness/blob/master/apps/desktop/README.md
-  - >-
-    https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/sdk/client/README.md
-  - >-
-    https://github.com/deepseek-ai/deepseek-harness/blob/master/apps/desktop/README.zh.md
-  - >-
-    https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/README.md
-  - >-
-    https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/bundle/sdk-app/README.md
-  - >-
-    https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/sdk/README.md
-  - 'https://github.com/mudler/LocalAI/releases/tag/v4.11.0'
-  - 'https://github.com/SA-SUJON/LocalAI/releases/tag/v4.11.0'
-  - 'https://apps.umbrel.com/app/localai'
-  - 'https://github.com/mudler/LocalAI'
-  - 'https://github.com/mudler/LocalAI/releases'
-  - 'https://ai.miraheze.org/wiki/LocalAI'
-  - 'https://www.x-cmd.com/install/localai/'
-  - 'https://freedom.tech/posts/2026-10-02-localai-4-11-0/'
-  - 'https://aigearbase.com/tool/localai'
+sources: ["https://github.com/mudler/LocalAI","https://github.com/mudler/LocalAI/releases/tag/v4.11.0","https://github.com/mudler/LocalAI/releases","https://www.storagereview.com/best/local-llm-tools"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -213,52 +156,10 @@ LocalAI는 무료 오픈소스이며 GPU 없이 소비자급 하드웨어에서 
 
 개인 데스크톱에서 채팅 위주로 사용한다면 Ollama나 LM Studio가 더 빠른 시작점일 수 있습니다. LocalAI의 가치는 **서버·팀·멀티 모달리티** 조합에서 발휘됩니다.
 
+## 호환 주소 하나를 바꾼 뒤 확인할 세 요청
 
-## 참고 자료
-- [참고 자료 1](https://dev.to/karleeov/top-5-trending-dev-tools-and-tutorials-for-november-1-2026-j1n)
-- [참고 자료 2](https://en.wikipedia.org/wiki/OpenSUSE)
-- [참고 자료 3](https://github.com/harryzhanghk123/daily-open-source-2026-11-01)
-- [참고 자료 4](https://github.com/harryzhanghk123/daily-open-source-2026-11-06)
-- [참고 자료 5](https://github.com/harryzhanghk123/daily-open-source-2026-11-03)
-- [참고 자료 6](https://github.com/harryzhanghk123/daily-open-source-2026-11-08)
-- [참고 자료 7](https://dev.to/akshaykurve/15-open-source-tools-every-developer-should-try-in-2026-d26)
-- [참고 자료 8](https://graffersid.com/best-open-source-developer-tools/)
-- [참고 자료 9](https://daily.dev/blog/best-free-developer-tools/)
-- [참고 자료 10](https://www.shakudo.io/blog/best-ai-coding-assistants)
-- [참고 자료 11](https://blog.logrocket.com/ai-dev-tool-power-rankings/)
-- [참고 자료 12](https://en.wikipedia.org/wiki/Anysphere)
-- [참고 자료 13](https://en.wikipedia.org/wiki/Cognition_AI)
-- [참고 자료 14](https://www.producthunt.com/categories/ai-coding-agents)
-- [참고 자료 15](https://en.wikipedia.org/wiki/Cursor_(code_editor))
-- [참고 자료 16](https://winbuzzer.com/2026/11/12/google-launches-gemini-4-hydrogen-for-faster-ai-coding-xcxwbn/)
-- [참고 자료 17](https://www.josedacruz.com/2026/11/11/github-weekly-ai-agent-tools-trending-right-now-november-2-november-8-2026/)
-- [참고 자료 18](https://www.buildmvpfast.com/articles/best-llms-2026-guide/coding-ai)
-- [참고 자료 19](https://www.unite.ai/best-llm-tools-to-run-models-locally/)
-- [참고 자료 20](https://pinggy.io/blog/top_5_local_llm_tools_and_models/)
-- [참고 자료 21](https://en.wikipedia.org/wiki/Ollama)
-- [참고 자료 22](https://medium.com/@dremfind/the-best-local-ai-tools-in-2026-27-and-which-one-to-start-with-747a6f00fd43)
-- [참고 자료 23](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 24](https://en.wikipedia.org/wiki/Garak_(software))
-- [참고 자료 25](https://www.storagereview.com/best/local-llm-tools)
-- [참고 자료 26](https://devtoollab.com/blog/top-5-local-llm-tools-models)
-- [참고 자료 27](https://en.wikipedia.org/wiki/Llama.cpp)
-- [참고 자료 28](https://github.com/HenryZ838978/deepseek-harness)
-- [참고 자료 29](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/mcp/mcp-client/README.md)
-- [참고 자료 30](https://github.com/deepseek-ai/deepseek-harness/releases)
-- [참고 자료 31](https://github.com/deepseek-ai/deepseek-harness/blob/master/apps/desktop/README.md)
-- [참고 자료 32](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/sdk/client/README.md)
-- [참고 자료 33](https://github.com/deepseek-ai/deepseek-harness/blob/master/apps/desktop/README.zh.md)
-- [참고 자료 34](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/README.md)
-- [참고 자료 35](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/bundle/sdk-app/README.md)
-- [참고 자료 36](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/sdk/README.md)
-- [참고 자료 37](https://github.com/mudler/LocalAI/releases/tag/v4.11.0)
-- [참고 자료 38](https://github.com/SA-SUJON/LocalAI/releases/tag/v4.11.0)
-- [참고 자료 39](https://apps.umbrel.com/app/localai)
-- [참고 자료 40](https://github.com/mudler/LocalAI)
-- [참고 자료 41](https://github.com/mudler/LocalAI/releases)
-- [참고 자료 42](https://ai.miraheze.org/wiki/LocalAI)
-- [참고 자료 43](https://www.x-cmd.com/install/localai/)
-- [참고 자료 44](https://freedom.tech/posts/2026-10-02-localai-4-11-0/)
-- [참고 자료 45](https://aigearbase.com/tool/localai)
+짧은 한국어 문장에 답하는 요청, 빈 배열을 허용하는 구조화 요청, 중간에 취소하는 스트리밍 요청을 차례로 준비한다. 첫 요청만 성공하면 일반 채팅 연결은 확인할 수 있지만 기존 앱 전체가 호환된다는 뜻은 아니다.
+
+특히 취소 후 다음 요청을 보내 대기 시간이 누적되는지 본다. 첫 실행의 모델 적재 시간과 이미 적재된 뒤의 응답 시간을 분리해야 상시 서버와 가끔 켜는 개발용 PC를 공정하게 비교할 수 있다.
 
 커버 이미지: [walknboston](https://commons.wikimedia.org/w/index.php?curid=105212008) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

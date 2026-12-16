@@ -17,50 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-12/commons-64390166.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/606'
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/604'
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-147k-star-spec-driven-toolkit-to-a-2-78-tri-5130021
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-110k-star-agent-management-platform-to-a-38-5130017
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-40k-star-ai-engineering-hub-to-a-6k-star-ai-5130014
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025
-  - 'https://github.com/explore'
-  - 'https://en.wikipedia.org/wiki/Atom_(text_editor)'
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=5130015&slug=github-trending-november-2026-from-an-8k-star-rust-desktop-agent-to-a-92k-star-w
-  - 'https://github.com/kouweizhu/agents-radar/issues/886'
-  - 'https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026'
-  - 'https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175'
-  - >-
-    https://shop.zimaspace.com/blogs/tech-ai-hub/top-10-open-source-local-ai-agent-projects-to-watch-in-2026
-  - 'https://github.com/topics/local-ai-agent'
-  - 'https://github.com/topics/ai-browser'
-  - 'https://github.com/topics/ai-browser-agent'
-  - 'https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/'
-  - >-
-    https://www.nocobase.com/en/blog/6-github-top-open-source-ai-tools-for-ai-agents
-  - 'https://ai.miraheze.org/wiki/Browser_Use'
-  - 'https://github.com/browser-use/browser-use'
-  - 'https://www.aipotluck.org/product/browser-use'
-  - 'https://github.com/browser-use/browser-use/blob/main/README.md'
-  - 'https://github.com/browser-use/browser-use/blob/main/AGENTS.md'
-  - 'https://en.wikipedia.org/wiki/Modernizr'
-  - 'https://en.wikipedia.org/wiki/PyScript'
-  - 'https://en.wikipedia.org/wiki/Floorp'
-  - 'https://en.wikipedia.org/wiki/DotNetBrowser'
-  - 'https://github.com/D4Vinci/Scrapling?tab=readme-ov-file'
-  - 'https://github.com/D4Vinci/Scrapling/blob/main/README.md'
-  - 'https://github.com/D4Vinci/Scrapling/blob/main/docs/README_FR.md'
-  - 'https://github.com/D4Vinci/Scrapling/blob/main/docs/README_RU.md'
-  - 'https://github.com/D4Vinci/Scrapling/blob/main/docs/README_JP.md'
-  - 'https://github.com/D4Vinci/Scrapling/blob/main/docs/README_DE.md'
-  - 'https://github.com/D4Vinci/Scrapling/blob/main/docs/README_ES.md'
-  - 'https://github.com/D4Vinci/Scrapling/blob/main/docs/README_PT_BR.md'
-  - 'https://platform.beeknoee.com/github/D4Vinci/Scrapling'
+sources: ["https://github.com/browser-use/browser-use","https://www.aipotluck.org/product/browser-use","https://github.com/browser-use/browser-use/blob/main/README.md","https://github.com/browser-use/browser-use/blob/main/AGENTS.md","https://browser-use.com"]
 editorialLane: github
 recoveredAt: '2026-11-14T02:03:50.921Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
@@ -212,43 +169,10 @@ README에는 클라우드 브라우저 사용 요금으로 **시간당 $0.02**�
 
 > 직접 실행 및 태스크 성공률을 검증하지 않았으므로, 실사용 성능은 개인 환경에서 별도 검증이 필요합니다.
 
+## 페이지를 읽는 일과 조작하는 일을 나눠 보기
 
-## 참고 자료
-- [참고 자료 1](https://github.com/marc-ko/daily-trending-repo/issues/606)
-- [참고 자료 2](https://github.com/marc-ko/daily-trending-repo/issues/604)
-- [참고 자료 3](https://www.coddykit.com/blog/github-trending-november-2026-from-a-147k-star-spec-driven-toolkit-to-a-2-78-tri-5130021)
-- [참고 자료 4](https://www.coddykit.com/blog/github-trending-november-2026-from-a-110k-star-agent-management-platform-to-a-38-5130017)
-- [참고 자료 5](https://www.coddykit.com/blog/github-trending-november-2026-from-a-40k-star-ai-engineering-hub-to-a-6k-star-ai-5130014)
-- [참고 자료 6](https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025)
-- [참고 자료 7](https://github.com/explore)
-- [참고 자료 8](https://en.wikipedia.org/wiki/Atom_(text_editor))
-- [참고 자료 9](https://www.coddykit.com/pages/blog-detail?id=5130015&slug=github-trending-november-2026-from-an-8k-star-rust-desktop-agent-to-a-92k-star-w)
-- [참고 자료 10](https://github.com/kouweizhu/agents-radar/issues/886)
-- [참고 자료 11](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026)
-- [참고 자료 12](https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175)
-- [참고 자료 13](https://shop.zimaspace.com/blogs/tech-ai-hub/top-10-open-source-local-ai-agent-projects-to-watch-in-2026)
-- [참고 자료 14](https://github.com/topics/local-ai-agent)
-- [참고 자료 15](https://github.com/topics/ai-browser)
-- [참고 자료 16](https://github.com/topics/ai-browser-agent)
-- [참고 자료 17](https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/)
-- [참고 자료 18](https://www.nocobase.com/en/blog/6-github-top-open-source-ai-tools-for-ai-agents)
-- [참고 자료 19](https://ai.miraheze.org/wiki/Browser_Use)
-- [참고 자료 20](https://github.com/browser-use/browser-use)
-- [참고 자료 21](https://www.aipotluck.org/product/browser-use)
-- [참고 자료 22](https://github.com/browser-use/browser-use/blob/main/README.md)
-- [참고 자료 23](https://github.com/browser-use/browser-use/blob/main/AGENTS.md)
-- [참고 자료 24](https://en.wikipedia.org/wiki/Modernizr)
-- [참고 자료 25](https://en.wikipedia.org/wiki/PyScript)
-- [참고 자료 26](https://en.wikipedia.org/wiki/Floorp)
-- [참고 자료 27](https://en.wikipedia.org/wiki/DotNetBrowser)
-- [참고 자료 28](https://github.com/D4Vinci/Scrapling?tab=readme-ov-file)
-- [참고 자료 29](https://github.com/D4Vinci/Scrapling/blob/main/README.md)
-- [참고 자료 30](https://github.com/D4Vinci/Scrapling/blob/main/docs/README_FR.md)
-- [참고 자료 31](https://github.com/D4Vinci/Scrapling/blob/main/docs/README_RU.md)
-- [참고 자료 32](https://github.com/D4Vinci/Scrapling/blob/main/docs/README_JP.md)
-- [참고 자료 33](https://github.com/D4Vinci/Scrapling/blob/main/docs/README_DE.md)
-- [참고 자료 34](https://github.com/D4Vinci/Scrapling/blob/main/docs/README_ES.md)
-- [참고 자료 35](https://github.com/D4Vinci/Scrapling/blob/main/docs/README_PT_BR.md)
-- [참고 자료 36](https://platform.beeknoee.com/github/D4Vinci/Scrapling)
+공개 행사 일정에서 다음 달 행사명을 모을 때 주소만 바꿔 목록을 받을 수 있다면 단순 추출부터 시험한다. 지역을 선택해야만 일정이 표시되고 선택 결과에 따라 다음 버튼이 달라지면 브라우저 조작의 가치가 생긴다.
+
+선택 직후 이전 지역의 목록이 잠시 남는 경우를 대비해 결과 제목과 선택 지역의 일치 여부를 먼저 본다. 고정된 대기 시간을 늘리는 것보다 화면이 어떤 상태가 되어야 읽을 수 있는지 정하는 편이 명확하다.
 
 커버 이미지: [Therringshaw](https://commons.wikimedia.org/w/index.php?curid=64390166) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

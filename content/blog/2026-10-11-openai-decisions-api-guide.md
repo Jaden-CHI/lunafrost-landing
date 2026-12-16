@@ -16,44 +16,7 @@ description: >-
 cover: /images/posts/openai-decisions-api-guide/ai-agi-pattern.webp
 published: true
 automated: true
-sources:
-  - 'https://openai.com/index/devday-2026-recap/'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - 'https://developer.android.com/jetpack/androidx/releases/benchmark'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - >-
-    https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://developers.openai.com/codex/changelog'
-  - 'https://community.openai.com/c/announcements/6'
-  - >-
-    https://developer.android.com/blog/posts/top-ai-on-android-updates-for-building-intelligent-experiences-from-google-i-o-26
-  - 'https://openai.com/index/wrtn/'
-  - >-
-    https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026/
-  - 'https://openai.com/news/product-releases/'
-  - >-
-    https://blog.google/intl/en-in/products/platforms/new-tools-to-power-your-creation-journey-from-start-to-finish/
-  - 'https://community.vercel.com/t/i-built-3-mini-apps-as-a-solo-developer/47852'
-  - 'https://developers.openai.com/'
-  - >-
-    https://blog.google/outreach-initiatives/entrepreneurs/korean-startup-founders/
-  - 'https://openai.com/devday/2026/'
-  - 'https://vercel.com/i/openai-devday-2026'
-  - >-
-    https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877
-  - 'https://developers.openai.com/api/docs/guides/decisions'
-  - 'https://developers.openai.com/api/docs/guides/latest-model'
-  - >-
-    https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877/10
-  - 'https://vercel.com/ai-gateway/models/gpt-6-luna-decisions'
-  - 'https://vercel.com/i/what-is-openai-decisions-api'
-  - 'https://openai.com/index/practical-guide-building-gpt-6/'
-  - >-
-    https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877?page=2
+sources: ["https://openai.com/index/devday-2026-recap/","https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877","https://developers.openai.com/api/docs/guides/decisions","https://vercel.com/ai-gateway/models/gpt-6-luna-decisions","https://developers.openai.com/api/docs/guides/latest-model","https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877/10","https://developers.openai.com/api/docs/changelog","https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877?page=2"]
 coverAlt: 범용 인공지능을 시각화한 입체 패턴
 coverCredit:
   author: Google DeepMind / Wes Cockx
@@ -206,34 +169,10 @@ Next.js 기반 SaaS에서 서버 액션과 조합하면 추가 모델 호출 없
 
 Decisions API는 **"답이 정해진 질문"을 빠르게 대량으로 처리해야 할 때** 가장 빛난다. 자유 형식 텍스트 생성이 필요 없는 분류·모더레이션·라우팅 레이어에 먼저 적용해 보고, 기존 Responses API 호출과 응답 시간을 직접 비교해 보는 것을 권장한다.
 
-## 참고 자료
-- [공식 자료 1](https://openai.com/index/devday-2026-recap/)
-- [공식 자료 2](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 3](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 4](https://developer.android.com/jetpack/androidx/releases/benchmark)
-- [공식 자료 5](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 6](https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/)
-- [공식 자료 7](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 8](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 9](https://developers.openai.com/codex/changelog)
-- [공식 자료 10](https://community.openai.com/c/announcements/6)
-- [공식 자료 11](https://developer.android.com/blog/posts/top-ai-on-android-updates-for-building-intelligent-experiences-from-google-i-o-26)
-- [공식 자료 12](https://openai.com/index/wrtn/)
-- [공식 자료 13](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026/)
-- [공식 자료 14](https://openai.com/news/product-releases/)
-- [공식 자료 15](https://blog.google/intl/en-in/products/platforms/new-tools-to-power-your-creation-journey-from-start-to-finish/)
-- [공식 자료 16](https://community.vercel.com/t/i-built-3-mini-apps-as-a-solo-developer/47852)
-- [공식 자료 17](https://developers.openai.com/)
-- [공식 자료 18](https://blog.google/outreach-initiatives/entrepreneurs/korean-startup-founders/)
-- [공식 자료 19](https://openai.com/devday/2026/)
-- [공식 자료 20](https://vercel.com/i/openai-devday-2026)
-- [공식 자료 21](https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877)
-- [공식 자료 22](https://developers.openai.com/api/docs/guides/decisions)
-- [공식 자료 23](https://developers.openai.com/api/docs/guides/latest-model)
-- [공식 자료 24](https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877/10)
-- [공식 자료 25](https://vercel.com/ai-gateway/models/gpt-6-luna-decisions)
-- [공식 자료 26](https://vercel.com/i/what-is-openai-decisions-api)
-- [공식 자료 27](https://openai.com/index/practical-guide-building-gpt-6/)
-- [공식 자료 28](https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877?page=2)
+## 분류 정답보다 오판 비용부터 표로 만들기
+
+환불 문의를 ‘일반 안내’와 ‘담당자 검토’로 나누는 예다. 가상의 문의 100건 중 95건이 일반 안내라면 전부 일반으로 보내도 정확도는 95%다. 하지만 검토가 꼭 필요한 다섯 건을 모두 놓친다.
+
+평가표에는 전체 정확도 옆에 ‘검토가 필요한데 통과한 건수’와 ‘일반 문의인데 검토로 보낸 건수’를 나란히 둔다. 전자는 고객 피해와, 후자는 검토 인력과 연결된다. 정책이 바뀌면 모델을 교체하기 전에 정답표부터 수정해야 한다.
 
 커버 이미지: [Google DeepMind / Wes Cockx](https://unsplash.com/photos/background-pattern-0vw8EOgHsYY) · [Unsplash License](https://unsplash.com/license). 본문 이해를 돕기 위한 자료 이미지입니다.

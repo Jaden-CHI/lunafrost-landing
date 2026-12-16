@@ -16,52 +16,7 @@ description: >-
 cover: /images/posts/daily-2026-10-23/commons-84921981.webp
 published: true
 automated: true
-sources:
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://openai.com/index/introducing-our-next-generation-audio-models/'
-  - 'https://developers.openai.com/api/docs/models/gpt-4o-audio-preview'
-  - 'https://openai.com/index/introducing-the-realtime-api/'
-  - 'https://developers.openai.com/api/docs/guides/text-to-speech'
-  - 'https://developers.openai.com/api/docs/models/gpt-4o'
-  - 'https://openai.com/index/introducing-gpt-realtime/'
-  - >-
-    https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553
-  - 'https://openai.com/index/hello-gpt-4o/'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://www.anthropic.com/news'
-  - 'https://www.anthropic.com/claude-haiku-5-5'
-  - 'https://claude.com/docs/cowork/changelog'
-  - 'https://code.claude.com/docs/en/changelog'
-  - >-
-    https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build
-  - 'https://claude.com/resources/articles'
-  - 'https://www.anthropic.com/system-cards'
-  - 'https://www.anthropic.com/news/announcements'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://ai.google.dev/gemini-api/docs/deprecations'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/
-  - 'https://blog.google/innovation-and-ai/products/'
-  - 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/'
-  - 'https://discuss.ai.google.dev/latest?page=1'
-  - 'https://blog.google/innovation-and-ai/technology/ai/'
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - >-
-    https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/
-  - >-
-    https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/
-  - 'https://code.claude.com/docs/en/workflows'
-  - 'https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows'
-  - 'https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration'
-  - 'https://platform.claude.com/docs/en/managed-agents/workflow-runs'
-  - >-
-    https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day
-  - 'https://platform.claude.com/docs/en/managed-agents/agent-setup'
-  - 'https://claude.com/resources'
-  - 'https://code.claude.com/docs/en/features-overview'
+sources: ["https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration","https://platform.claude.com/docs/en/managed-agents/workflow-runs","https://code.claude.com/docs/en/workflows","https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows","https://platform.claude.com/docs/en/release-notes/overview"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: Krzysztof Gojowy
@@ -231,51 +186,16 @@ return { totalReviewed: contracts.length, flagged: verified };
 
 ---
 
+## 분기 수보다 합치는 규칙이 먼저다
+
+경쟁사 가격 조사에서 두 작업자가 같은 상품을 각각 월 12달러와 월 10달러로 기록했다고 하자. 둘의 평균인 11달러는 실제로 결제할 수 없는 금액일 수 있다. 결제 주기와 세금 포함 여부, 관측일을 한 묶음으로 반환하게 한다.
+
+연간 계약을 월 단위로 환산한 값이라면 별도 열로 옮긴다. 조건이 같은데도 금액이 다르면 그 상품만 재검토한다. 전체 작업을 새로 시작하지 않도록 불일치 항목에만 재조사 예산을 배정한다.
+
 ## 정리
 
 동적 워크플로는 "에이전트 하나로 감당 안 되는 규모"를 다루기 위한 구조적 해법이다. 핵심은 오케스트레이션 로직을 스크립트로 분리해 서버가 백그라운드에서 실행한다는 점이며, 덕분에 중간 결과가 리드 에이전트 컨텍스트를 오염시키지 않고 수백 개 에이전트를 안정적으로 조율할 수 있다.
 
 현재 베타 단계이므로 GA 이전에 API 인터페이스가 바뀔 수 있다. 프로덕션 도입 전 [공식 릴리즈 노트](https://platform.claude.com/docs/en/release-notes/overview)를 주기적으로 확인하는 것을 권장한다.
-
-
-## 참고 자료
-- [공식 자료 1](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 2](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 3](https://openai.com/index/introducing-our-next-generation-audio-models/)
-- [공식 자료 4](https://developers.openai.com/api/docs/models/gpt-4o-audio-preview)
-- [공식 자료 5](https://openai.com/index/introducing-the-realtime-api/)
-- [공식 자료 6](https://developers.openai.com/api/docs/guides/text-to-speech)
-- [공식 자료 7](https://developers.openai.com/api/docs/models/gpt-4o)
-- [공식 자료 8](https://openai.com/index/introducing-gpt-realtime/)
-- [공식 자료 9](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553)
-- [공식 자료 10](https://openai.com/index/hello-gpt-4o/)
-- [공식 자료 11](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 12](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 13](https://www.anthropic.com/news)
-- [공식 자료 14](https://www.anthropic.com/claude-haiku-5-5)
-- [공식 자료 15](https://claude.com/docs/cowork/changelog)
-- [공식 자료 16](https://code.claude.com/docs/en/changelog)
-- [공식 자료 17](https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build)
-- [공식 자료 18](https://claude.com/resources/articles)
-- [공식 자료 19](https://www.anthropic.com/system-cards)
-- [공식 자료 20](https://www.anthropic.com/news/announcements)
-- [공식 자료 21](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 22](https://ai.google.dev/gemini-api/docs/deprecations)
-- [공식 자료 23](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/)
-- [공식 자료 24](https://blog.google/innovation-and-ai/products/)
-- [공식 자료 25](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
-- [공식 자료 26](https://discuss.ai.google.dev/latest?page=1)
-- [공식 자료 27](https://blog.google/innovation-and-ai/technology/ai/)
-- [공식 자료 28](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 29](https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/)
-- [공식 자료 30](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/)
-- [공식 자료 31](https://code.claude.com/docs/en/workflows)
-- [공식 자료 32](https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows)
-- [공식 자료 33](https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration)
-- [공식 자료 34](https://platform.claude.com/docs/en/managed-agents/workflow-runs)
-- [공식 자료 35](https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day)
-- [공식 자료 36](https://platform.claude.com/docs/en/managed-agents/agent-setup)
-- [공식 자료 37](https://claude.com/resources)
-- [공식 자료 38](https://code.claude.com/docs/en/features-overview)
 
 커버 이미지: [Krzysztof Gojowy](https://commons.wikimedia.org/w/index.php?curid=84921981) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

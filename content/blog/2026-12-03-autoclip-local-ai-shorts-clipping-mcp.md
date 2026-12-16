@@ -18,64 +18,7 @@ description: >-
 cover: /images/posts/daily-2026-12-03/commons-192577834.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/Chestnuts-Sisyphus/gittok/issues/2167'
-  - 'https://github.com/Rain1er/trending/issues/453'
-  - 'https://github.com/trending'
-  - 'https://en.wikipedia.org/wiki/TLDR_Pages'
-  - 'https://dailylaunch.org/month/2026-12'
-  - 'https://github.com/explore'
-  - 'https://en.wikipedia.org/wiki/Atom_(text_editor)'
-  - 'https://gitstock.org/trending/2026-12-01'
-  - 'https://gitstock.org/trending/2026-12-02'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1188'
-  - 'https://github.com/Zijian-Ni/awesome-ai-agents-2026'
-  - 'https://github.com/brick-blue/awesome-ai-agents-2026'
-  - 'https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026'
-  - 'https://github.com/topics/ai-browser-agent'
-  - 'https://github.com/topics/local-ai-agent'
-  - 'https://github.com/topics/computer-use'
-  - 'https://en.wikipedia.org/wiki/CrewAI'
-  - 'https://github.com/nanobrowser/nanobrowser'
-  - 'https://github.com/webbrain-one/webbrain'
-  - 'https://github.com/google-labs-code/stitch-skills'
-  - 'https://github.com/google-labs-code/stitch-skills/blob/main/README.md'
-  - >-
-    https://github.com/google-labs-code/stitch-skills/tree/e8df14454755cbd8d1a7f96e2b7caae32f2eace1/skills/stitch-loop
-  - >-
-    https://github.com/google-labs-code/stitch-skills/blob/main/skills/design-md/SKILL.md
-  - >-
-    https://github.com/google-labs-code/stitch-skills/blob/main/plugins/stitch-utilities/skills/design-md/SKILL.md
-  - >-
-    https://github.com/google-labs-code/stitch-skills/blob/main/plugins/stitch-design/skills/code-to-design/SKILL.md
-  - 'https://hysenlabs.com/projects/google-labs-code-stitch-skills'
-  - 'https://news.sulat.com/2026/11/16/google-stitch-skills/'
-  - >-
-    https://explainx.ai/blog/google-stitch-skills-agent-skills-mcp-claude-code-cursor-install-2026
-  - 'https://github.com/zhouxiaoka/autoclip'
-  - 'https://github.com/zhouxiaoka/autoclip/blob/main/docs/images/README.md'
-  - 'https://github.com/zhouxiaoka'
-  - 'https://github.com/zhouxiaoka/autoclip/tree/main'
-  - 'https://github.com/zhouxiaoka/autoclip/blob/main/docs/OPENCODE.en.md'
-  - 'https://github.com/zhouxiaoka/autoclip/blob/main/README.md'
-  - 'https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md'
-  - 'https://github.com/zhouxiaoka/autoclip/blob/main/README-RU.md'
-  - 'https://zhouxiaoka.github.io/autoclip_intro/en/'
-  - 'https://ai-tldr.dev/tools/autoclip/'
-  - 'https://github.com/zhouxiaoka/autoclip/pull/738'
-  - 'https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.0'
-  - 'https://github.com/zhouxiaoka/autoclip/releases'
-  - 'https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE'
-  - 'https://github.com/zhouxiaoka/autoclip_mvp'
-  - 'https://autoclip.tv/en/'
-  - 'https://www.star-history.com/google-labs-code/stitch-skills/'
-  - 'https://github.com/the-book-of-ai/source/issues/90'
-  - 'https://aimple.io/trending/2026-11-18-trending-38'
-  - 'https://open-design.ai/skills/google-labs-code-stitch-code-to-design/'
-  - 'https://trendoday.com/github/repo/google-labs-code/stitch-skills'
-  - 'https://gh-proxy.com/en/blog/stitch-skills'
-  - 'https://pyshine.com/Stitch-Skills-Google-Stitch-Agent-Skills-Design-to-Code/'
-  - 'https://en.wikipedia.org/wiki/MIT_App_Inventor'
+sources: ["https://github.com/zhouxiaoka/autoclip","https://github.com/zhouxiaoka/autoclip/blob/main/README.md","https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.0","https://github.com/zhouxiaoka/autoclip/releases","https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md","https://github.com/zhouxiaoka/autoclip/blob/main/docs/OPENCODE.en.md","https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -106,7 +49,7 @@ coverCredit:
 
 기존 블로그에서 다룬 영상 도구들(`MiniMax H3`, `Wan 2.2`, `SwarmUI`)은 모두 "텍스트 프롬프트 → 영상 생성" 계열입니다. AutoClip은 방향이 완전히 다릅니다. **이미 있는 긴 영상을 AI가 분석해 하이라이트 구간을 추려내는** 편집 자동화 도구입니다.
 
-[공식 소개 페이지](https://zhouxiaoka.github.io/autoclip_intro/en/)에 따르면, AutoClip은 팟캐스트·인터뷰·게임 스트림에서 스마트 리프레이밍·자막·커버·제목을 모두 처리하며, 구독료와 페이월이 없는 OpusClip 오픈소스 대안을 표방합니다.
+사용할 기능과 지원 형식은 [AutoClip 저장소](https://github.com/zhouxiaoka/autoclip)의 해당 버전 안내와 대조합니다.
 
 [README](https://github.com/zhouxiaoka/autoclip/blob/main/README.md)가 명시하는 출력 타겟은 TikTok·Instagram 릴스·YouTube Shorts·더우인·샤오홍슈이며, 자막·커버·게시 문구까지 함께 생성합니다.
 
@@ -213,59 +156,10 @@ autoclip mcp install opencode
 
 긴 영상 자산을 가진 크리에이터라면 로컬 모델 조합으로 비용 없이 파이프라인을 먼저 검증해 보고, 하이라이트 품질이 중요한 작업에서 클라우드 비전 모델로 전환하는 단계적 접근이 현실적입니다.
 
+## 하이라이트 앞 5초가 결론을 뒤집는 경우
 
-## 참고 자료
-- [참고 자료 1](https://github.com/Chestnuts-Sisyphus/gittok/issues/2167)
-- [참고 자료 2](https://github.com/Rain1er/trending/issues/453)
-- [참고 자료 3](https://github.com/trending)
-- [참고 자료 4](https://en.wikipedia.org/wiki/TLDR_Pages)
-- [참고 자료 5](https://dailylaunch.org/month/2026-12)
-- [참고 자료 6](https://github.com/explore)
-- [참고 자료 7](https://en.wikipedia.org/wiki/Atom_(text_editor))
-- [참고 자료 8](https://gitstock.org/trending/2026-12-01)
-- [참고 자료 9](https://gitstock.org/trending/2026-12-02)
-- [참고 자료 10](https://github.com/kouweizhu/agents-radar/issues/1188)
-- [참고 자료 11](https://github.com/Zijian-Ni/awesome-ai-agents-2026)
-- [참고 자료 12](https://github.com/brick-blue/awesome-ai-agents-2026)
-- [참고 자료 13](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026)
-- [참고 자료 14](https://github.com/topics/ai-browser-agent)
-- [참고 자료 15](https://github.com/topics/local-ai-agent)
-- [참고 자료 16](https://github.com/topics/computer-use)
-- [참고 자료 17](https://en.wikipedia.org/wiki/CrewAI)
-- [참고 자료 18](https://github.com/nanobrowser/nanobrowser)
-- [참고 자료 19](https://github.com/webbrain-one/webbrain)
-- [참고 자료 20](https://github.com/google-labs-code/stitch-skills)
-- [참고 자료 21](https://github.com/google-labs-code/stitch-skills/blob/main/README.md)
-- [참고 자료 22](https://github.com/google-labs-code/stitch-skills/tree/e8df14454755cbd8d1a7f96e2b7caae32f2eace1/skills/stitch-loop)
-- [참고 자료 23](https://github.com/google-labs-code/stitch-skills/blob/main/skills/design-md/SKILL.md)
-- [참고 자료 24](https://github.com/google-labs-code/stitch-skills/blob/main/plugins/stitch-utilities/skills/design-md/SKILL.md)
-- [참고 자료 25](https://github.com/google-labs-code/stitch-skills/blob/main/plugins/stitch-design/skills/code-to-design/SKILL.md)
-- [참고 자료 26](https://hysenlabs.com/projects/google-labs-code-stitch-skills)
-- [참고 자료 27](https://news.sulat.com/2026/11/16/google-stitch-skills/)
-- [참고 자료 28](https://explainx.ai/blog/google-stitch-skills-agent-skills-mcp-claude-code-cursor-install-2026)
-- [참고 자료 29](https://github.com/zhouxiaoka/autoclip)
-- [참고 자료 30](https://github.com/zhouxiaoka/autoclip/blob/main/docs/images/README.md)
-- [참고 자료 31](https://github.com/zhouxiaoka)
-- [참고 자료 32](https://github.com/zhouxiaoka/autoclip/tree/main)
-- [참고 자료 33](https://github.com/zhouxiaoka/autoclip/blob/main/docs/OPENCODE.en.md)
-- [참고 자료 34](https://github.com/zhouxiaoka/autoclip/blob/main/README.md)
-- [참고 자료 35](https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md)
-- [참고 자료 36](https://github.com/zhouxiaoka/autoclip/blob/main/README-RU.md)
-- [참고 자료 37](https://zhouxiaoka.github.io/autoclip_intro/en/)
-- [참고 자료 38](https://ai-tldr.dev/tools/autoclip/)
-- [참고 자료 39](https://github.com/zhouxiaoka/autoclip/pull/738)
-- [참고 자료 40](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.0)
-- [참고 자료 41](https://github.com/zhouxiaoka/autoclip/releases)
-- [참고 자료 42](https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE)
-- [참고 자료 43](https://github.com/zhouxiaoka/autoclip_mvp)
-- [참고 자료 44](https://autoclip.tv/en/)
-- [참고 자료 45](https://www.star-history.com/google-labs-code/stitch-skills/)
-- [참고 자료 46](https://github.com/the-book-of-ai/source/issues/90)
-- [참고 자료 47](https://aimple.io/trending/2026-11-18-trending-38)
-- [참고 자료 48](https://open-design.ai/skills/google-labs-code-stitch-code-to-design/)
-- [참고 자료 49](https://trendoday.com/github/repo/google-labs-code/stitch-skills)
-- [참고 자료 50](https://gh-proxy.com/en/blog/stitch-skills)
-- [참고 자료 51](https://pyshine.com/Stitch-Skills-Google-Stitch-Agent-Skills-Design-to-Code/)
-- [참고 자료 52](https://en.wikipedia.org/wiki/MIT_App_Inventor)
+인터뷰에서 ‘추천합니다’만 잘라 내면 앞의 ‘비용을 감당할 수 있는 팀에만’이라는 조건이 사라질 수 있다. 후보 구간의 앞뒤를 원본과 대조하고 조건이나 부정 표현이 잘렸다면 시작점을 앞당긴다.
+
+세로 화면에서는 발화자가 바뀌는 순간의 얼굴 위치와 자막이 겹치는지도 본다. 검토표에 원본 시작·종료 시각과 제외 이유를 남기면 같은 장면이 다음 자동 편집에서 다시 선택된 이유를 추적하기 쉽다.
 
 커버 이미지: [Shixart1985](https://commons.wikimedia.org/w/index.php?curid=192577834) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

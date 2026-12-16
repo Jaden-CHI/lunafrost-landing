@@ -18,38 +18,7 @@ cover: >-
   /images/posts/gpt-live-1-1-korean-voice-noeul-prompt-to-voice/commons-85252166.webp
 published: true
 automated: true
-sources:
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://developers.openai.com/codex/changelog'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
-  - 'https://community.openai.com/c/announcements/6'
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - >-
-    https://blog.google/intl/ko-kr/products/android-play-hardware/2026-10-new-tools-for-discovery-and-engagement-kr/
-  - >-
-    https://blog.google/intl/ko-kr/products/android-play-hardware/google-play-updates-october-2026-kr/
-  - 'https://openai.com/products/release-notes/'
-  - >-
-    https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes
-  - 'https://openai.com/index/gpt-6-for-everyone/'
-  - >-
-    https://blog.google/intl/ko-kr/products/gemini-4-argon-in-google-antigravity-kr/
-  - >-
-    https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704
-  - 'https://openai.com/index/introducing-gpt-live-1-in-the-api/'
-  - 'https://developers.openai.com/api/docs/guides/audio'
-  - 'https://developers.openai.com/api/docs/guides/live'
-  - 'https://openai.com/index/continuous-voice-interaction-with-gpt-live/'
-  - 'https://developers.openai.com/api/docs/guides/voice-agents'
-  - 'https://developers.openai.com/api/docs/guides/live-prompting'
+sources: ["https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704","https://developers.openai.com/api/docs/guides/live","https://openai.com/index/introducing-gpt-live-1-in-the-api/","https://developers.openai.com/api/docs/guides/voice-agents","https://developers.openai.com/api/docs/guides/live-prompting","https://developers.openai.com/api/docs/changelog","https://help.openai.com/en/articles/6825453-chatgpt-release-notes"]
 recoveredAt: '2026-10-19T04:51:06.644Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -169,35 +138,16 @@ POST v1/live/sessions     # GPT-Live 세션에 목소리 적용
 
 ---
 
+## 한국어 목소리 비교용으로 남길 세 문장
+
+“회의는 6월 6일 오후 6시입니다.” “2호선에서 9호선으로 갈아타세요.” “파일명은 AI_02입니다.” 날짜, 수량, 기호가 섞인 세 문장은 자연스러운 인사말만으로는 드러나지 않는 차이를 보여 준다.
+
+같은 문장을 같은 음량으로 들려주고 청자에게 들은 내용을 적게 한다. 음색 선호와 숫자 전사 오류를 별도로 집계한다. 목소리를 바꿔도 같은 기호를 잘못 읽으면 먼저 입력을 발음용 문장으로 풀고 화면 표시용 원문은 보존한다.
+
 ## 주의할 점
 
 GPT-Live-1.1의 API 정식 제공 일자는 2026년 10월 15일 기준 확정되지 않았습니다. OpenAI 개발자 커뮤니티에서 "아직 API에서 사용할 수 없는 것 같다"는 질문에 OpenAI 측은 ["곧 API에 제공될 예정"이라고 답했습니다.](https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704) 신규 목소리와 성능 개선을 API에서 사용하려면 공식 changelog를 주시하는 것이 좋습니다.
 
 [OpenAI API Changelog](https://developers.openai.com/api/docs/changelog)와 [ChatGPT Release Notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)에서 업데이트를 확인할 수 있습니다.
-
-## 참고 자료
-- [공식 자료 1](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006)
-- [공식 자료 2](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 3](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 4](https://developers.openai.com/codex/changelog)
-- [공식 자료 5](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 6](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 7](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 8](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/)
-- [공식 자료 9](https://community.openai.com/c/announcements/6)
-- [공식 자료 10](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 11](https://blog.google/intl/ko-kr/products/android-play-hardware/2026-10-new-tools-for-discovery-and-engagement-kr/)
-- [공식 자료 12](https://blog.google/intl/ko-kr/products/android-play-hardware/google-play-updates-october-2026-kr/)
-- [공식 자료 13](https://openai.com/products/release-notes/)
-- [공식 자료 14](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
-- [공식 자료 15](https://openai.com/index/gpt-6-for-everyone/)
-- [공식 자료 16](https://blog.google/intl/ko-kr/products/gemini-4-argon-in-google-antigravity-kr/)
-- [공식 자료 17](https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704)
-- [공식 자료 18](https://openai.com/index/introducing-gpt-live-1-in-the-api/)
-- [공식 자료 19](https://developers.openai.com/api/docs/guides/audio)
-- [공식 자료 20](https://developers.openai.com/api/docs/guides/live)
-- [공식 자료 21](https://openai.com/index/continuous-voice-interaction-with-gpt-live/)
-- [공식 자료 22](https://developers.openai.com/api/docs/guides/voice-agents)
-- [공식 자료 23](https://developers.openai.com/api/docs/guides/live-prompting)
 
 커버 이미지: [tony\_duell](https://commons.wikimedia.org/w/index.php?curid=85252166) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

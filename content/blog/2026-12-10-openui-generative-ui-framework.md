@@ -19,60 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-12-10/commons-134006179.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/datnguyenquy94/news-radar/issues/1327'
-  - 'https://github.com/HuggerHustle/ai-radar/issues/440'
-  - 'https://github.com/Chestnuts-Sisyphus/gittok/issues/2257'
-  - 'https://github.com/datnguyenquy94/news-radar/issues/1317'
-  - 'https://github.com/explore'
-  - 'https://en.wikipedia.org/wiki/Gitea'
-  - 'https://en.wikipedia.org/wiki/TLDR_Pages'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-09'
-  - 'https://gitstock.org/trending/2026-12-10'
-  - 'https://gitstock.org/trending/weekly/2026-12-10'
-  - 'https://techninjaah.substack.com/p/8-trending-github-repos-for-ai-developers'
-  - 'https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/'
-  - 'https://en.wikipedia.org/wiki/Codex_(AI_agent)'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-108k-star-persistent-memory-engine-to-a-39k-5130013
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-chrome-devtools-mcp-to-a-120k-star-5130026
-  - 'https://startupcorners.com/digest/devtools-digest-2026-09-21'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-09-18'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-09-19'
-  - 'https://github.com/magnitudedev/magnitude'
-  - 'https://github.com/magnitudedev/'
-  - 'https://ai-tldr.dev/tools/magnitude/'
-  - 'https://tomrochette.com/agents/model-access/magnitude/'
-  - 'https://ai-tldr.dev/releases/magnitudedev-magnitude/'
-  - 'https://repowise.dev/repo/magnitudedev/magnitude'
-  - >-
-    https://academy.codearia.com/en/articles/magnitude-local-inference-engine-vs-llama-cpp
-  - 'https://stackitfast.com/project/magnitude'
-  - >-
-    https://andrew.ooo/posts/magnitude-local-inference-server-coding-agents-review/
-  - 'https://www.star-history.com/thesysdev/openui/'
-  - 'https://github.com/thesysdev/openui'
-  - 'https://github.com/thesysdev/openui/blob/main/README.md'
-  - 'https://raw.githubusercontent.com/thesysdev/openui/main/README.md'
-  - 'https://www.advanceintelligence.ai/story/2026-10-15-06'
-  - 'https://kongchang.com/en/articles/openui-an-open-standard-for-generative-ui'
-  - 'https://gtmstacker.com/registry/tool/thesys-openui/'
-  - >-
-    https://www.notatechguy.com/openui-generative-ui-framework-hits-15-200-github-stars/
-  - 'https://freshweights.com/launch/openui-the-open-standard-for-generative-ui/'
-  - 'https://github.com/vectorize-io/hindsight/blob/main/README.md'
-  - 'https://github.com/hindsightai/hindsight'
-  - >-
-    https://github.com/hindsightai/hindsight/blob/main/hindsight-integrations/coding-agents/README.md
-  - 'https://hermesatlas.com/projects/vectorize-io/hindsight'
-  - 'https://ai-tldr.dev/tools/hindsight/'
-  - 'https://github.com/hindsight-ai/hindsight-ai'
-  - 'https://aiagentmemory.org/articles/ai-memory-hindsight/'
-  - 'https://en.wikipedia.org/wiki/Hindsight_(video_game)'
-  - >-
-    https://www.diego-rodriguez.work/blog/hindsight-vectorize-agent-memory-2026-guide
+sources: ["https://github.com/thesysdev/openui","https://gitstock.org/trending/weekly/2026-12-10","https://github.com/thesysdev/openui/blob/main/README.md","https://www.advanceintelligence.ai/story/2026-10-15-06","https://kongchang.com/en/articles/openui-an-open-standard-for-generative-ui","https://openui.com","https://freshweights.com/launch/openui-the-open-standard-for-generative-ui/","https://openui.com/playground"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -185,53 +132,10 @@ OpenUI의 접근법은 이 문제를 "모델이 더 잘 쓰게 만드는 것"이
 
 TypeScript 기반 프로젝트라는 점, React 외 프레임워크 지원이 아직 1.0 수준에 도달하지 않은 점, 그리고 핵심 토큰 절감 수치가 자체 측정값이라는 점은 채택 전 고려해야 할 현실적 변수입니다.
 
+## 화면을 잘 그렸는데 금액이 틀리는 경우
 
-## 참고 자료
-- [참고 자료 1](https://github.com/datnguyenquy94/news-radar/issues/1327)
-- [참고 자료 2](https://github.com/HuggerHustle/ai-radar/issues/440)
-- [참고 자료 3](https://github.com/Chestnuts-Sisyphus/gittok/issues/2257)
-- [참고 자료 4](https://github.com/datnguyenquy94/news-radar/issues/1317)
-- [참고 자료 5](https://github.com/explore)
-- [참고 자료 6](https://en.wikipedia.org/wiki/Gitea)
-- [참고 자료 7](https://en.wikipedia.org/wiki/TLDR_Pages)
-- [참고 자료 8](https://startupcorners.com/digest/devtools-digest-2026-12-09)
-- [참고 자료 9](https://gitstock.org/trending/2026-12-10)
-- [참고 자료 10](https://gitstock.org/trending/weekly/2026-12-10)
-- [참고 자료 11](https://techninjaah.substack.com/p/8-trending-github-repos-for-ai-developers)
-- [참고 자료 12](https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/)
-- [참고 자료 13](https://en.wikipedia.org/wiki/Codex_(AI_agent))
-- [참고 자료 14](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 15](https://www.coddykit.com/blog/github-trending-november-2026-from-a-108k-star-persistent-memory-engine-to-a-39k-5130013)
-- [참고 자료 16](https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-chrome-devtools-mcp-to-a-120k-star-5130026)
-- [참고 자료 17](https://startupcorners.com/digest/devtools-digest-2026-09-21)
-- [참고 자료 18](https://startupcorners.com/digest/devtools-digest-2026-09-18)
-- [참고 자료 19](https://startupcorners.com/digest/devtools-digest-2026-09-19)
-- [참고 자료 20](https://github.com/magnitudedev/magnitude)
-- [참고 자료 21](https://github.com/magnitudedev/)
-- [참고 자료 22](https://ai-tldr.dev/tools/magnitude/)
-- [참고 자료 23](https://tomrochette.com/agents/model-access/magnitude/)
-- [참고 자료 24](https://ai-tldr.dev/releases/magnitudedev-magnitude/)
-- [참고 자료 25](https://repowise.dev/repo/magnitudedev/magnitude)
-- [참고 자료 26](https://academy.codearia.com/en/articles/magnitude-local-inference-engine-vs-llama-cpp)
-- [참고 자료 27](https://stackitfast.com/project/magnitude)
-- [참고 자료 28](https://andrew.ooo/posts/magnitude-local-inference-server-coding-agents-review/)
-- [참고 자료 29](https://www.star-history.com/thesysdev/openui/)
-- [참고 자료 30](https://github.com/thesysdev/openui)
-- [참고 자료 31](https://github.com/thesysdev/openui/blob/main/README.md)
-- [참고 자료 32](https://raw.githubusercontent.com/thesysdev/openui/main/README.md)
-- [참고 자료 33](https://www.advanceintelligence.ai/story/2026-10-15-06)
-- [참고 자료 34](https://kongchang.com/en/articles/openui-an-open-standard-for-generative-ui)
-- [참고 자료 35](https://gtmstacker.com/registry/tool/thesys-openui/)
-- [참고 자료 36](https://www.notatechguy.com/openui-generative-ui-framework-hits-15-200-github-stars/)
-- [참고 자료 37](https://freshweights.com/launch/openui-the-open-standard-for-generative-ui/)
-- [참고 자료 38](https://github.com/vectorize-io/hindsight/blob/main/README.md)
-- [참고 자료 39](https://github.com/hindsightai/hindsight)
-- [참고 자료 40](https://github.com/hindsightai/hindsight/blob/main/hindsight-integrations/coding-agents/README.md)
-- [참고 자료 41](https://hermesatlas.com/projects/vectorize-io/hindsight)
-- [참고 자료 42](https://ai-tldr.dev/tools/hindsight/)
-- [참고 자료 43](https://github.com/hindsight-ai/hindsight-ai)
-- [참고 자료 44](https://aiagentmemory.org/articles/ai-memory-hindsight/)
-- [참고 자료 45](https://en.wikipedia.org/wiki/Hindsight_(video_game))
-- [참고 자료 46](https://www.diego-rodriguez.work/blog/hindsight-vectorize-agent-memory-2026-guide)
+응답 데이터가 원화 12,000원과 달러 10달러 두 행이라면 합계 12,010을 표시하는 카드가 아무리 깔끔해도 틀린 결과다. 통화별 소계를 별도로 계산한 뒤 화면에 넘기고 환율 기준이 없으면 하나로 합치지 않는다.
+
+값이 없는 경우와 실제 0인 경우도 별도의 예시로 둔다. 구성 요소가 지원하지 않는 형식이라면 원래 값이 보이는 표로 돌아가게 한다. 채팅 문장이 사라져도 숫자의 단위와 기준일은 화면에 남아야 한다.
 
 커버 이미지: [Jernej Furman from Slovenia](https://commons.wikimedia.org/w/index.php?curid=134006179) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

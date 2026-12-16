@@ -17,66 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-06/commons-105412871.webp
 published: true
 automated: true
-sources:
-  - >-
-    https://huggingface.co/blog/MonsterMMORPG/the-secret-to-free-local-ai-image-generation-is
-  - 'https://www.youtube.com/watch?v=ESELhY-G_9w'
-  - 'https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D'
-  - 'https://www.youtube.com/watch?v=TFVb4ni5uVY'
-  - 'https://www.youtube.com/watch?v=iBXwCMFsuvQ'
-  - 'https://en.wikipedia.org/wiki/Ideogram_(text-to-image_model)'
-  - 'https://www.youtube.com/watch?v=xv4f9H7sEQc'
-  - 'https://www.youtube.com/watch?v=uJSKUC3eTwQ'
-  - 'https://www.youtube.com/watch?v=ABoEt_cAAKA'
-  - 'https://university.mindstudio.ai/newsroom'
-  - 'https://www.weweb.io/blog/youtube-channels-to-master-no-code-ai-development'
-  - 'https://www.youtube.com/watch?v=8RM-u7TkYpw'
-  - 'https://www.youtube.com/watch?v=Y9P2C5DkRzY'
-  - 'https://www.youtube.com/watch?v=84YGJRBKjB4'
-  - 'https://www.youtube.com/@Browserbots'
-  - 'https://en.wikipedia.org/wiki/BrowserStack'
-  - 'https://www.youtube.com/watch?v=BgJbzlphu2g'
-  - 'https://www.youtube.com/watch?v=werFj7dE7HI'
-  - 'https://en.wikipedia.org/wiki/Cursor_(code_editor)'
-  - 'https://www.youtube.com/watch?v=yNy5-akjFMg'
-  - 'https://www.youtube.com/watch?v=CcwPM2q9Xuw'
-  - 'https://www.youtube.com/watch?v=KwT5drXR2e8'
-  - 'https://www.youtube.com/watch?v=1hWEiNoylBM'
-  - 'https://www.youtube.com/playlist?list=PLGGEd9DPh_5k'
-  - 'https://www.youtube.com/watch?v=3s-fbqb1Ug8'
-  - 'https://www.youtube.com/watch?v=sisnzgc73zc&vl=en'
-  - 'https://voicestudio.sh/'
-  - 'https://www.youtube.com/watch?v=O4TMwZlUJvQ'
-  - 'https://github.com/topics/voice-cloning'
-  - 'https://trendshift.io/repositories/28176'
-  - 'https://resources.aimogger.com/audio/voicestudio-free-local-voice-cloning'
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=513060&slug=voicestudio-the-open-source-elevenlabs-alternative-with-18-473-github-stars-that
-  - 'https://en.wikipedia.org/wiki/Retrieval-based_Voice_Conversion'
-  - 'https://www.opensourcealternatives.to/item/voicestudio'
-  - >-
-    https://explainx.ai/blog/voicestudio-open-source-local-elevenlabs-alternative-2026
-  - 'https://ai-tldr.dev/tools/voicestudio/'
-  - 'https://en.wikipedia.org/wiki/15.ai'
-  - 'https://www.nocode.mba/articles/lovable-ai-app-builder'
-  - 'https://bubble.io/blog/lovable-vs-bolt-vs-bubble-comparison/'
-  - 'https://www.youtube.com/watch?v=IPLAhmNNBn8'
-  - 'https://www.youtube.com/playlist?list=PLd3HlFHFcK2awLAYEmJikccKT5vtscDuF'
-  - 'https://www.youtube.com/watch?v=gfDpr3s4syQ'
-  - 'https://www.youtube.com/watch?v=bpdcFkP0F-E'
-  - 'https://www.youtube.com/watch?v=dhK-j_-pTzg'
-  - 'https://clickandattend.com/best-no-code-ai-app-builders/'
-  - 'https://www.aidesigner.ai/blog/best-no-code-app-builders'
-  - 'https://github.com/jagones84/VoiceStudio_mcp'
-  - 'https://github.com/debpalash/voicestudio'
-  - 'https://www.star-history.com/debpalash/voicestudio/'
-  - 'https://github.com/debpalash/VoiceStudio/blob/main/docs/mcp.md'
-  - 'https://repowise.dev/repo/debpalash/voicestudio'
-  - 'https://hysenlabs.com/projects/debpalash-omnivoice-studio'
-  - 'https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/'
-  - >-
-    https://grainzilla.com/voicestudio-is-a-free-local-elevenlabs-alternative-with-voice-cloning-video-dubbing-and-an-mcp-server-for-claude-code/
-  - 'https://www.claudecodeclub.ai/free-resources/voicestudio-free-voice-cloning'
+sources: ["https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/","https://voicestudio.sh/","https://github.com/debpalash/voicestudio","https://github.com/debpalash/VoiceStudio/blob/main/docs/mcp.md"]
 editorialLane: youtube
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -187,6 +128,12 @@ moonyth.app에서 이전에 소개한 Hex는 오프라인 STT 받아쓰기에 �
 
 ---
 
+## 더빙 수정이 전체 장면에 번지지 않게 하기
+
+직접 녹음했거나 사용 허락을 받은 문장으로 4초짜리 구간을 준비한다. 번역 음성이 5초라면 먼저 중복 표현을 덜어 내고 고유명사와 숫자를 대조한다. 모든 대사를 일괄 가속하면 앞뒤 호흡까지 짧아진다.
+
+편집표에 장면 번호, 화자 동의 범위, 원문, 수정 대본, 시작·종료 시각을 남긴다. 나중에 특정 화자의 사용 허락 범위가 바뀌어도 해당 구간을 찾아 교체할 수 있다. 음색의 유사도는 사용 권한을 대신하지 않는다.
+
 ## 정리
 
 VoiceStudio는 클라우드 없이 로컬에서 음성 클로닝부터 영상 더빙, 오디오북 배치, 에이전트 MCP 연동까지 처리할 수 있는 보기 드문 멀티모달 음성 도구다. 특히 Claude Code나 Cursor를 이미 쓰고 있는 개발자라면 별도 설정 파일 내보내기 하나로 음성 합성 도구를 에이전트 워크플로우에 바로 편입시킬 수 있다는 점이 실용적이다. AGPL 라이선스와 엔진별 별도 약관은 상업 프로젝트에 쓰기 전에 반드시 짚어봐야 할 지점이다.
@@ -194,63 +141,5 @@ VoiceStudio는 클라우드 없이 로컬에서 음성 클로닝부터 영상 �
 - GitHub 저장소: [debpalash/VoiceStudio](https://github.com/debpalash/voicestudio)
 - 공식 사이트: [voicestudio.sh](https://voicestudio.sh/)
 - MCP 문서: [docs/mcp.md](https://github.com/debpalash/VoiceStudio/blob/main/docs/mcp.md)
-
-
-## 참고 자료
-- [참고 자료 1](https://huggingface.co/blog/MonsterMMORPG/the-secret-to-free-local-ai-image-generation-is)
-- [참고 자료 2](https://www.youtube.com/watch?v=ESELhY-G_9w)
-- [참고 자료 3](https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D)
-- [참고 자료 4](https://www.youtube.com/watch?v=TFVb4ni5uVY)
-- [참고 자료 5](https://www.youtube.com/watch?v=iBXwCMFsuvQ)
-- [참고 자료 6](https://en.wikipedia.org/wiki/Ideogram_(text-to-image_model))
-- [참고 자료 7](https://www.youtube.com/watch?v=xv4f9H7sEQc)
-- [참고 자료 8](https://www.youtube.com/watch?v=uJSKUC3eTwQ)
-- [참고 자료 9](https://www.youtube.com/watch?v=ABoEt_cAAKA)
-- [참고 자료 10](https://university.mindstudio.ai/newsroom)
-- [참고 자료 11](https://www.weweb.io/blog/youtube-channels-to-master-no-code-ai-development)
-- [참고 자료 12](https://www.youtube.com/watch?v=8RM-u7TkYpw)
-- [참고 자료 13](https://www.youtube.com/watch?v=Y9P2C5DkRzY)
-- [참고 자료 14](https://www.youtube.com/watch?v=84YGJRBKjB4)
-- [참고 자료 15](https://www.youtube.com/@Browserbots)
-- [참고 자료 16](https://en.wikipedia.org/wiki/BrowserStack)
-- [참고 자료 17](https://www.youtube.com/watch?v=BgJbzlphu2g)
-- [참고 자료 18](https://www.youtube.com/watch?v=werFj7dE7HI)
-- [참고 자료 19](https://en.wikipedia.org/wiki/Cursor_(code_editor))
-- [참고 자료 20](https://www.youtube.com/watch?v=yNy5-akjFMg)
-- [참고 자료 21](https://www.youtube.com/watch?v=CcwPM2q9Xuw)
-- [참고 자료 22](https://www.youtube.com/watch?v=KwT5drXR2e8)
-- [참고 자료 23](https://www.youtube.com/watch?v=1hWEiNoylBM)
-- [참고 자료 24](https://www.youtube.com/playlist?list=PLGGEd9DPh_5k)
-- [참고 자료 25](https://www.youtube.com/watch?v=3s-fbqb1Ug8)
-- [참고 자료 26](https://www.youtube.com/watch?v=sisnzgc73zc&vl=en)
-- [참고 자료 27](https://voicestudio.sh/)
-- [참고 자료 28](https://www.youtube.com/watch?v=O4TMwZlUJvQ)
-- [참고 자료 29](https://github.com/topics/voice-cloning)
-- [참고 자료 30](https://trendshift.io/repositories/28176)
-- [참고 자료 31](https://resources.aimogger.com/audio/voicestudio-free-local-voice-cloning)
-- [참고 자료 32](https://www.coddykit.com/pages/blog-detail?id=513060&slug=voicestudio-the-open-source-elevenlabs-alternative-with-18-473-github-stars-that)
-- [참고 자료 33](https://en.wikipedia.org/wiki/Retrieval-based_Voice_Conversion)
-- [참고 자료 34](https://www.opensourcealternatives.to/item/voicestudio)
-- [참고 자료 35](https://explainx.ai/blog/voicestudio-open-source-local-elevenlabs-alternative-2026)
-- [참고 자료 36](https://ai-tldr.dev/tools/voicestudio/)
-- [참고 자료 37](https://en.wikipedia.org/wiki/15.ai)
-- [참고 자료 38](https://www.nocode.mba/articles/lovable-ai-app-builder)
-- [참고 자료 39](https://bubble.io/blog/lovable-vs-bolt-vs-bubble-comparison/)
-- [참고 자료 40](https://www.youtube.com/watch?v=IPLAhmNNBn8)
-- [참고 자료 41](https://www.youtube.com/playlist?list=PLd3HlFHFcK2awLAYEmJikccKT5vtscDuF)
-- [참고 자료 42](https://www.youtube.com/watch?v=gfDpr3s4syQ)
-- [참고 자료 43](https://www.youtube.com/watch?v=bpdcFkP0F-E)
-- [참고 자료 44](https://www.youtube.com/watch?v=dhK-j_-pTzg)
-- [참고 자료 45](https://clickandattend.com/best-no-code-ai-app-builders/)
-- [참고 자료 46](https://www.aidesigner.ai/blog/best-no-code-app-builders)
-- [참고 자료 47](https://github.com/jagones84/VoiceStudio_mcp)
-- [참고 자료 48](https://github.com/debpalash/voicestudio)
-- [참고 자료 49](https://www.star-history.com/debpalash/voicestudio/)
-- [참고 자료 50](https://github.com/debpalash/VoiceStudio/blob/main/docs/mcp.md)
-- [참고 자료 51](https://repowise.dev/repo/debpalash/voicestudio)
-- [참고 자료 52](https://hysenlabs.com/projects/debpalash-omnivoice-studio)
-- [참고 자료 53](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/)
-- [참고 자료 54](https://grainzilla.com/voicestudio-is-a-free-local-elevenlabs-alternative-with-voice-cloning-video-dubbing-and-an-mcp-server-for-claude-code/)
-- [참고 자료 55](https://www.claudecodeclub.ai/free-resources/voicestudio-free-voice-cloning)
 
 커버 이미지: [Marcin Wichary from San Francisco, Calif.](https://commons.wikimedia.org/w/index.php?curid=105412871) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

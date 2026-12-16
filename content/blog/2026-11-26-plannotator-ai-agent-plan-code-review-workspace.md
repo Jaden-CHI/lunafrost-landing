@@ -19,68 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-11-26/commons-109291350.webp
 published: true
 automated: true
-sources:
-  - 'https://trendshift.io/'
-  - 'https://note.com/fujimotec/n/n7f7bc9a9a836?hl=en'
-  - 'https://gittrend.io/'
-  - 'https://githot.dev/en'
-  - 'https://gitstock.org/trending/2026-11-26'
-  - 'https://gitstock.org/trending/weekly/2026-11-26'
-  - 'https://github.day/trending'
-  - 'https://githubtrends.app/'
-  - 'https://findarepo.com/trending/'
-  - 'https://github.com/kouweizhu/agents-radar/issues/858'
-  - 'https://github.com/topics/local-ai-agent'
-  - 'https://github.com/topics/ai-browser-agent'
-  - >-
-    https://github.com/yuxiaopeng/Github-Ranking-AI/blob/main/Top100/AI%20Agents.md
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-chrome-devtools-mcp-to-a-120k-star-5130026
-  - 'https://en.wikipedia.org/wiki/OpenClaw'
-  - 'https://gittrend.io/monthly/2026-11'
-  - 'https://gittrend.io/trending/ai-agent'
-  - 'https://github.com/cursor/plugins/blob/main/README.md'
-  - 'https://github.com/cursor/plugins'
-  - 'https://github.com/cursor/plugins/blob/main/third_party/github/README.md'
-  - 'https://github.com/0x7067/plugins'
-  - 'https://github.com/codemarc/cursorplugins'
-  - 'https://github.com/igor-gorohovsky/plugins'
-  - 'https://github.com/roedyrustam/cursorplugins'
-  - 'https://github.com/cursor'
-  - 'https://github.com/cursor/plugins/tree/main/pstack'
-  - 'https://hysenlabs.com/projects/cursor-plugins'
-  - 'https://github.com/backnotprop/plannotator'
-  - 'https://github.com/backnotprop/plannotator/blob/main/AGENTS.md'
-  - 'https://github.com/backnotprop/plannotator/blob/main/apps/copilot/README.md'
-  - 'https://awesome.ecosyste.ms/projects/github.com/backnotprop/plannotator'
-  - 'https://github.com/backnotprop/plannotator/blob/main/README.md'
-  - >-
-    https://news.lavx.hu/article/backnotprop-plannotator-a-local-review-workspace-for-coding-agents-2026-11-18
-  - 'https://hysenlabs.com/projects/backnotprop-plannotator'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - >-
-    https://explainx.ai/blog/plannotator-plan-code-review-workspace-coding-agents-claude-code-codex-github-trending-2026
-  - 'https://en.wikipedia.org/wiki/Codex_(AI_agent)'
-  - >-
-    https://lzw.me/docs/opencodedocs/backnotprop/plannotator/changelog/release-notes/
-  - 'https://newreleases.io/project/github/backnotprop/plannotator/release/v0.8.0'
-  - 'https://newreleases.io/project/github/backnotprop/plannotator/release/v0.9.3'
-  - >-
-    https://newreleases.io/project/github/backnotprop/plannotator/release/v0.27.7
-  - >-
-    https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.4
-  - >-
-    https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.5
-  - >-
-    https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.8
-  - >-
-    https://newreleases.io/project/github/backnotprop/plannotator/release/v0.27.11
-  - >-
-    https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.1
-  - >-
-    https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.0
+sources: ["https://github.com/backnotprop/plannotator","https://github.com/backnotprop/plannotator/blob/main/README.md","https://newreleases.io/project/github/backnotprop/plannotator/release/v0.27.7","https://github.com/backnotprop/plannotator/blob/main/apps/copilot/README.md","https://newreleases.io/project/github/backnotprop/plannotator/release/v0.8.0","https://newreleases.io/project/github/backnotprop/plannotator/release/v0.9.3","https://newreleases.io/project/github/backnotprop/plannotator/release/v0.27.11","https://gitstock.org/trending/weekly/2026-11-26"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -216,6 +155,12 @@ v0.27.x 계열에서 커뮤니티 기여가 늘고 있다는 점은 도구의 �
 
 ---
 
+## 계획에 남긴 한 줄이 구현까지 이어지려면
+
+‘검색 개선’이라는 계획에 ‘모바일도 고려’라고 쓰면 완료 여부를 판정하기 어렵다. 대신 ‘폭 360px에서 긴 검색어를 입력해도 지우기 버튼이 보인다’라고 적고 해당 화면과 연결한다.
+
+계획을 수정한 뒤에는 의견이 반영된 문장과 구현 결과를 한 쌍으로 검토한다. 이전 버전에서 삭제된 문단에 붙은 의견은 자동 해결로 보지 않고 새 계획에서 여전히 필요한 요구인지 확인한다.
+
 ## 주의할 점
 
 - 최신 버전은 [GitHub 릴리스 페이지](https://github.com/backnotprop/plannotator)에서 직접 확인하세요. 본 글 작성 시점(2026-11-26) 확인 버전은 v0.27.11입니다.
@@ -225,56 +170,5 @@ v0.27.x 계열에서 커뮤니티 기여가 늘고 있다는 점은 도구의 �
 ---
 
 에이전트가 더 많은 결정을 대신하는 환경일수록, 개발자가 개입하는 지점의 품질이 중요해집니다. Plannotator는 그 개입 지점을 체계화하는 도구입니다.
-
-
-## 참고 자료
-- [참고 자료 1](https://trendshift.io/)
-- [참고 자료 2](https://note.com/fujimotec/n/n7f7bc9a9a836?hl=en)
-- [참고 자료 3](https://gittrend.io/)
-- [참고 자료 4](https://githot.dev/en)
-- [참고 자료 5](https://gitstock.org/trending/2026-11-26)
-- [참고 자료 6](https://gitstock.org/trending/weekly/2026-11-26)
-- [참고 자료 7](https://github.day/trending)
-- [참고 자료 8](https://githubtrends.app/)
-- [참고 자료 9](https://findarepo.com/trending/)
-- [참고 자료 10](https://github.com/kouweizhu/agents-radar/issues/858)
-- [참고 자료 11](https://github.com/topics/local-ai-agent)
-- [참고 자료 12](https://github.com/topics/ai-browser-agent)
-- [참고 자료 13](https://github.com/yuxiaopeng/Github-Ranking-AI/blob/main/Top100/AI%20Agents.md)
-- [참고 자료 14](https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025)
-- [참고 자료 15](https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-chrome-devtools-mcp-to-a-120k-star-5130026)
-- [참고 자료 16](https://en.wikipedia.org/wiki/OpenClaw)
-- [참고 자료 17](https://gittrend.io/monthly/2026-11)
-- [참고 자료 18](https://gittrend.io/trending/ai-agent)
-- [참고 자료 19](https://github.com/cursor/plugins/blob/main/README.md)
-- [참고 자료 20](https://github.com/cursor/plugins)
-- [참고 자료 21](https://github.com/cursor/plugins/blob/main/third_party/github/README.md)
-- [참고 자료 22](https://github.com/0x7067/plugins)
-- [참고 자료 23](https://github.com/codemarc/cursorplugins)
-- [참고 자료 24](https://github.com/igor-gorohovsky/plugins)
-- [참고 자료 25](https://github.com/roedyrustam/cursorplugins)
-- [참고 자료 26](https://github.com/cursor)
-- [참고 자료 27](https://github.com/cursor/plugins/tree/main/pstack)
-- [참고 자료 28](https://hysenlabs.com/projects/cursor-plugins)
-- [참고 자료 29](https://github.com/backnotprop/plannotator)
-- [참고 자료 30](https://github.com/backnotprop/plannotator/blob/main/AGENTS.md)
-- [참고 자료 31](https://github.com/backnotprop/plannotator/blob/main/apps/copilot/README.md)
-- [참고 자료 32](https://awesome.ecosyste.ms/projects/github.com/backnotprop/plannotator)
-- [참고 자료 33](https://github.com/backnotprop/plannotator/blob/main/README.md)
-- [참고 자료 34](https://news.lavx.hu/article/backnotprop-plannotator-a-local-review-workspace-for-coding-agents-2026-11-18)
-- [참고 자료 35](https://hysenlabs.com/projects/backnotprop-plannotator)
-- [참고 자료 36](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 37](https://explainx.ai/blog/plannotator-plan-code-review-workspace-coding-agents-claude-code-codex-github-trending-2026)
-- [참고 자료 38](https://en.wikipedia.org/wiki/Codex_(AI_agent))
-- [참고 자료 39](https://lzw.me/docs/opencodedocs/backnotprop/plannotator/changelog/release-notes/)
-- [참고 자료 40](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.8.0)
-- [참고 자료 41](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.9.3)
-- [참고 자료 42](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.27.7)
-- [참고 자료 43](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.4)
-- [참고 자료 44](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.5)
-- [참고 자료 45](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.8)
-- [참고 자료 46](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.27.11)
-- [참고 자료 47](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.1)
-- [참고 자료 48](https://newreleases.io/project/github/backnotprop/plannotator/release/v0.26.0)
 
 커버 이미지: [Mbrickn](https://commons.wikimedia.org/w/index.php?curid=109291350) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

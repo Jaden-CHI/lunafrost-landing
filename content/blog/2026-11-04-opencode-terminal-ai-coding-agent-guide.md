@@ -18,64 +18,7 @@ description: >-
 cover: /images/posts/daily-2026-11-04/commons-97505111.webp
 published: true
 automated: true
-sources:
-  - 'https://en.wikipedia.org/wiki/Qwen'
-  - 'https://aiagentstore.ai/ai-agent-news/this-week'
-  - 'https://en.wikipedia.org/wiki/Cursor_(code_editor)'
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://en.wikipedia.org/wiki/LTX_Studio'
-  - 'https://futuretools.io/news'
-  - 'https://munderdiffl.in/blog/agent-tools-today-2026-11-02/'
-  - 'https://openai.com/index/devday-2026-recap/'
-  - 'https://www.thetoolnerd.com/p/10-new-ai-tools-this-week-sentient'
-  - 'https://techtwitter.io/blog/other/new-ai-tools-for-developers-october-2026'
-  - 'https://github.com/topics/ai-developer-tools'
-  - 'https://www.morphllm.com/ai-coding-assistant-open-source'
-  - 'https://dev.to/bluehotdog/best-open-source-ai-coding-tools-in-2026-3k57'
-  - 'https://github.com/QAInsights/awesome-ai-tools'
-  - 'https://huggingface.co/bbougard/activity/all'
-  - 'https://pinggy.io/blog/best_open_source_self_hosted_llms_for_coding/'
-  - 'https://frontman.sh/blog/best-open-source-ai-coding-tools-2026/'
-  - 'https://amux.io/guides/best-self-hosted-ai-coding-tools-2026/'
-  - 'https://www.promptquorum.com/power-local-llm/opencode-review'
-  - 'https://www.shakudo.io/blog/top-9-workflow-automation-tools'
-  - 'https://kestra.io/resources/infrastructure/best-workflow-automation-tools'
-  - 'https://www.weweb.io/blog/best-automation-tools'
-  - 'https://en.wikipedia.org/wiki/Microsoft_Power_Automate'
-  - 'https://riseuplabs.com/workflow-automation-tools/'
-  - 'https://en.wikipedia.org/wiki/Flowable'
-  - >-
-    https://dev.to/siennacols/10-best-workflow-automation-tools-in-2026-that-actually-save-time-50hl
-  - 'https://www.vellum.ai/blog/top-low-code-ai-workflow-automation-tools'
-  - 'https://pypi.org/user/mrbungie/'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://platform.claude.com/docs/de/build-with-claude/message-threads.md'
-  - >-
-    https://dev.to/gabrielanhaia/claudes-api-now-holds-your-agents-conversation-for-5-minutes-keep-your-own-copy-3a1e
-  - 'https://platform.claude.com/docs/en/build-with-claude/message-threads'
-  - 'https://platform.claude.com/docs/id/build-with-claude/message-threads.md'
-  - 'https://platform.claude.com/docs/es/build-with-claude/message-threads.md'
-  - 'https://platform.claude.com/docs/ko/build-with-claude/message-threads.md'
-  - 'https://platform.claude.com/docs/fr/build-with-claude/message-threads.md'
-  - 'https://platform.claude.com/docs/pt-BR/build-with-claude/message-threads.md'
-  - 'https://platform.claude.com/docs/en/build-with-claude/message-threads.md'
-  - 'https://github.com/opencode-2026'
-  - 'https://github.com/naqashmunir21/why-opencode'
-  - 'https://github.com/opencode-ai/opencode'
-  - 'https://pkg.go.dev/github.com/cjairm/devgeta@v1.14.1/internal/apps/opencode'
-  - 'https://github.com/huer0625/opencode'
-  - 'https://github.com/anomalyco/OpenCode'
-  - 'https://github.com/bjcoombs/opencode'
-  - >-
-    https://dev.to/rosgluk/opencode-quickstart-install-configure-and-use-the-terminal-ai-coding-agent-4kcb
-  - >-
-    https://www.unite.ai/anthropic-launches-message-threads-beta-for-long-running-agents/
-  - 'https://platform.claude.com/docs/api/rate-limits'
-  - 'https://www.developersdigest.tech/blog/claude-api-message-threads-2026'
-  - 'https://cellcog.ai/blog/claude-message-threads/'
-  - 'https://aireiter.com/blog/claude-message-threads-api-guide'
-  - >-
-    https://platform.claude.com/docs/zh-TW/api/cli/beta/organization/spend_limits/effective
+sources: ["https://github.com/anomalyco/OpenCode","https://dev.to/rosgluk/opencode-quickstart-install-configure-and-use-the-terminal-ai-coding-agent-4kcb"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -180,23 +123,9 @@ OpenCode는 용도에 따라 두 모드를 제공한다.
 
 OpenCode는 75개 이상의 프로바이더를 지원하며, Ollama·LM Studio·llama.cpp를 통한 로컬 추론을 공식 지원한다. API 비용 없이 운영하고 싶다면 로컬 모델이 핵심이다.
 
-### 하드웨어 가이드라인
+### 내 장비에서 모델을 고르는 기준
 
-아래 수치는 유사 에이전트(Cline)의 공개 가이드([morphllm.com](https://www.morphllm.com/ai-coding-assistant-open-source))를 참고한 것이며, OpenCode도 동일한 Ollama 기반 모델 규격에서 동작한다.
-
-| 모델 규모 | 권장 RAM/VRAM |
-|-----------|--------------|
-| 소형·양자화 모델 | 16–32 GB |
-| 중형 코딩 모델 | 32–64 GB |
-| 대형 모델 | 64 GB 이상 |
-
-24 GB GPU 또는 32 GB Mac 환경에서는 Qwen 계열 27B 모델을 4비트 양자화(약 16–19 GB)로 실행할 수 있다.
-
-### 로컬 모델 선택 팁
-
-커뮤니티에서는 **Qwen 2.5 Coder 32B**가 많은 코딩 벤치마크에서 GPT-4o와 근접한 성능을 보인다고 평가하지만, 이는 커뮤니티 컨센서스이며 OpenCode 공식 측정값은 아니다. 모델 선택 전 본인의 하드웨어 스펙과 작업 규모를 먼저 확인하라.
-
----
+같은 저장소에서 짧은 함수 수정과 여러 파일에 걸친 변경을 각각 요청한다. 메모리 사용량과 첫 응답까지 걸린 시간, 검사 통과 여부를 기록한다. 다른 에이전트에서 측정한 권장 사양을 그대로 적용하지 않는다.
 
 ## BYOK: 클라우드 API 연결
 
@@ -226,59 +155,10 @@ OpenCode는 75개 이상의 프로바이더를 지원하며, Ollama·LM Studio·
 
 단, 프로젝트는 빠른 릴리스 주기를 가지므로 명령어·설정 형식이 바뀔 수 있다. 운영 전 [anomalyco/opencode](https://github.com/anomalyco/OpenCode) 공식 README와 changelog를 반드시 확인하라.
 
+## 계획만 요청할 때와 편집을 맡길 때의 차이
 
-## 참고 자료
-- [참고 자료 1](https://en.wikipedia.org/wiki/Qwen)
-- [참고 자료 2](https://aiagentstore.ai/ai-agent-news/this-week)
-- [참고 자료 3](https://en.wikipedia.org/wiki/Cursor_(code_editor))
-- [참고 자료 4](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 5](https://en.wikipedia.org/wiki/LTX_Studio)
-- [참고 자료 6](https://futuretools.io/news)
-- [참고 자료 7](https://munderdiffl.in/blog/agent-tools-today-2026-11-02/)
-- [참고 자료 8](https://openai.com/index/devday-2026-recap/)
-- [참고 자료 9](https://www.thetoolnerd.com/p/10-new-ai-tools-this-week-sentient)
-- [참고 자료 10](https://techtwitter.io/blog/other/new-ai-tools-for-developers-october-2026)
-- [참고 자료 11](https://github.com/topics/ai-developer-tools)
-- [참고 자료 12](https://www.morphllm.com/ai-coding-assistant-open-source)
-- [참고 자료 13](https://dev.to/bluehotdog/best-open-source-ai-coding-tools-in-2026-3k57)
-- [참고 자료 14](https://github.com/QAInsights/awesome-ai-tools)
-- [참고 자료 15](https://huggingface.co/bbougard/activity/all)
-- [참고 자료 16](https://pinggy.io/blog/best_open_source_self_hosted_llms_for_coding/)
-- [참고 자료 17](https://frontman.sh/blog/best-open-source-ai-coding-tools-2026/)
-- [참고 자료 18](https://amux.io/guides/best-self-hosted-ai-coding-tools-2026/)
-- [참고 자료 19](https://www.promptquorum.com/power-local-llm/opencode-review)
-- [참고 자료 20](https://www.shakudo.io/blog/top-9-workflow-automation-tools)
-- [참고 자료 21](https://kestra.io/resources/infrastructure/best-workflow-automation-tools)
-- [참고 자료 22](https://www.weweb.io/blog/best-automation-tools)
-- [참고 자료 23](https://en.wikipedia.org/wiki/Microsoft_Power_Automate)
-- [참고 자료 24](https://riseuplabs.com/workflow-automation-tools/)
-- [참고 자료 25](https://en.wikipedia.org/wiki/Flowable)
-- [참고 자료 26](https://dev.to/siennacols/10-best-workflow-automation-tools-in-2026-that-actually-save-time-50hl)
-- [참고 자료 27](https://www.vellum.ai/blog/top-low-code-ai-workflow-automation-tools)
-- [참고 자료 28](https://pypi.org/user/mrbungie/)
-- [참고 자료 29](https://platform.claude.com/docs/en/release-notes/overview)
-- [참고 자료 30](https://platform.claude.com/docs/de/build-with-claude/message-threads.md)
-- [참고 자료 31](https://dev.to/gabrielanhaia/claudes-api-now-holds-your-agents-conversation-for-5-minutes-keep-your-own-copy-3a1e)
-- [참고 자료 32](https://platform.claude.com/docs/en/build-with-claude/message-threads)
-- [참고 자료 33](https://platform.claude.com/docs/id/build-with-claude/message-threads.md)
-- [참고 자료 34](https://platform.claude.com/docs/es/build-with-claude/message-threads.md)
-- [참고 자료 35](https://platform.claude.com/docs/ko/build-with-claude/message-threads.md)
-- [참고 자료 36](https://platform.claude.com/docs/fr/build-with-claude/message-threads.md)
-- [참고 자료 37](https://platform.claude.com/docs/pt-BR/build-with-claude/message-threads.md)
-- [참고 자료 38](https://platform.claude.com/docs/en/build-with-claude/message-threads.md)
-- [참고 자료 39](https://github.com/opencode-2026)
-- [참고 자료 40](https://github.com/naqashmunir21/why-opencode)
-- [참고 자료 41](https://github.com/opencode-ai/opencode)
-- [참고 자료 42](https://pkg.go.dev/github.com/cjairm/devgeta@v1.14.1/internal/apps/opencode)
-- [참고 자료 43](https://github.com/huer0625/opencode)
-- [참고 자료 44](https://github.com/anomalyco/OpenCode)
-- [참고 자료 45](https://github.com/bjcoombs/opencode)
-- [참고 자료 46](https://dev.to/rosgluk/opencode-quickstart-install-configure-and-use-the-terminal-ai-coding-agent-4kcb)
-- [참고 자료 47](https://www.unite.ai/anthropic-launches-message-threads-beta-for-long-running-agents/)
-- [참고 자료 48](https://platform.claude.com/docs/api/rate-limits)
-- [참고 자료 49](https://www.developersdigest.tech/blog/claude-api-message-threads-2026)
-- [참고 자료 50](https://cellcog.ai/blog/claude-message-threads/)
-- [참고 자료 51](https://aireiter.com/blog/claude-message-threads-api-guide)
-- [참고 자료 52](https://platform.claude.com/docs/zh-TW/api/cli/beta/organization/spend_limits/effective)
+작은 과제로 ‘검색 결과가 없을 때의 문구 교체’를 고른다. 계획 단계에서는 현재 문구가 나오는 파일과 테스트 위치만 요청한다. 이때 변경 파일이 생긴다면 작업 범위를 다시 정한다.
+
+편집을 허용한 뒤에는 빈 결과, 로딩 중, 서버 오류 화면을 각각 열어 본다. 세 화면이 공통 문구를 쓰고 있었다면 단순 문자열 치환으로 장애 안내까지 사라질 수 있다. 변경 파일 수보다 영향받은 화면 수를 기준으로 검토한다.
 
 커버 이미지: [Peter Shanks from Hobart, Australia](https://commons.wikimedia.org/w/index.php?curid=97505111) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

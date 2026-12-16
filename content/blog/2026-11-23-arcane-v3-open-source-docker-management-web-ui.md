@@ -19,70 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-11-23/commons-155108582.webp
 published: true
 automated: true
-sources:
-  - 'https://trendshift.io/'
-  - 'https://en.wikipedia.org/wiki/TLDR_Pages'
-  - 'https://githot.dev/en'
-  - 'https://gittrend.io/'
-  - 'https://topgit.dev/trending/daily'
-  - 'https://githubtrending.today/'
-  - 'https://github.day/trending'
-  - 'https://ghtrends.dev/daily/'
-  - >-
-    https://repowise.dev/blog/engineering/trending-github-2026-11-22-claude-bughunter
-  - 'https://github.com/kouweizhu/agents-radar/issues/1038'
-  - 'https://github.com/kouweizhu/agents-radar/issues/858'
-  - 'https://github.com/topics/ai-browser-agent'
-  - 'https://github.com/topics/ai-agents'
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-108k-star-persistent-memory-engine-to-a-39k-5130013
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-chrome-devtools-mcp-to-a-120k-star-5130026
-  - 'https://gittrend.io/monthly/2026-11'
-  - 'https://www.agenorit.com.au/insights/top-github-repositories'
-  - 'https://gittrend.io/trending/ai-agent'
-  - 'https://github.com/ag-ui-protocol/ag-ui'
-  - 'https://github.com/ag-ui-protocol/ag-ui/blob/main/README.md'
-  - 'https://github.com/cleitonaugusto/ag-ui'
-  - 'https://github.com/AppSolutionscl/ag-ui-protocol'
-  - 'https://github.com/MyPrototypeWhat/ag-ui'
-  - 'https://github.com/Usmanfawad/ag-ui'
-  - 'https://github.com/ag-ui-protocol'
-  - 'https://github.com/wrabit/ag-ui'
-  - 'https://docs.ag-ui.com/'
-  - 'https://github.com/ag-ui-protocol/ag-ui/blob/main/docs/sdk/java/overview.mdx'
-  - 'https://dev.co/devops/open-source/arcane'
-  - 'https://hyscaler.com/insights/arcane-docker/'
-  - >-
-    https://dev.to/arshtechpro/arcane-a-developers-guide-to-the-open-source-docker-management-ui-4g76
-  - 'https://github.com/getarcaneapp/arcane/blob/main/README.md'
-  - 'https://github.com/getarcaneapp'
-  - 'https://romdhane.fr/blog/arcane'
-  - >-
-    https://www.it-connect.tech/arcane-a-powerful-open-source-solution-for-managing-docker-containers/
-  - 'https://prohomelab.com/en/posts/arcane-docker-manager/'
-  - 'https://www.antwacode.com/blog/en/arcane-modern-docker-management-ui'
-  - 'https://getarcane.app/'
-  - >-
-    https://www.copilotkit.ai/blog/ag-ui-is-redefining-the-agent-user-interaction-layer
-  - 'https://pypi.org/project/ag-ui-protocol/'
-  - 'https://rywalker.com/research/ag-ui'
-  - 'https://agent-ready.dev/what-is-ag-ui'
-  - >-
-    https://www.reactify-solutions.com/articles/ag-ui-protocol-generative-ui-2026
-  - >-
-    https://www.smfclearinghouse.com/blog/ag-ui-1-0-the-open-protocol-connecting-ai-agents-to-your-app/
-  - 'https://blockchain.news/news/ag-ui-protocol-github-trending'
-  - 'https://aiwiki.ai/wiki/ag_ui_protocol'
-  - 'https://finance.biggo.com/news/065d04af-ed92-42d0-bab4-60df482ae54f'
-  - 'https://github.com/getarcaneapp/arcane/releases'
-  - 'https://github.com/getarcaneapp/arcane/releases/tag/v3.0.0'
-  - 'https://github.com/getarcaneapp/arcane/releases/tag/v3.1.0'
-  - 'https://en.wikipedia.org/wiki/Reverse:_1999'
-  - 'https://github.com/getarcaneapp/arcane/releases/tag/v3.0.1'
-  - 'https://github.com/getarcaneapp/arcane/blob/main/CHANGELOG.md'
-  - 'https://en.wikipedia.org/wiki/Arc_(web_browser)'
-  - 'https://en.wikipedia.org/wiki/Dia_(web_browser)'
+sources: ["https://getarcane.app/","https://github.com/getarcaneapp/arcane","https://hyscaler.com/insights/arcane-docker/","https://github.com/getarcaneapp/arcane/releases/tag/v3.0.0","https://github.com/getarcaneapp/arcane/releases/tag/v3.1.0"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -213,6 +150,12 @@ UI 안에서 Compose 파일을 직접 편집하고 배포할 수 있습니다. �
 
 ---
 
+## 관리 화면이 열려도 이전이 끝나지 않은 이유
+
+이전 전 목록에 웹 서버, 데이터베이스, 매일 한 번 실행하고 종료되는 백업 작업을 넣는다. 계속 실행되는 컨테이너 수만 세면 백업이 빠져도 정상처럼 보인다.
+
+이전 후에는 각 서비스가 연결한 볼륨 이름과 마지막 백업 산출물의 시각을 맞춰 본다. 새 화면에서 표시 이름만 달라진 경우와 다른 빈 볼륨을 연결한 경우는 복구 방법이 완전히 다르다.
+
 ## 주의할 점
 
 - 대형 인프라(수백 컨테이너)에서의 실제 응답 속도·안정성은 직접 테스트 없이 확인할 수 없습니다.
@@ -227,63 +170,5 @@ Arcane v3는 Docker 환경을 GUI로 관리하고 싶은 개발자·홈랩 운�
 
 - 저장소: [github.com/getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
 - 공식 사이트: [getarcane.app](https://getarcane.app/)
-
-
-## 참고 자료
-- [참고 자료 1](https://trendshift.io/)
-- [참고 자료 2](https://en.wikipedia.org/wiki/TLDR_Pages)
-- [참고 자료 3](https://githot.dev/en)
-- [참고 자료 4](https://gittrend.io/)
-- [참고 자료 5](https://topgit.dev/trending/daily)
-- [참고 자료 6](https://githubtrending.today/)
-- [참고 자료 7](https://github.day/trending)
-- [참고 자료 8](https://ghtrends.dev/daily/)
-- [참고 자료 9](https://repowise.dev/blog/engineering/trending-github-2026-11-22-claude-bughunter)
-- [참고 자료 10](https://github.com/kouweizhu/agents-radar/issues/1038)
-- [참고 자료 11](https://github.com/kouweizhu/agents-radar/issues/858)
-- [참고 자료 12](https://github.com/topics/ai-browser-agent)
-- [참고 자료 13](https://github.com/topics/ai-agents)
-- [참고 자료 14](https://www.coddykit.com/blog/github-trending-november-2026-from-a-108k-star-persistent-memory-engine-to-a-39k-5130013)
-- [참고 자료 15](https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-chrome-devtools-mcp-to-a-120k-star-5130026)
-- [참고 자료 16](https://gittrend.io/monthly/2026-11)
-- [참고 자료 17](https://www.agenorit.com.au/insights/top-github-repositories)
-- [참고 자료 18](https://gittrend.io/trending/ai-agent)
-- [참고 자료 19](https://github.com/ag-ui-protocol/ag-ui)
-- [참고 자료 20](https://github.com/ag-ui-protocol/ag-ui/blob/main/README.md)
-- [참고 자료 21](https://github.com/cleitonaugusto/ag-ui)
-- [참고 자료 22](https://github.com/AppSolutionscl/ag-ui-protocol)
-- [참고 자료 23](https://github.com/MyPrototypeWhat/ag-ui)
-- [참고 자료 24](https://github.com/Usmanfawad/ag-ui)
-- [참고 자료 25](https://github.com/ag-ui-protocol)
-- [참고 자료 26](https://github.com/wrabit/ag-ui)
-- [참고 자료 27](https://docs.ag-ui.com/)
-- [참고 자료 28](https://github.com/ag-ui-protocol/ag-ui/blob/main/docs/sdk/java/overview.mdx)
-- [참고 자료 29](https://dev.co/devops/open-source/arcane)
-- [참고 자료 30](https://hyscaler.com/insights/arcane-docker/)
-- [참고 자료 31](https://dev.to/arshtechpro/arcane-a-developers-guide-to-the-open-source-docker-management-ui-4g76)
-- [참고 자료 32](https://github.com/getarcaneapp/arcane/blob/main/README.md)
-- [참고 자료 33](https://github.com/getarcaneapp)
-- [참고 자료 34](https://romdhane.fr/blog/arcane)
-- [참고 자료 35](https://www.it-connect.tech/arcane-a-powerful-open-source-solution-for-managing-docker-containers/)
-- [참고 자료 36](https://prohomelab.com/en/posts/arcane-docker-manager/)
-- [참고 자료 37](https://www.antwacode.com/blog/en/arcane-modern-docker-management-ui)
-- [참고 자료 38](https://getarcane.app/)
-- [참고 자료 39](https://www.copilotkit.ai/blog/ag-ui-is-redefining-the-agent-user-interaction-layer)
-- [참고 자료 40](https://pypi.org/project/ag-ui-protocol/)
-- [참고 자료 41](https://rywalker.com/research/ag-ui)
-- [참고 자료 42](https://agent-ready.dev/what-is-ag-ui)
-- [참고 자료 43](https://www.reactify-solutions.com/articles/ag-ui-protocol-generative-ui-2026)
-- [참고 자료 44](https://www.smfclearinghouse.com/blog/ag-ui-1-0-the-open-protocol-connecting-ai-agents-to-your-app/)
-- [참고 자료 45](https://blockchain.news/news/ag-ui-protocol-github-trending)
-- [참고 자료 46](https://aiwiki.ai/wiki/ag_ui_protocol)
-- [참고 자료 47](https://finance.biggo.com/news/065d04af-ed92-42d0-bab4-60df482ae54f)
-- [참고 자료 48](https://github.com/getarcaneapp/arcane/releases)
-- [참고 자료 49](https://github.com/getarcaneapp/arcane/releases/tag/v3.0.0)
-- [참고 자료 50](https://github.com/getarcaneapp/arcane/releases/tag/v3.1.0)
-- [참고 자료 51](https://en.wikipedia.org/wiki/Reverse:_1999)
-- [참고 자료 52](https://github.com/getarcaneapp/arcane/releases/tag/v3.0.1)
-- [참고 자료 53](https://github.com/getarcaneapp/arcane/blob/main/CHANGELOG.md)
-- [참고 자료 54](https://en.wikipedia.org/wiki/Arc_(web_browser))
-- [참고 자료 55](https://en.wikipedia.org/wiki/Dia_(web_browser))
 
 커버 이미지: [Serhio Magpie](https://commons.wikimedia.org/w/index.php?curid=155108582) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

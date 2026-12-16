@@ -17,47 +17,7 @@ cover: >-
   /images/posts/claude-haiku-5-5-multiagent-cost-optimization/commons-196076573.webp
 published: true
 automated: true
-sources:
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://community.openai.com/c/announcements/6'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - >-
-    https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/
-  - 'https://developer.android.com/jetpack/androidx/releases/compose-material3'
-  - 'https://github.blog/changelog/'
-  - 'https://developer.apple.com/news/'
-  - 'https://developer.android.com/blog/latest'
-  - 'https://developer.apple.com/news/releases/'
-  - 'https://developer.android.com/blog'
-  - 'https://developer.apple.com/hello/october26/'
-  - 'https://developer.android.com/studio/releases'
-  - 'https://developer.apple.com/news/releases/?id=06182026b'
-  - 'https://developer.android.com/latest-updates'
-  - 'https://developer.android.com/about/versions/17/qpr2/release-notes'
-  - 'https://platform.claude.com/docs/en/models/haiku-5-5/overview'
-  - 'https://www.anthropic.com/claude-haiku-5-5'
-  - 'https://platform.claude.com/docs/en/about-claude/pricing'
-  - 'https://www.anthropic.com/claude/haiku'
-  - 'https://platform.claude.com/docs/en/models/haiku-5-5/overview.md'
-  - 'https://vercel.com/ai-gateway/models/claude-haiku-5.5'
-  - 'https://platform.claude.com/docs/en/models/haiku-4-5/overview'
-  - 'https://platform.claude.com/docs/en/models/overview'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://github.blog/changelog/2026-10-07-claude-haiku-5-5-in-github-copilot/'
-  - 'https://code.claude.com/docs/en/sub-agents'
-  - 'https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration'
-  - >-
-    https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
-  - 'https://platform.claude.com/docs/en/models/haiku-5-5/whats-new-haiku-5-5'
-  - 'https://code.claude.com/docs/en/model-config'
-  - >-
-    https://academy.claude.com/courses/introduction-to-subagents/creating-a-subagent
-  - 'https://platform.claude.com/cookbook/multimodal-using-sub-agents'
+sources: ["https://www.anthropic.com/claude-haiku-5-5","https://platform.claude.com/docs/en/models/haiku-5-5/overview","https://platform.claude.com/docs/en/about-claude/pricing","https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration","https://code.claude.com/docs/en/sub-agents","https://code.claude.com/docs/en/model-config","https://github.blog/changelog/2026-10-07-claude-haiku-5-5-in-github-copilot","https://platform.claude.com/docs/en/release-notes/overview"]
 recoveredAt: '2026-10-19T04:50:54.945Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -194,46 +154,14 @@ Haiku 4.5용 코드를 그대로 Haiku 5.5에 투입하면 **런타임 에러**�
 
 ---
 
+## 세 명의 에이전트에게 같은 문서를 읽히는 비용
+
+원문 8천 토큰을 세 작업에 각각 보내면 입력은 2만 4천 토큰이다. 한 번 읽어 1천 토큰으로 정리한 뒤 두 작업에 전달하면 원문과 요약을 합친 입력은 1만 토큰이다. 지시문·출력·캐시를 뺀 가정이므로 청구액이 같은 비율로 줄어드는 것은 아니다.
+
+요약에서 사라지기 쉬운 예외 조항은 문단 번호와 함께 남긴다. 제목 후보를 뽑는 작업에는 요약을 주고 법적 조건이나 숫자를 확인하는 작업에는 해당 원문을 다시 준다. 모든 역할에 똑같은 축약본을 주면 비용은 줄어도 검증 기능이 약해진다.
+
 ## 정리
 
 Haiku 5.5는 단순히 저렴한 모델이 아니라, 512 토큰부터 캐싱이 적용되고 1M 컨텍스트를 지원하는 실질적인 서브에이전트용 모델입니다. 오케스트레이터-서브에이전트 패턴을 이미 쓰고 있다면, 서브에이전트 레이어를 Haiku 5.5로 교체하는 것만으로도 의미 있는 비용 절감을 기대할 수 있습니다. 다만 마이그레이션 전 브레이킹 체인지 네 가지는 반드시 점검하세요.
-
-## 참고 자료
-- [공식 자료 1](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006)
-- [공식 자료 2](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 3](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 4](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 5](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 6](https://community.openai.com/c/announcements/6)
-- [공식 자료 7](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 8](https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/)
-- [공식 자료 9](https://developer.android.com/jetpack/androidx/releases/compose-material3)
-- [공식 자료 10](https://github.blog/changelog/)
-- [공식 자료 11](https://developer.apple.com/news/)
-- [공식 자료 12](https://developer.android.com/blog/latest)
-- [공식 자료 13](https://developer.apple.com/news/releases/)
-- [공식 자료 14](https://developer.android.com/blog)
-- [공식 자료 15](https://developer.apple.com/hello/october26/)
-- [공식 자료 16](https://developer.android.com/studio/releases)
-- [공식 자료 17](https://developer.apple.com/news/releases/?id=06182026b)
-- [공식 자료 18](https://developer.android.com/latest-updates)
-- [공식 자료 19](https://developer.android.com/about/versions/17/qpr2/release-notes)
-- [공식 자료 20](https://platform.claude.com/docs/en/models/haiku-5-5/overview)
-- [공식 자료 21](https://www.anthropic.com/claude-haiku-5-5)
-- [공식 자료 22](https://platform.claude.com/docs/en/about-claude/pricing)
-- [공식 자료 23](https://www.anthropic.com/claude/haiku)
-- [공식 자료 24](https://platform.claude.com/docs/en/models/haiku-5-5/overview.md)
-- [공식 자료 25](https://vercel.com/ai-gateway/models/claude-haiku-5.5)
-- [공식 자료 26](https://platform.claude.com/docs/en/models/haiku-4-5/overview)
-- [공식 자료 27](https://platform.claude.com/docs/en/models/overview)
-- [공식 자료 28](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 29](https://github.blog/changelog/2026-10-07-claude-haiku-5-5-in-github-copilot/)
-- [공식 자료 30](https://code.claude.com/docs/en/sub-agents)
-- [공식 자료 31](https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration)
-- [공식 자료 32](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
-- [공식 자료 33](https://platform.claude.com/docs/en/models/haiku-5-5/whats-new-haiku-5-5)
-- [공식 자료 34](https://code.claude.com/docs/en/model-config)
-- [공식 자료 35](https://academy.claude.com/courses/introduction-to-subagents/creating-a-subagent)
-- [공식 자료 36](https://platform.claude.com/cookbook/multimodal-using-sub-agents)
 
 커버 이미지: [Revaldinho](https://commons.wikimedia.org/w/index.php?curid=196076573) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

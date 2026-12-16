@@ -20,58 +20,7 @@ description: >-
 cover: /images/posts/daily-2026-12-05/commons-149277146.webp
 published: true
 automated: true
-sources:
-  - 'https://en.wikipedia.org/wiki/Sourcegraph'
-  - 'https://plannotator.ai/'
-  - 'https://kodus.io/'
-  - 'https://scopy.dev/blog/open-source-ai-code-review-tools'
-  - 'https://www.robinreview.dev/blog/open-source-ai-code-review-tools/'
-  - 'https://github.com/kodustech/kodus-ai'
-  - 'https://aicodereview.io/blog/open-source-ai-code-review-tools'
-  - 'https://www.aiagentslist.io/agents/open-code-review'
-  - 'https://www.everydev.ai/tools/lareview'
-  - >-
-    https://github.com/grove/pg-trickle/blob/main/blog/pgvector-tooling-landscape.md
-  - 'https://github.com/timescale/pgai/blob/main/docs/vectorizer/api-reference.md'
-  - >-
-    https://www.tigerdata.com/blog/postgresql-as-a-vector-database-using-pgvector
-  - 'https://github.com/shsharifi/postgres-ai'
-  - >-
-    https://www.red-gate.com/simple-talk/databases/postgresql/how-to-automate-vector-embeddings-with-pgai-vectorizer-in-postgresql/
-  - 'https://pypi.org/project/pgai/'
-  - >-
-    https://www.softwareseni.com/pgvector-pgvectorscale-and-the-postgres-vector-search-stack-explained/
-  - 'https://andreinita.co/blog/why-postgres-best-ai-bet/'
-  - >-
-    https://www.blog.brightcoding.dev/2025/08/30/pgai-transforming-postgresql-into-a-production-ready-ai-retrieval-engine-for-rag-applications
-  - >-
-    https://dev.to/timescale/pgai-vectorizer-automate-ai-embeddings-with-one-sql-command-in-postgresql-11kp/comments
-  - >-
-    https://gist.github.com/johnloy/27dd124ad40e210e91c70dd1c24ac8c8?permalink_comment_id=5898105
-  - 'https://github.com/maaslalani/slides'
-  - 'https://www.x-cmd.com/install/presenterm/'
-  - 'https://dissociatedpress.net/creating-slides-with-markdown-using-marp/'
-  - 'https://opendesigner.io/blog/marp'
-  - 'https://marp.app/'
-  - 'https://en.wikipedia.org/wiki/Google_Slides'
-  - 'https://github.com/pseudosavant/markdown-pptx'
-  - 'https://github.com/2aronS/md-slides'
-  - 'https://github.com/kodustech/kodus-ai-cr'
-  - 'https://kodus.io/self-hosted-ai-code-review/'
-  - 'https://github.com/kodustech/kodus-installer/blob/main/readme.md'
-  - 'https://github.com/luc-pimentel/kodus-ai'
-  - 'https://docs.kodus.io/en/knowledge_base/how-to-self-host-ai-code-review'
-  - 'https://github.com/kodustech/kodus-ai/blob/main/README.md'
-  - 'https://github.com/kodustech/kodus-installer'
-  - 'https://www.linuxlinks.com/presenterm-terminal-based-presentation-tool/'
-  - 'https://skills.cat/skills/lanej/dotfiles/presenterm'
-  - 'https://github.com/PearFarmer/mfontanini_presenterm'
-  - 'https://github.com/mfontanini/presenterm'
-  - 'https://github.com/Passw/mfontanini-presenterm'
-  - 'https://github.com/krig/gleam-presenterm'
-  - 'https://github.com/VanBelleKoen/presenterm'
-  - >-
-    https://dev.to/githubopensource/revolutionize-your-presentations-with-presenterm-markdown-meets-the-terminal-2636
+sources: ["https://github.com/mfontanini/presenterm","https://www.x-cmd.com/install/presenterm/","https://marp.app/"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -197,56 +146,16 @@ presenterm의 차별점은 **터미널을 떠나지 않는 워크플로**입니�
 
 ---
 
+## 발표장 마지막 줄에서 읽을 수 있는 코드 길이
+
+노트북에서는 맞던 코드가 프로젝터에서 두 줄이 되면 다음 줄에 붙인 설명이 엉뚱한 문장을 가리킬 수 있다. 가장 긴 명령과 한글 주석이 들어간 슬라이드를 먼저 열고 발표에 쓸 글자 크기로 맞춘다.
+
+한 화면에 안 들어가면 글자를 줄이는 대신 입력과 출력을 두 장으로 나눈다. 발표 중 실행할 예제는 실패해도 다음 장으로 갈 수 있게 예상 출력을 별도 장에 남겨 둔다. 예상값을 실시간 시연 결과처럼 표시하지 않는다.
+
 ## 정리
 
 presenterm은 발표 자료를 Markdown으로 작성하고 싶은 개발자·크리에이터에게 현실적인 선택지입니다. GUI 도구 없이 텍스트 파일과 터미널만으로 코드 하이라이팅, 그래프, 발표자 노트를 갖춘 슬라이드를 만들고 PDF나 HTML로 배포할 수 있습니다.
 
 저장소: [github.com/mfontanini/presenterm](https://github.com/mfontanini/presenterm) — BSD-2-Clause, 무료
-
-
-## 참고 자료
-- [참고 자료 1](https://en.wikipedia.org/wiki/Sourcegraph)
-- [참고 자료 2](https://plannotator.ai/)
-- [참고 자료 3](https://kodus.io/)
-- [참고 자료 4](https://scopy.dev/blog/open-source-ai-code-review-tools)
-- [참고 자료 5](https://www.robinreview.dev/blog/open-source-ai-code-review-tools/)
-- [참고 자료 6](https://github.com/kodustech/kodus-ai)
-- [참고 자료 7](https://aicodereview.io/blog/open-source-ai-code-review-tools)
-- [참고 자료 8](https://www.aiagentslist.io/agents/open-code-review)
-- [참고 자료 9](https://www.everydev.ai/tools/lareview)
-- [참고 자료 10](https://github.com/grove/pg-trickle/blob/main/blog/pgvector-tooling-landscape.md)
-- [참고 자료 11](https://github.com/timescale/pgai/blob/main/docs/vectorizer/api-reference.md)
-- [참고 자료 12](https://www.tigerdata.com/blog/postgresql-as-a-vector-database-using-pgvector)
-- [참고 자료 13](https://github.com/shsharifi/postgres-ai)
-- [참고 자료 14](https://www.red-gate.com/simple-talk/databases/postgresql/how-to-automate-vector-embeddings-with-pgai-vectorizer-in-postgresql/)
-- [참고 자료 15](https://pypi.org/project/pgai/)
-- [참고 자료 16](https://www.softwareseni.com/pgvector-pgvectorscale-and-the-postgres-vector-search-stack-explained/)
-- [참고 자료 17](https://andreinita.co/blog/why-postgres-best-ai-bet/)
-- [참고 자료 18](https://www.blog.brightcoding.dev/2025/08/30/pgai-transforming-postgresql-into-a-production-ready-ai-retrieval-engine-for-rag-applications)
-- [참고 자료 19](https://dev.to/timescale/pgai-vectorizer-automate-ai-embeddings-with-one-sql-command-in-postgresql-11kp/comments)
-- [참고 자료 20](https://gist.github.com/johnloy/27dd124ad40e210e91c70dd1c24ac8c8?permalink_comment_id=5898105)
-- [참고 자료 21](https://github.com/maaslalani/slides)
-- [참고 자료 22](https://www.x-cmd.com/install/presenterm/)
-- [참고 자료 23](https://dissociatedpress.net/creating-slides-with-markdown-using-marp/)
-- [참고 자료 24](https://opendesigner.io/blog/marp)
-- [참고 자료 25](https://marp.app/)
-- [참고 자료 26](https://en.wikipedia.org/wiki/Google_Slides)
-- [참고 자료 27](https://github.com/pseudosavant/markdown-pptx)
-- [참고 자료 28](https://github.com/2aronS/md-slides)
-- [참고 자료 29](https://github.com/kodustech/kodus-ai-cr)
-- [참고 자료 30](https://kodus.io/self-hosted-ai-code-review/)
-- [참고 자료 31](https://github.com/kodustech/kodus-installer/blob/main/readme.md)
-- [참고 자료 32](https://github.com/luc-pimentel/kodus-ai)
-- [참고 자료 33](https://docs.kodus.io/en/knowledge_base/how-to-self-host-ai-code-review)
-- [참고 자료 34](https://github.com/kodustech/kodus-ai/blob/main/README.md)
-- [참고 자료 35](https://github.com/kodustech/kodus-installer)
-- [참고 자료 36](https://www.linuxlinks.com/presenterm-terminal-based-presentation-tool/)
-- [참고 자료 37](https://skills.cat/skills/lanej/dotfiles/presenterm)
-- [참고 자료 38](https://github.com/PearFarmer/mfontanini_presenterm)
-- [참고 자료 39](https://github.com/mfontanini/presenterm)
-- [참고 자료 40](https://github.com/Passw/mfontanini-presenterm)
-- [참고 자료 41](https://github.com/krig/gleam-presenterm)
-- [참고 자료 42](https://github.com/VanBelleKoen/presenterm)
-- [참고 자료 43](https://dev.to/githubopensource/revolutionize-your-presentations-with-presenterm-markdown-meets-the-terminal-2636)
 
 커버 이미지: [I G](https://commons.wikimedia.org/w/index.php?curid=149277146) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

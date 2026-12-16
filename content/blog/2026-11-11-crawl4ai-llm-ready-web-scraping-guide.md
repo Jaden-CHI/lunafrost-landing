@@ -18,46 +18,7 @@ description: >-
 cover: /images/posts/daily-2026-11-11/commons-138494876.webp
 published: true
 automated: true
-sources:
-  - 'https://hatchworks.com/blog/ai-agents/n8n-guide/'
-  - 'https://github.com/n8n-io'
-  - 'https://www.bitdoze.com/n8n-self-host-workflow-automation/'
-  - 'https://github.com/n8n-io/n8n'
-  - 'https://www.frankx.ai/blog/ultimate-n8n-workflow-2026'
-  - >-
-    https://tech-insider.org/n8n-tutorial-workflow-automation-complete-guide-2026/
-  - 'https://www.codmaker.com/blog/n8n-workflow-automation-complete-guide'
-  - 'https://lvato.com/blog/self-hosting-n8n-guide/'
-  - 'https://nextgrowth.ai/what-is-n8n/'
-  - 'https://scrapeops.io/web-scraping-playbook/best-ai-web-scraping-tools/'
-  - >-
-    https://dev.to/devstackcommunity/best-ai-web-scraper-tools-in-2026-i-tested-7-these-are-worth-it-n2e
-  - 'https://www.scrapingbee.com/blog/crawl4ai/'
-  - 'https://proxidize.com/blog/crawl4ai/'
-  - 'https://scrapfly.io/blog/posts/crawl4AI-explained'
-  - 'https://webscraping.cc/blog/crawl4ai-guide/'
-  - >-
-    https://dibi8.com/resources/llm-frameworks/crawl4ai-tutorial-llm-ready-web-scraping-2026/
-  - 'https://localaimaster.com/blog/crawl4ai-setup-guide'
-  - 'https://webscraping.cc/tool/crawl4ai/'
-  - 'https://modal.com/resources/best-serverless-gpu-platforms-inference'
-  - 'https://modal.com/resources/best-serverless-gpu-platforms-model-training'
-  - 'https://www.subconscious.dev/providers/modal'
-  - 'https://aitrendtool.com/tools/modal'
-  - 'https://pythondatabench.com/article/modal-python-serverless-gpu-ml-2026'
-  - 'https://doolpa.com/article/modal'
-  - 'https://itirupati.com/modal/'
-  - 'https://pristren.com/blog/modal-gpu-serverless-ml/'
-  - 'https://gpuhosted.com/en/modal-serverless-guide/'
-  - 'https://github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md'
-  - 'https://releasealert.dev/github/unclecode/crawl4ai'
-  - 'https://github.com/unclecode/crawl4ai/blob/main/docs/blog/release-v0.9.4.md'
-  - 'https://github.com/unclecode/crawl4ai/blob/main/docs/blog/release-v0.8.0.md'
-  - 'https://github.com/XavieraWood/dsh-u-20261026-unclecode__crawl4ai'
-  - 'https://github.com/Link-Start/crawl4ai_unclecode'
-  - 'https://github.com/unclecode/crawl4ai?tab=readme-ov-file'
-  - 'https://github.com/unclecode/crawl4ai/releases/tag/v0.7.5'
-  - 'https://www.aiagent.club/p/github/unclecode/crawl4ai/'
+sources: ["https://github.com/unclecode/crawl4ai?tab=readme-ov-file","https://github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md","https://github.com/unclecode/crawl4ai/blob/main/docs/blog/release-v0.9.4.md","https://releasealert.dev/github/unclecode/crawl4ai"]
 editorialLane: practical
 recoveredAt: '2026-11-14T02:01:22.260Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
@@ -249,49 +210,16 @@ Docker 구현에는 실시간 모니터링 대시보드, 브라우저 풀링(페
 
 ---
 
+## 본문이 잘려도 글자 수는 늘어날 수 있다
+
+시험 페이지에 제목, 본문 두 문단, 접힌 각주, 하단 추천 글 열 개를 둔다. 결과가 길어도 두 번째 문단이 빠지고 추천 글만 남았다면 좋은 추출이 아니다.
+
+본문 마지막 문장과 각주 번호를 필수 항목으로, 메뉴와 추천 제목을 제외 항목으로 정한다. 같은 페이지에서 추출 방식을 바꿀 때 이 네 항목을 비교하면 모델 요약 이전에 어느 정보가 사라졌는지 찾을 수 있다.
+
 ## 정리
 
 Crawl4AI는 RAG 파이프라인의 첫 단계, 즉 "웹에서 깨끗한 텍스트 가져오기"를 비용 없이 해결합니다. CSS 추출로 구조화 JSON을, Ollama 연동으로 완전 로컬 LLM 파싱을, Docker MCP로 AI 도구 직접 연동을 지원합니다. 단, Docker API 셀프호스트 환경에서는 보안 릴리스가 집중되어 있으므로 최신 버전 유지가 필수입니다.
 
 **다음 단계**: Crawl4AI로 수집한 마크다운을 Dify에 연결해 RAG 챗봇을 완성하는 흐름을 시도해보세요.
-
-
-## 참고 자료
-- [참고 자료 1](https://hatchworks.com/blog/ai-agents/n8n-guide/)
-- [참고 자료 2](https://github.com/n8n-io)
-- [참고 자료 3](https://www.bitdoze.com/n8n-self-host-workflow-automation/)
-- [참고 자료 4](https://github.com/n8n-io/n8n)
-- [참고 자료 5](https://www.frankx.ai/blog/ultimate-n8n-workflow-2026)
-- [참고 자료 6](https://tech-insider.org/n8n-tutorial-workflow-automation-complete-guide-2026/)
-- [참고 자료 7](https://www.codmaker.com/blog/n8n-workflow-automation-complete-guide)
-- [참고 자료 8](https://lvato.com/blog/self-hosting-n8n-guide/)
-- [참고 자료 9](https://nextgrowth.ai/what-is-n8n/)
-- [참고 자료 10](https://scrapeops.io/web-scraping-playbook/best-ai-web-scraping-tools/)
-- [참고 자료 11](https://dev.to/devstackcommunity/best-ai-web-scraper-tools-in-2026-i-tested-7-these-are-worth-it-n2e)
-- [참고 자료 12](https://www.scrapingbee.com/blog/crawl4ai/)
-- [참고 자료 13](https://proxidize.com/blog/crawl4ai/)
-- [참고 자료 14](https://scrapfly.io/blog/posts/crawl4AI-explained)
-- [참고 자료 15](https://webscraping.cc/blog/crawl4ai-guide/)
-- [참고 자료 16](https://dibi8.com/resources/llm-frameworks/crawl4ai-tutorial-llm-ready-web-scraping-2026/)
-- [참고 자료 17](https://localaimaster.com/blog/crawl4ai-setup-guide)
-- [참고 자료 18](https://webscraping.cc/tool/crawl4ai/)
-- [참고 자료 19](https://modal.com/resources/best-serverless-gpu-platforms-inference)
-- [참고 자료 20](https://modal.com/resources/best-serverless-gpu-platforms-model-training)
-- [참고 자료 21](https://www.subconscious.dev/providers/modal)
-- [참고 자료 22](https://aitrendtool.com/tools/modal)
-- [참고 자료 23](https://pythondatabench.com/article/modal-python-serverless-gpu-ml-2026)
-- [참고 자료 24](https://doolpa.com/article/modal)
-- [참고 자료 25](https://itirupati.com/modal/)
-- [참고 자료 26](https://pristren.com/blog/modal-gpu-serverless-ml/)
-- [참고 자료 27](https://gpuhosted.com/en/modal-serverless-guide/)
-- [참고 자료 28](https://github.com/unclecode/crawl4ai/blob/main/CHANGELOG.md)
-- [참고 자료 29](https://releasealert.dev/github/unclecode/crawl4ai)
-- [참고 자료 30](https://github.com/unclecode/crawl4ai/blob/main/docs/blog/release-v0.9.4.md)
-- [참고 자료 31](https://github.com/unclecode/crawl4ai/blob/main/docs/blog/release-v0.8.0.md)
-- [참고 자료 32](https://github.com/XavieraWood/dsh-u-20261026-unclecode__crawl4ai)
-- [참고 자료 33](https://github.com/Link-Start/crawl4ai_unclecode)
-- [참고 자료 34](https://github.com/unclecode/crawl4ai?tab=readme-ov-file)
-- [참고 자료 35](https://github.com/unclecode/crawl4ai/releases/tag/v0.7.5)
-- [참고 자료 36](https://www.aiagent.club/p/github/unclecode/crawl4ai/)
 
 커버 이미지: [Robin Fensom](https://commons.wikimedia.org/w/index.php?curid=138494876) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

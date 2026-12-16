@@ -19,35 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-10-26/commons-144950666.webp
 published: true
 automated: true
-sources:
-  - 'https://www.anthropic.com/news'
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://openai.com/news/safety-alignment/'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://openai.com/products/release-notes/'
-  - 'https://openai.com/index/gpt-6-for-everyone/'
-  - 'https://help.openai.com/en/articles/9624314-model-release-notes'
-  - 'https://openai.com/news/research/'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://openai.com/index/devday-2026-recap/'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes'
-  - >-
-    https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
-  - >-
-    https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed
-  - >-
-    https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed
-  - 'https://docs.anthropic.com/en/docs/about-claude/models/whats-new-sonnet-5'
-  - 'https://www.anthropic.com/transparency'
-  - 'https://platform.claude.com/docs/en/models/overview'
-  - 'https://docs.anthropic.com/en/release-notes/overview'
-  - 'https://claude.com/resources'
-  - 'https://claude.com/resources/product-announcements'
+sources: ["https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed","https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed","https://platform.claude.com/docs/en/release-notes/overview"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: Mk2010
@@ -171,31 +143,10 @@ pip install -U "anthropic[vertex]"
 
 두 옵션 모두 GCP 약정 소진이 가능하므로 이미 대규모 GCP 약정을 체결한 팀이라면 Claude 비용을 해당 약정에서 처리할 수 있다는 점도 고려 대상입니다.
 
+## 클라우드 전환 전 청구서에서 대조할 한 줄
 
-## 참고 자료
-- [공식 자료 1](https://www.anthropic.com/news)
-- [공식 자료 2](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 3](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 4](https://openai.com/news/safety-alignment/)
-- [공식 자료 5](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 6](https://openai.com/products/release-notes/)
-- [공식 자료 7](https://openai.com/index/gpt-6-for-everyone/)
-- [공식 자료 8](https://help.openai.com/en/articles/9624314-model-release-notes)
-- [공식 자료 9](https://openai.com/news/research/)
-- [공식 자료 10](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 11](https://openai.com/index/devday-2026-recap/)
-- [공식 자료 12](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 13](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 14](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)
-- [공식 자료 15](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
-- [공식 자료 16](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/)
-- [공식 자료 17](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed)
-- [공식 자료 18](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed)
-- [공식 자료 19](https://docs.anthropic.com/en/docs/about-claude/models/whats-new-sonnet-5)
-- [공식 자료 20](https://www.anthropic.com/transparency)
-- [공식 자료 21](https://platform.claude.com/docs/en/models/overview)
-- [공식 자료 22](https://docs.anthropic.com/en/release-notes/overview)
-- [공식 자료 23](https://claude.com/resources)
-- [공식 자료 24](https://claude.com/resources/product-announcements)
+같은 모델 이름을 보더라도 어느 프로젝트가 비용을 부담하는지는 별개의 문제다. 시험 요청 하나에 전용 프로젝트와 작업 번호를 배정하고 호출한 계정, 리전, 응답 모델명, 사용량이 어느 관리 화면에 남는지 추적한다.
+
+개발자가 결과를 받았는데 재무 담당자가 비용을 찾지 못하면 계약 경로와 사용량 반영 시차부터 확인한다. 이 연결을 확인하기 전에는 기존 결제 약정이 자동으로 적용된다고 예산에 넣지 않는다.
 
 커버 이미지: [Mk2010](https://commons.wikimedia.org/w/index.php?curid=144950666) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

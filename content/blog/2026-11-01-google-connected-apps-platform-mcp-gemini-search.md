@@ -17,51 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-01/commons-129773144.webp
 published: true
 automated: true
-sources:
-  - 'https://www.simular.ai/alternatives/best-ai-agent-platforms'
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://docs.databricks.com/aws/en/release-notes/product'
-  - >-
-    https://www.thehansindia.com/tech/upcoming-ai-updates-in-november-2026-major-developments-to-watch-1137527
-  - 'https://docs.cloud.google.com/vertex-ai/docs/release-notes'
-  - 'https://en.wikipedia.org/wiki/Google_Antigravity'
-  - 'https://en.wikipedia.org/wiki/Amazon_Bedrock'
-  - 'https://www.mobilemarketingreads.com/android-dev-summit-2026/'
-  - 'https://releasebot.io/updates/anthropic/claude-developer-platform'
-  - 'https://developers.openai.com/docs/changelog'
-  - >-
-    https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-21-3a253b16744d621b
-  - 'https://developers.openai.com/api/docs/changelog'
-  - >-
-    https://developers.openai.com/api/docs/changelog.md?entry=2026-09-08-3922e216050f6857
-  - 'https://developers.openai.com/codex/changelog'
-  - 'https://help.openai.com/en/articles/9624314-model-release-notes'
-  - 'https://releasebot.io/updates/openai'
-  - 'https://releases.sh/openai'
-  - 'https://www.scriptbyai.com/timeline-of-chatgpt/'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - >-
-    https://www.droid-life.com/2026/10/28/google-launches-connected-apps-platform-for-gemini/
-  - 'https://en.wikipedia.org/wiki/Google_AI_Studio'
-  - >-
-    https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/
-  - 'https://en.wikipedia.org/wiki/Google_One'
-  - 'https://9to5google.com/2026/10/28/gemini-google-connected-apps-platform/'
-  - 'https://releasebot.io/updates/google'
-  - 'https://en.wikipedia.org/wiki/Google_Gemini'
-  - >-
-    https://www.relevantaudience.com/geo/google-connected-apps-platform-preview-mcp-search-gemini/
-  - >-
-    https://pasqualepillitteri.it/en/news/28959/android-mcp-appfunctions-beta-google-ai-agents
-  - 'https://mean.ceo/tpost/google-connected-apps?amp=true'
-  - 'https://en.wikipedia.org/wiki/Google_Fit'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/
-  - 'https://en.wikipedia.org/wiki/Health_Connect'
-  - >-
-    https://developer.android.com/ai/appfunctions/create-manage-connected-apps?hl=ko
-  - 'https://developers.google.com/connected-apps/mcp'
-  - 'https://developers.google.com/connected-apps'
+sources: ["https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/","https://developers.google.com/connected-apps","https://developer.android.com/ai/appfunctions/create-manage-connected-apps?hl=ko","https://developers.google.com/connected-apps/mcp"]
 editorialLane: updates
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -149,46 +105,14 @@ MCP Inspector 도구로 로컬에서 서버를 실행해 테스트합니다. 공
 
 ---
 
+## 일정 조회와 초대 발송을 분리하는 대화
+
+‘다음 주 지현 씨와 빈 시간 찾아 줘’라는 요청에는 회의를 만들라는 뜻까지 들어 있지 않다. 동명이인이 둘이면 소속부터 확인한 뒤 서로 비어 있는 시간대만 보여 준다.
+
+초대 단계에서는 수신자 주소, 시간대, 참석자에게 보일 설명을 다시 제시한다. 사용자가 시간을 고른 사이 다른 예약이 들어올 수 있으므로 확정 직전에 중복 여부를 다시 확인한다. 조회만 허용된 연결이라면 여기서 멈추고 초대 문안만 내놓는다.
+
 ## 정리
 
 Connected Apps Platform은 Gemini·Search 연동의 진입 장벽을 낮추는 구조적 변화입니다. 기존 Web API가 있는 팀이라면 원격 MCP 서버 경로로 비교적 빠르게 시작할 수 있고, 깊은 Android 통합이 필요한 팀은 AppFunctions를 검토할 수 있습니다. 다만 AppFunctions는 알파 단계인 만큼 프로덕션 적용은 라이브러리가 안정화된 뒤로 미루는 것이 현실적입니다. 미국 외 개발자라면 대기자 명단에 등록해두고, [공식 문서](https://developers.google.com/connected-apps)의 업데이트를 주시하는 것이 지금 할 수 있는 첫 번째 행동입니다.
-
-
-## 참고 자료
-- [참고 자료 1](https://www.simular.ai/alternatives/best-ai-agent-platforms)
-- [참고 자료 2](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 3](https://docs.databricks.com/aws/en/release-notes/product)
-- [참고 자료 4](https://www.thehansindia.com/tech/upcoming-ai-updates-in-november-2026-major-developments-to-watch-1137527)
-- [참고 자료 5](https://docs.cloud.google.com/vertex-ai/docs/release-notes)
-- [참고 자료 6](https://en.wikipedia.org/wiki/Google_Antigravity)
-- [참고 자료 7](https://en.wikipedia.org/wiki/Amazon_Bedrock)
-- [참고 자료 8](https://www.mobilemarketingreads.com/android-dev-summit-2026/)
-- [참고 자료 9](https://releasebot.io/updates/anthropic/claude-developer-platform)
-- [참고 자료 10](https://developers.openai.com/docs/changelog)
-- [참고 자료 11](https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-21-3a253b16744d621b)
-- [참고 자료 12](https://developers.openai.com/api/docs/changelog)
-- [참고 자료 13](https://developers.openai.com/api/docs/changelog.md?entry=2026-09-08-3922e216050f6857)
-- [참고 자료 14](https://developers.openai.com/codex/changelog)
-- [참고 자료 15](https://help.openai.com/en/articles/9624314-model-release-notes)
-- [참고 자료 16](https://releasebot.io/updates/openai)
-- [참고 자료 17](https://releases.sh/openai)
-- [참고 자료 18](https://www.scriptbyai.com/timeline-of-chatgpt/)
-- [참고 자료 19](https://ai.google.dev/gemini-api/docs/changelog)
-- [참고 자료 20](https://www.droid-life.com/2026/10/28/google-launches-connected-apps-platform-for-gemini/)
-- [참고 자료 21](https://en.wikipedia.org/wiki/Google_AI_Studio)
-- [참고 자료 22](https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/)
-- [참고 자료 23](https://en.wikipedia.org/wiki/Google_One)
-- [참고 자료 24](https://9to5google.com/2026/10/28/gemini-google-connected-apps-platform/)
-- [참고 자료 25](https://releasebot.io/updates/google)
-- [참고 자료 26](https://en.wikipedia.org/wiki/Google_Gemini)
-- [참고 자료 27](https://www.relevantaudience.com/geo/google-connected-apps-platform-preview-mcp-search-gemini/)
-- [참고 자료 28](https://pasqualepillitteri.it/en/news/28959/android-mcp-appfunctions-beta-google-ai-agents)
-- [참고 자료 29](https://mean.ceo/tpost/google-connected-apps?amp=true)
-- [참고 자료 30](https://en.wikipedia.org/wiki/Google_Fit)
-- [참고 자료 31](https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/)
-- [참고 자료 32](https://en.wikipedia.org/wiki/Health_Connect)
-- [참고 자료 33](https://developer.android.com/ai/appfunctions/create-manage-connected-apps?hl=ko)
-- [참고 자료 34](https://developers.google.com/connected-apps/mcp)
-- [참고 자료 35](https://developers.google.com/connected-apps)
 
 커버 이미지: [Our World in Data](https://commons.wikimedia.org/w/index.php?curid=129773144) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

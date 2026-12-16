@@ -22,67 +22,7 @@ description: >-
 cover: /images/posts/daily-2026-12-04/commons-84529166.webp
 published: true
 automated: true
-sources:
-  - 'https://www.youtube.com/watch?v=hGZjBW-yXeQ'
-  - 'https://www.youtube.com/watch?v=eEkbIvwfXw0&vl=ja'
-  - 'https://www.youtube.com/watch?v=HYqfNnDrfFE'
-  - 'https://www.youtube.com/watch?v=sTUD4drYYrk'
-  - 'https://www.youtube.com/watch?v=sdltZhSzQds'
-  - 'https://www.youtube.com/watch?v=yLGZPb_uZag'
-  - 'https://www.youtube.com/watch?v=tRTDrzWu95U'
-  - 'https://en.wikipedia.org/wiki/BrowserStack'
-  - 'https://www.youtube.com/watch?v=k9X7kaheMxo&xstg=CAMSBhUDze3xHw%3D%3D'
-  - 'https://www.media.io/ko/comparison/best-local-ai-video-generators.html'
-  - 'https://epochal.app/blog/local-ai-video-generator'
-  - 'https://en.wikipedia.org/wiki/Civitai'
-  - 'https://www.youtube.com/shorts/VxDcLXeNDIs'
-  - >-
-    https://apps.apple.com/us/app/ai-%EB%B9%84%EB%94%94%EC%98%A4-%EC%83%9D%EC%84%B1%EA%B8%B0-%ED%85%8D%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A1%9C-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91/id6751633020?l=ko
-  - 'https://videodubber.ai/blogs/best-opensource-ai-video-generator-2026/'
-  - 'https://apps.apple.com/us/app/ai-video-generator-openvideo/id6737982649?l=ko'
-  - 'https://chillframe.com/blog/open-source-ai-video-generator'
-  - 'https://vidwave.ai/open-source-ai-video-generator-alternatives'
-  - 'https://github.com/PurpleDoubleD/locally-uncensored'
-  - 'https://www.youtube.com/watch?v=5udOtfqox7A'
-  - 'https://www.youtube.com/watch?v=OA4gchz1Zcs'
-  - 'https://www.youtube.com/watch?v=bRNw7BR-JrI'
-  - 'https://en.wikipedia.org/wiki/LTX-2'
-  - 'https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D'
-  - 'https://en.wikipedia.org/wiki/Text-to-video_model'
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://www.youtube.com/watch?v=CLQ1HQyYNEw'
-  - 'https://github.com/browser-act'
-  - 'https://github.com/browser-act/skills'
-  - >-
-    https://www.opensourceforu.com/2026/05/browseract-launches-open-source-ai-agent-skills-that-build-web-tools-independently/
-  - 'https://github.com/2233admin/-browser-act'
-  - 'https://github.com/browser-act/skills/blob/main/browser-act/SKILL.md'
-  - 'https://github.com/browseract-ai/docs'
-  - >-
-    https://natlawreview.com/press-releases/browseract-open-sources-two-ai-agent-skills-giving-agents-power-use-real-web
-  - 'https://github.com/browser-act/skills/tree/main/browser-act'
-  - >-
-    https://www.globenewswire.com/news-release/2026/05/14/3295199/0/en/browseract-open-sources-two-ai-agent-skills-giving-agents-the-power-to-use-the-real-web.html
-  - 'https://vibecrowd.ai/repos/browser-act--skills'
-  - 'https://github.com/webbrain-one/webbrain'
-  - 'https://github.com/zjordon/webbrain'
-  - 'https://github.com/esokullu/webbrain/'
-  - 'https://github.com/coslinedev/webbrain'
-  - 'https://github.com/AnubhabB/webbrain'
-  - >-
-    https://dev.to/emresokullu/i-built-an-open-source-browser-agent-that-runs-on-your-local-llm-and-now-plugs-into-claude-code-4fmc
-  - 'https://www.webbrain.one/'
-  - >-
-    https://wpnews.pro/news/show-hn-webbrain-open-source-browser-agent-for-local-llms-ollama-llama-cpp
-  - >-
-    https://www.marktechpost.com/2026/07/02/meet-webbrain-an-open-source-local-first-ai-browser-agent-that-reads-pages-and-automates-tasks-in-chrome-and-firefox/
-  - >-
-    https://explainx.ai/blog/mozilla-webbrain-local-first-browser-agent-spotlight-november-2026
-  - 'https://github.com/prokopis3/webrain/blob/main/README.md'
-  - 'https://docs.webrayn.dev/'
-  - 'https://www.webbrain.one/docs/mcp/'
-  - 'https://www.webbrain.one/blog/mcp-server-introduction'
-  - 'https://github.com/prokopis3/webrain'
+sources: ["https://explainx.ai/blog/mozilla-webbrain-local-first-browser-agent-spotlight-november-2026","https://github.com/webbrain-one/webbrain","https://www.webbrain.one/","https://www.webbrain.one/docs/mcp/"]
 editorialLane: youtube
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -104,7 +44,6 @@ coverCredit:
     San Angelo, Texas, United States
   changes: Resized and converted to WebP
 ---
-
 > **TL;DR** — WebBrain은 Chrome·Firefox 사이드패널에 붙는 오픈소스 AI 브라우저 에이전트다. Ollama·llama.cpp 등 로컬 LLM을 선택하면 페이지 데이터가 기기 밖으로 나가지 않는다. MCP 서버를 등록하면 Claude Code·Cursor·Codex가 이미 로그인된 실제 브라우저 세션에 작업을 위임할 수 있다. 2026년 11월 20일 Mozilla Add-ons 블로그에 소개됐으며, 2026-11-21 기준 GitHub 스타 약 1,740개([출처: explainx.ai](https://explainx.ai/blog/mozilla-webbrain-local-first-browser-agent-spotlight-november-2026))를 기록했다.
 
 ---
@@ -179,9 +118,15 @@ Act 모드에서 에이전트가 URL 이동 → 페이지 읽기 → 항목 클�
 
 ---
 
+## 브라우저에 보이는 정보와 모델에 필요한 정보
+
+주문 목록에서 지연 건수만 세는 과제라면 고객 이름과 전화번호는 필요하지 않다. 가상의 주문일·상태·예정일 세 열만 있는 시험 표로 먼저 계산해 보고 결과를 수작업 집계와 맞춘다.
+
+현재 페이지의 합계와 모든 페이지의 합계를 구분한다. 1페이지의 지연 2건과 2페이지의 3건을 합산하지 못한다면 더 많은 계정 권한을 주기 전에 페이지 이동과 집계 범위를 먼저 확인한다.
+
 ## 알아 두어야 할 불확실한 점
 
-- **라이선스**: [공식 저장소](https://github.com/webbrain-one/webbrain) README에는 GPL-3.0-or-later로 명시돼 있으나, [MarkTechPost 기사](https://www.marktechpost.com/2026/07/02/meet-webbrain-an-open-source-local-first-ai-browser-agent-that-reads-pages-and-automates-tasks-in-chrome-and-firefox/)에서는 MIT로 소개한 적이 있다. 사용 전 저장소에서 직접 확인할 것.
+- **라이선스**: 배포하거나 수정할 때는 [공식 저장소](https://github.com/webbrain-one/webbrain)에서 사용하는 버전의 라이선스 원문을 확인한다.
 - **GitHub 스타 수**: 약 1,740개는 2026-11-21 기준 [explainx.ai 출처](https://explainx.ai/blog/mozilla-webbrain-local-first-browser-agent-spotlight-november-2026)이며 이후 변화는 미확인이다.
 - **WebBrain Cloud 가격**: 관리형 기본 옵션의 가격 정책은 공식 1차 자료에서 확인되지 않아 이 글에서는 생략했다.
 - **Firefox MCP**: MCP 서버 연동은 현재 Chromium 계열에서만 작동한다.
@@ -193,60 +138,5 @@ Act 모드에서 에이전트가 URL 이동 → 페이지 읽기 → 항목 클�
 WebBrain은 "AI 에이전트가 브라우저를 조작한다"는 아이디어를 **확장 프로그램 + 로컬 LLM + MCP 서버**라는 세 축으로 구현한다. Python 프레임워크를 세팅하거나 클라우드 API 키를 넘기지 않아도 되며, 이미 로그인된 세션을 그대로 코딩 에이전트에 위임할 수 있다는 점이 개발자와 크리에이터 모두에게 실용적인 차별점이다.
 
 Mozilla Add-ons 블로그 소개(2026-11-20)와 꾸준한 커밋 이력을 보면 프로젝트가 활발히 유지되고 있음을 확인할 수 있다. 로컬 LLM 환경을 갖춰 두었다면 확장 프로그램 설치 한 번으로 바로 써볼 수 있다.
-
-
-## 참고 자료
-- [참고 자료 1](https://www.youtube.com/watch?v=hGZjBW-yXeQ)
-- [참고 자료 2](https://www.youtube.com/watch?v=eEkbIvwfXw0&vl=ja)
-- [참고 자료 3](https://www.youtube.com/watch?v=HYqfNnDrfFE)
-- [참고 자료 4](https://www.youtube.com/watch?v=sTUD4drYYrk)
-- [참고 자료 5](https://www.youtube.com/watch?v=sdltZhSzQds)
-- [참고 자료 6](https://www.youtube.com/watch?v=yLGZPb_uZag)
-- [참고 자료 7](https://www.youtube.com/watch?v=tRTDrzWu95U)
-- [참고 자료 8](https://en.wikipedia.org/wiki/BrowserStack)
-- [참고 자료 9](https://www.youtube.com/watch?v=k9X7kaheMxo&xstg=CAMSBhUDze3xHw%3D%3D)
-- [참고 자료 10](https://www.media.io/ko/comparison/best-local-ai-video-generators.html)
-- [참고 자료 11](https://epochal.app/blog/local-ai-video-generator)
-- [참고 자료 12](https://en.wikipedia.org/wiki/Civitai)
-- [참고 자료 13](https://www.youtube.com/shorts/VxDcLXeNDIs)
-- [참고 자료 14](https://apps.apple.com/us/app/ai-%EB%B9%84%EB%94%94%EC%98%A4-%EC%83%9D%EC%84%B1%EA%B8%B0-%ED%85%8D%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A1%9C-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91/id6751633020?l=ko)
-- [참고 자료 15](https://videodubber.ai/blogs/best-opensource-ai-video-generator-2026/)
-- [참고 자료 16](https://apps.apple.com/us/app/ai-video-generator-openvideo/id6737982649?l=ko)
-- [참고 자료 17](https://chillframe.com/blog/open-source-ai-video-generator)
-- [참고 자료 18](https://vidwave.ai/open-source-ai-video-generator-alternatives)
-- [참고 자료 19](https://github.com/PurpleDoubleD/locally-uncensored)
-- [참고 자료 20](https://www.youtube.com/watch?v=5udOtfqox7A)
-- [참고 자료 21](https://www.youtube.com/watch?v=OA4gchz1Zcs)
-- [참고 자료 22](https://www.youtube.com/watch?v=bRNw7BR-JrI)
-- [참고 자료 23](https://en.wikipedia.org/wiki/LTX-2)
-- [참고 자료 24](https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D)
-- [참고 자료 25](https://en.wikipedia.org/wiki/Text-to-video_model)
-- [참고 자료 26](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 27](https://www.youtube.com/watch?v=CLQ1HQyYNEw)
-- [참고 자료 28](https://github.com/browser-act)
-- [참고 자료 29](https://github.com/browser-act/skills)
-- [참고 자료 30](https://www.opensourceforu.com/2026/05/browseract-launches-open-source-ai-agent-skills-that-build-web-tools-independently/)
-- [참고 자료 31](https://github.com/2233admin/-browser-act)
-- [참고 자료 32](https://github.com/browser-act/skills/blob/main/browser-act/SKILL.md)
-- [참고 자료 33](https://github.com/browseract-ai/docs)
-- [참고 자료 34](https://natlawreview.com/press-releases/browseract-open-sources-two-ai-agent-skills-giving-agents-power-use-real-web)
-- [참고 자료 35](https://github.com/browser-act/skills/tree/main/browser-act)
-- [참고 자료 36](https://www.globenewswire.com/news-release/2026/05/14/3295199/0/en/browseract-open-sources-two-ai-agent-skills-giving-agents-the-power-to-use-the-real-web.html)
-- [참고 자료 37](https://vibecrowd.ai/repos/browser-act--skills)
-- [참고 자료 38](https://github.com/webbrain-one/webbrain)
-- [참고 자료 39](https://github.com/zjordon/webbrain)
-- [참고 자료 40](https://github.com/esokullu/webbrain/)
-- [참고 자료 41](https://github.com/coslinedev/webbrain)
-- [참고 자료 42](https://github.com/AnubhabB/webbrain)
-- [참고 자료 43](https://dev.to/emresokullu/i-built-an-open-source-browser-agent-that-runs-on-your-local-llm-and-now-plugs-into-claude-code-4fmc)
-- [참고 자료 44](https://www.webbrain.one/)
-- [참고 자료 45](https://wpnews.pro/news/show-hn-webbrain-open-source-browser-agent-for-local-llms-ollama-llama-cpp)
-- [참고 자료 46](https://www.marktechpost.com/2026/07/02/meet-webbrain-an-open-source-local-first-ai-browser-agent-that-reads-pages-and-automates-tasks-in-chrome-and-firefox/)
-- [참고 자료 47](https://explainx.ai/blog/mozilla-webbrain-local-first-browser-agent-spotlight-november-2026)
-- [참고 자료 48](https://github.com/prokopis3/webrain/blob/main/README.md)
-- [참고 자료 49](https://docs.webrayn.dev/)
-- [참고 자료 50](https://www.webbrain.one/docs/mcp/)
-- [참고 자료 51](https://www.webbrain.one/blog/mcp-server-introduction)
-- [참고 자료 52](https://github.com/prokopis3/webrain)
 
 커버 이미지: [Jonathan Cutrer from San Angelo, Texas, United States](https://commons.wikimedia.org/w/index.php?curid=84529166) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

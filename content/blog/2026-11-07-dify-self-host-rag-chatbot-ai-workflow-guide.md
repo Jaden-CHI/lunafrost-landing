@@ -15,10 +15,7 @@ description: Dify 도입 전 살펴볼 운영 부담과 라이선스 조건, 문
 cover: /images/posts/daily-2026-11-07/commons-97505116.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/langgenius/dify'
-  - 'https://github.com/langgenius/dify/blob/main/LICENSE'
-  - 'https://docs.dify.ai/en/self-host/deploy/quick-start/docker-compose'
+sources: ["https://github.com/langgenius/dify","https://docs.dify.ai/en/self-host/deploy/quick-start/docker-compose","https://github.com/langgenius/dify/blob/main/LICENSE"]
 editorialLane: practical
 recoveredAt: '2026-11-14T01:50:50.851Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
@@ -101,16 +98,16 @@ Dify를 선택할지는 기능 개수보다 운영할 사람과 검증할 문서
 
 운영 예산에는 서버뿐 아니라 모델 호출, 문서 처리, 저장 공간, 백업, 담당자의 유지보수 시간도 포함한다. 실제 사용량을 측정하지 않은 상태에서 월 비용이나 절감률을 제시하지 않는다.
 
+## 정답표 예시: 배송 규정에 숫자가 없을 때
+
+시험용 매뉴얼에 ‘평일 오후 2시 이전 결제 건은 당일 출고한다. 도서 지역은 고객센터에 문의한다’고만 적는다. ‘월요일 오전 10시 결제 시 언제 출고되나요?’에는 조건과 함께 당일 출고를 안내할 수 있다.
+
+반면 ‘제주에는 수요일까지 도착하나요?’에는 도착 보장이 문서에 없다는 답이 필요하다. 출고일을 도착일로 바꿔 말하면 근거 문장을 정확히 인용해도 오답이다. 평가표에 문장 검색 성공과 결론의 정확성을 별도 열로 두는 이유다.
+
 ## 이 글의 판단과 남은 확인
 
 문서가 정리돼 있고 운영 담당자가 있는 팀이라면 내부 답변 초안 도구로 시험할 가치는 있다. 반대로 문서 자체가 오래됐거나 담당자가 없다면 플랫폼 설치보다 문서 정리가 먼저다.
 
 이번에 확인한 것은 공식 문서의 요구사항과 라이선스다. 설치 성공, 답변 품질, 실제 비용은 아직 검증하지 않았다. 후속 사용기에는 시험 환경, 선택한 버전, 실패한 질문, 실제 출력과 수정 과정을 남겨야 한다. 그 기록이 확보되기 전에는 이 글을 제품 추천 후기나 성능 비교 결과로 읽지 않는 것이 맞다.
-
-## 참고 자료
-
-- [Dify 공식 저장소: 기능과 프로젝트 안내](https://github.com/langgenius/dify)
-- [Dify 공식 설치 문서: 요구사항과 운영 설정](https://docs.dify.ai/en/self-host/deploy/quick-start/docker-compose)
-- [Dify 공식 라이선스: 추가 사용 조건](https://github.com/langgenius/dify/blob/main/LICENSE)
 
 커버 이미지: [Peter Shanks from Hobart, Australia](https://commons.wikimedia.org/w/index.php?curid=97505116) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

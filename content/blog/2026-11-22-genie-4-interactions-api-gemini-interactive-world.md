@@ -19,66 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-11-22/commons-57567656.webp
 published: true
 automated: true
-sources:
-  - 'https://winterm.substack.com/p/the-ai-builders-brief-the-week-in-44f'
-  - 'https://note.com/masahiko_studio/n/nd05750f7c299?hl=en'
-  - 'https://en.wikipedia.org/wiki/Nemotron'
-  - 'https://releasebot.io/updates/anthropic'
-  - 'https://headsupai.io/ai-news-and-updates/this-month'
-  - 'https://releasebot.io/updates/anthropic/claude-developer-platform'
-  - >-
-    https://startuphub.ai/ai-news/artificial-intelligence/2026/latest-microsoft-copilot-version
-  - 'https://hellogrowth.ai/en/blog/ai-news-november-2026'
-  - 'https://aiindigo.com/disruption-tracker/releases'
-  - 'https://en.wikipedia.org/wiki/OpenAI'
-  - 'https://en.wikipedia.org/wiki/Google_Antigravity'
-  - 'https://en.wikipedia.org/wiki/2023_in_artificial_intelligence'
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://en.wikipedia.org/wiki/OpenAI_and_unions'
-  - 'https://en.wikipedia.org/wiki/2024_in_artificial_intelligence'
-  - 'https://releasebot.io/updates/openai'
-  - >-
-    https://www.thehansindia.com/tech/upcoming-ai-updates-in-november-2026-major-developments-to-watch-1137527
-  - 'https://llmgateway.io/timeline'
-  - 'https://releasebot.io/updates/openai/openai-models'
-  - >-
-    https://dev.to/akaranjkar08/genie-4-in-the-gemini-api-setup-cost-math-and-limits-53dl
-  - >-
-    https://www.unite.ai/google-opens-genie-4-world-generation-to-gemini-api-developers/
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/
-  - >-
-    https://www.testingcatalog.com/google-opens-genie-4-world-model-to-developers-in-gemini-api/
-  - >-
-    https://blog.rudrakasturi.com/google-genie-4-gemini-api-developers-interactive-worlds/
-  - >-
-    https://superpowerdaily.com/posts/google-brings-genie-4-s-interactive-ai-worlds-to-developers-through-its-api
-  - 'https://en.wikipedia.org/wiki/Gemini_(language_model)'
-  - 'https://en.wikipedia.org/wiki/Google_AI_Studio'
-  - 'https://en.wikipedia.org/wiki/Project_Mariner'
-  - >-
-    https://platform.claude.com/docs/en/release-notes/overview?entry=september-30-2026
-  - >-
-    https://pasqualepillitteri.it/en/news/32740/self-hosted-claude-managed-agents-private-beta
-  - 'https://x.com/AGTPinsights/status/2121148030892032330'
-  - 'https://claude.com/resources/product-updates'
-  - >-
-    https://www.unite.ai/anthropic-lets-customers-self-host-claude-managed-agents/
-  - >-
-    https://www.developersdigest.tech/blog/claude-managed-agents-self-hosted-2026
-  - >-
-    https://techjacksolutions.com/ai-brief/anthropic-self-hosted-claude-managed-agents-launch/
-  - 'https://claudekit.io/en/updates/self-hosted-claude-managed-agents/'
-  - >-
-    https://ppc.land/google-charges-developers-about-10-cents-a-second-for-genie-4-worlds/
-  - >-
-    https://dev.to/mahankenway/googles-genie-4-reaches-the-api-what-developers-should-know-about-interactive-worlds-1gf8
-  - >-
-    https://alphasignal.ai/news/google-opens-genie-4-world-model-to-developers-at-6-per-minute
-  - 'https://www.orcarouter.ai/blog/genie-4-gemini-api-pricing'
-  - >-
-    https://www.datastudios.org/post/google-genie-4-gemini-api-pricing-6-per-minute-17-50-video-tokens
-  - 'https://ai-tldr.dev/releases/google-genie-4-gemini-api/'
+sources: ["https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"]
 editorialLane: updates
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -212,49 +153,10 @@ Genie 4 Interactions API는 Gemini API와 Google AI Studio 두 경로로 접근�
 - 과금 세부 수치($17.50/1M tokens, ~$0.10/sec)는 복수의 2차 자료가 같은 값을 인용하고 있으나, 본 리서치는 `ai.google.dev` 가격 페이지를 직접 열람하지 않았다. 프로덕션 적용 전 [Google 공식 블로그](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/) 및 Gemini API 공식 문서에서 최신 가격을 반드시 확인하라.
 - Tier별 동시 세션·일일 요청 수치는 공식 rate-limits 페이지에서 직접 확인되지 않아 본 글에서 생략했다.
 
+## 세션을 다시 열면 무엇이 남아야 할까
 
-## 참고 자료
-- [참고 자료 1](https://winterm.substack.com/p/the-ai-builders-brief-the-week-in-44f)
-- [참고 자료 2](https://note.com/masahiko_studio/n/nd05750f7c299?hl=en)
-- [참고 자료 3](https://en.wikipedia.org/wiki/Nemotron)
-- [참고 자료 4](https://releasebot.io/updates/anthropic)
-- [참고 자료 5](https://headsupai.io/ai-news-and-updates/this-month)
-- [참고 자료 6](https://releasebot.io/updates/anthropic/claude-developer-platform)
-- [참고 자료 7](https://startuphub.ai/ai-news/artificial-intelligence/2026/latest-microsoft-copilot-version)
-- [참고 자료 8](https://hellogrowth.ai/en/blog/ai-news-november-2026)
-- [참고 자료 9](https://aiindigo.com/disruption-tracker/releases)
-- [참고 자료 10](https://en.wikipedia.org/wiki/OpenAI)
-- [참고 자료 11](https://en.wikipedia.org/wiki/Google_Antigravity)
-- [참고 자료 12](https://en.wikipedia.org/wiki/2023_in_artificial_intelligence)
-- [참고 자료 13](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 14](https://en.wikipedia.org/wiki/OpenAI_and_unions)
-- [참고 자료 15](https://en.wikipedia.org/wiki/2024_in_artificial_intelligence)
-- [참고 자료 16](https://releasebot.io/updates/openai)
-- [참고 자료 17](https://www.thehansindia.com/tech/upcoming-ai-updates-in-november-2026-major-developments-to-watch-1137527)
-- [참고 자료 18](https://llmgateway.io/timeline)
-- [참고 자료 19](https://releasebot.io/updates/openai/openai-models)
-- [참고 자료 20](https://dev.to/akaranjkar08/genie-4-in-the-gemini-api-setup-cost-math-and-limits-53dl)
-- [참고 자료 21](https://www.unite.ai/google-opens-genie-4-world-generation-to-gemini-api-developers/)
-- [참고 자료 22](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/)
-- [참고 자료 23](https://www.testingcatalog.com/google-opens-genie-4-world-model-to-developers-in-gemini-api/)
-- [참고 자료 24](https://blog.rudrakasturi.com/google-genie-4-gemini-api-developers-interactive-worlds/)
-- [참고 자료 25](https://superpowerdaily.com/posts/google-brings-genie-4-s-interactive-ai-worlds-to-developers-through-its-api)
-- [참고 자료 26](https://en.wikipedia.org/wiki/Gemini_(language_model))
-- [참고 자료 27](https://en.wikipedia.org/wiki/Google_AI_Studio)
-- [참고 자료 28](https://en.wikipedia.org/wiki/Project_Mariner)
-- [참고 자료 29](https://platform.claude.com/docs/en/release-notes/overview?entry=september-30-2026)
-- [참고 자료 30](https://pasqualepillitteri.it/en/news/32740/self-hosted-claude-managed-agents-private-beta)
-- [참고 자료 31](https://x.com/AGTPinsights/status/2121148030892032330)
-- [참고 자료 32](https://claude.com/resources/product-updates)
-- [참고 자료 33](https://www.unite.ai/anthropic-lets-customers-self-host-claude-managed-agents/)
-- [참고 자료 34](https://www.developersdigest.tech/blog/claude-managed-agents-self-hosted-2026)
-- [참고 자료 35](https://techjacksolutions.com/ai-brief/anthropic-self-hosted-claude-managed-agents-launch/)
-- [참고 자료 36](https://claudekit.io/en/updates/self-hosted-claude-managed-agents/)
-- [참고 자료 37](https://ppc.land/google-charges-developers-about-10-cents-a-second-for-genie-4-worlds/)
-- [참고 자료 38](https://dev.to/mahankenway/googles-genie-4-reaches-the-api-what-developers-should-know-about-interactive-worlds-1gf8)
-- [참고 자료 39](https://alphasignal.ai/news/google-opens-genie-4-world-model-to-developers-at-6-per-minute)
-- [참고 자료 40](https://www.orcarouter.ai/blog/genie-4-gemini-api-pricing)
-- [참고 자료 41](https://www.datastudios.org/post/google-genie-4-gemini-api-pricing-6-per-minute-17-50-video-tokens)
-- [참고 자료 42](https://ai-tldr.dev/releases/google-genie-4-gemini-api/)
+가상 전시장에서 왼쪽 방으로 들어가 조명을 바꾼 뒤 출발점으로 돌아오는 동선을 정한다. 같은 방문 안에서 방의 위치와 조명이 유지되는지, 새 세션에서 이전 상태가 필요한지를 나눠 적는다.
+
+짧은 체험 영상은 장면을 다시 만들어도 되지만 교육용 시뮬레이션은 학습자가 선택한 순서를 복원해야 할 수 있다. 후자라면 영상과 별도로 입력 시각과 선택지를 보관하고 재생만으로 충분한지 먼저 판단한다.
 
 커버 이미지: [deepsonic from Switzerland](https://commons.wikimedia.org/w/index.php?curid=57567656) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

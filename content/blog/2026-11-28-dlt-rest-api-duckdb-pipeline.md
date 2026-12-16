@@ -17,70 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-28/commons-64417238.webp
 published: true
 automated: true
-sources:
-  - 'https://kanerika.com/blogs/open-source-etl-tools/'
-  - 'https://www.dataexpert.io/blog/open-source-etl-tools-comparison-guide-2026'
-  - 'https://kestra.io/resources/data/free-etl-tools'
-  - >-
-    https://medium.com/@natakuz_77617/25-best-etl-tools-reviewed-for-2026-open-source-paid-4fd39e0b0644
-  - 'https://getbruin.com/blog/best-open-source-elt-tools-2026/'
-  - >-
-    https://geekchamp.com/12-best-open-source-etl-tools-for-data-integration-in-2026/
-  - 'https://kestra.io/resources/data/open-source-etl-tool'
-  - 'https://fastero.com/blog/best-open-source-etl-tools-2026'
-  - 'https://opensourcetools.org/category/etl-tools/'
-  - 'https://apify.com/reverend_sal/pdf-to-markdown/api/cli'
-  - 'https://lobehub.com/skills/neversight-skills_feed-pdf-to-markdown'
-  - 'https://pypi.org/project/pdf-to-markdown-cli/'
-  - >-
-    https://www.blog.brightcoding.dev/2026/09/24/markpdfdownmarkpdfdown-llm-powered-pdf-to-markdown-conversion
-  - 'https://github.com/M1ck4/pdfmd'
-  - 'https://github.com/PSPDFKit/pdf-to-markdown'
-  - 'https://hnshowcase.com/post/47618274/pdf-to-markdown-cli'
-  - 'https://doctomd.com/blog/best-document-to-markdown-converters/'
-  - 'https://firecrawl.github.io/pdf-inspector/'
-  - 'https://hyperping.com/blog/linux-server-monitoring-guide'
-  - 'https://en.wikipedia.org/wiki/XorMon'
-  - 'https://dev.co/devops/open-source/wtf'
-  - 'https://en.wikipedia.org/wiki/Netdata'
-  - 'https://en.wikipedia.org/wiki/Graphite_(software)'
-  - 'https://bananana.dev/guides/best-homelab-monitoring-dashboard-2026'
-  - 'https://en.wikipedia.org/wiki/Grafana'
-  - >-
-    https://medium.com/@nurulislamrimon/i-built-a-grafana-style-server-monitoring-dashboard-that-runs-in-the-terminal-274729f7f3b4
-  - 'https://awesometui.com/system-monitors'
-  - 'https://github.com/phaethon/dlt'
-  - 'https://pypi.org/project/dlt-core/'
-  - 'https://pypi.org/project/dlt/1.33.0a0/'
-  - 'https://github.com/dlt-hub'
-  - 'https://github.com/TejasLamba2006/dlt'
-  - 'https://github.com/dlt-hub/dlt/releases'
-  - 'https://github.com/chenyujia1024/dlt'
-  - 'https://github.com/sarthakuwar/dlt'
-  - >-
-    https://github-com.translate.goog/dlt-hub/dlt?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc
-  - 'https://www.aipotluck.org/product/marker'
-  - 'https://github.com/datalab-to/marker/blob/master/README.md'
-  - 'https://localaimaster.com/blog/pdf-to-markdown-local'
-  - 'https://pypi.org/project/marker-pdf/'
-  - 'https://hysenlabs.com/projects/datalab-to-marker'
-  - >-
-    https://medium.com/@pankaj_pandey/marker-convert-documents-to-markdown-json-html-quickly-and-accurately-a5afc9aa564e
-  - 'https://pdftomdconverter.app/blog/marker-pdf-local-markdown-conversion'
-  - 'https://softwarethug.com/posts/marker-pdf-llm-extraction-guide/'
-  - 'https://en.wikipedia.org/wiki/Poppler_(software)'
-  - 'https://en.wikipedia.org/wiki/ExifTool'
-  - 'https://dlthub.com/docs/tutorial/rest-api'
-  - 'https://dlthub.com/docs/dlt-ecosystem/verified-sources/rest_api/basic'
-  - >-
-    https://colab.research.google.com/github/dlt-hub/dlt/blob/master/docs/education/dlt-advanced-course/lesson_1_custom_sources_restapi_source_and_restclient.ipynb
-  - 'https://dlthub.com/context/source/bp-rest-api'
-  - 'https://dlthub.com/docs/intro'
-  - 'https://dlthub.com/docs/general-usage/http/overview'
-  - 'https://dlthub.com/context/source/api7'
-  - 'https://dlthub.com/docs/tutorial/load-data-from-an-api'
-  - 'https://dlthub.com/product/dlt'
-  - 'https://dlthub.substack.com/p/dlt-april-24-updates-growing-together'
+sources: ["https://dlthub.com/docs/intro","https://github.com/dlt-hub","https://dlthub.com/docs/tutorial/rest-api","https://dlthub.com/docs/general-usage/http/overview","https://dlthub.com/docs/tutorial/load-data-from-an-api","https://dlthub.com/docs/dlt-ecosystem/verified-sources/rest_api/basic","https://dlthub.com/product/dlt"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -296,63 +233,10 @@ dlt는 Airflow의 대체재가 아니라 Airflow DAG 안에서 적재 로직을 
 
 dlt는 "데이터를 어딘가에 넣어야 하는데 파이프라인 보일러플레이트를 짜고 싶지 않다"는 상황에 딱 맞는 도구입니다. 특히 DuckDB와 조합하면 클라우드 없이도 로컬에서 빠르게 프로토타입을 돌려볼 수 있어, 개인 프로젝트나 초기 탐색 단계에서 진입 장벽이 낮습니다.
 
+## 마지막 시각이 같은 두 행을 놓치지 않는 법
 
-## 참고 자료
-- [참고 자료 1](https://kanerika.com/blogs/open-source-etl-tools/)
-- [참고 자료 2](https://www.dataexpert.io/blog/open-source-etl-tools-comparison-guide-2026)
-- [참고 자료 3](https://kestra.io/resources/data/free-etl-tools)
-- [참고 자료 4](https://medium.com/@natakuz_77617/25-best-etl-tools-reviewed-for-2026-open-source-paid-4fd39e0b0644)
-- [참고 자료 5](https://getbruin.com/blog/best-open-source-elt-tools-2026/)
-- [참고 자료 6](https://geekchamp.com/12-best-open-source-etl-tools-for-data-integration-in-2026/)
-- [참고 자료 7](https://kestra.io/resources/data/open-source-etl-tool)
-- [참고 자료 8](https://fastero.com/blog/best-open-source-etl-tools-2026)
-- [참고 자료 9](https://opensourcetools.org/category/etl-tools/)
-- [참고 자료 10](https://apify.com/reverend_sal/pdf-to-markdown/api/cli)
-- [참고 자료 11](https://lobehub.com/skills/neversight-skills_feed-pdf-to-markdown)
-- [참고 자료 12](https://pypi.org/project/pdf-to-markdown-cli/)
-- [참고 자료 13](https://www.blog.brightcoding.dev/2026/09/24/markpdfdownmarkpdfdown-llm-powered-pdf-to-markdown-conversion)
-- [참고 자료 14](https://github.com/M1ck4/pdfmd)
-- [참고 자료 15](https://github.com/PSPDFKit/pdf-to-markdown)
-- [참고 자료 16](https://hnshowcase.com/post/47618274/pdf-to-markdown-cli)
-- [참고 자료 17](https://doctomd.com/blog/best-document-to-markdown-converters/)
-- [참고 자료 18](https://firecrawl.github.io/pdf-inspector/)
-- [참고 자료 19](https://hyperping.com/blog/linux-server-monitoring-guide)
-- [참고 자료 20](https://en.wikipedia.org/wiki/XorMon)
-- [참고 자료 21](https://dev.co/devops/open-source/wtf)
-- [참고 자료 22](https://en.wikipedia.org/wiki/Netdata)
-- [참고 자료 23](https://en.wikipedia.org/wiki/Graphite_(software))
-- [참고 자료 24](https://bananana.dev/guides/best-homelab-monitoring-dashboard-2026)
-- [참고 자료 25](https://en.wikipedia.org/wiki/Grafana)
-- [참고 자료 26](https://medium.com/@nurulislamrimon/i-built-a-grafana-style-server-monitoring-dashboard-that-runs-in-the-terminal-274729f7f3b4)
-- [참고 자료 27](https://awesometui.com/system-monitors)
-- [참고 자료 28](https://github.com/phaethon/dlt)
-- [참고 자료 29](https://pypi.org/project/dlt-core/)
-- [참고 자료 30](https://pypi.org/project/dlt/1.33.0a0/)
-- [참고 자료 31](https://github.com/dlt-hub)
-- [참고 자료 32](https://github.com/TejasLamba2006/dlt)
-- [참고 자료 33](https://github.com/dlt-hub/dlt/releases)
-- [참고 자료 34](https://github.com/chenyujia1024/dlt)
-- [참고 자료 35](https://github.com/sarthakuwar/dlt)
-- [참고 자료 36](https://github-com.translate.goog/dlt-hub/dlt?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc)
-- [참고 자료 37](https://www.aipotluck.org/product/marker)
-- [참고 자료 38](https://github.com/datalab-to/marker/blob/master/README.md)
-- [참고 자료 39](https://localaimaster.com/blog/pdf-to-markdown-local)
-- [참고 자료 40](https://pypi.org/project/marker-pdf/)
-- [참고 자료 41](https://hysenlabs.com/projects/datalab-to-marker)
-- [참고 자료 42](https://medium.com/@pankaj_pandey/marker-convert-documents-to-markdown-json-html-quickly-and-accurately-a5afc9aa564e)
-- [참고 자료 43](https://pdftomdconverter.app/blog/marker-pdf-local-markdown-conversion)
-- [참고 자료 44](https://softwarethug.com/posts/marker-pdf-llm-extraction-guide/)
-- [참고 자료 45](https://en.wikipedia.org/wiki/Poppler_(software))
-- [참고 자료 46](https://en.wikipedia.org/wiki/ExifTool)
-- [참고 자료 47](https://dlthub.com/docs/tutorial/rest-api)
-- [참고 자료 48](https://dlthub.com/docs/dlt-ecosystem/verified-sources/rest_api/basic)
-- [참고 자료 49](https://colab.research.google.com/github/dlt-hub/dlt/blob/master/docs/education/dlt-advanced-course/lesson_1_custom_sources_restapi_source_and_restclient.ipynb)
-- [참고 자료 50](https://dlthub.com/context/source/bp-rest-api)
-- [참고 자료 51](https://dlthub.com/docs/intro)
-- [참고 자료 52](https://dlthub.com/docs/general-usage/http/overview)
-- [참고 자료 53](https://dlthub.com/context/source/api7)
-- [참고 자료 54](https://dlthub.com/docs/tutorial/load-data-from-an-api)
-- [참고 자료 55](https://dlthub.com/product/dlt)
-- [참고 자료 56](https://dlthub.substack.com/p/dlt-april-24-updates-growing-together)
+첫 페이지 끝의 주문 41과 다음 페이지 시작의 주문 42가 모두 10시 정각에 수정됐다고 하자. 재시작 조건이 ‘10시보다 나중’이면 42가 빠지고, ‘10시부터’라면 41이 중복될 수 있다.
+
+원본이 허용하면 수정 시각과 주문 ID를 함께 정렬 기준으로 쓴다. 그렇지 않다면 경계 구간을 겹쳐 읽고 주문 ID로 병합한다. 같은 입력을 두 번 적재한 뒤 고유 ID 수와 금액 합계가 모두 그대로인지 확인한다.
 
 커버 이미지: [Dylan Speidel](https://commons.wikimedia.org/w/index.php?curid=64417238) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

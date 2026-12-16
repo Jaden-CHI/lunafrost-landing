@@ -17,44 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-10-22/commons-153667928.webp
 published: true
 automated: true
-sources:
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://developers.openai.com/codex/changelog'
-  - 'https://openai.com/products/release-notes/'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://blog.google/innovation-and-ai/products/'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
-  - 'https://developers.googleblog.com/'
-  - 'https://flutter.dev/blog'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://developer.android.com/jetpack/androidx/releases/compose-animation'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - >-
-    https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-20-974ac0734e053853
-  - 'https://openai.com/news/'
-  - 'https://community.openai.com/c/announcements/6'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://www.anthropic.com/transparency'
-  - 'https://community.openai.com/latest?no_definitions=true&page=1'
-  - 'https://www.anthropic.com/news/3-5-models-and-computer-use'
-  - 'https://claude.com/resources/articles/claude-duet'
-  - 'https://claude.com/product/claude-duet'
-  - 'https://support.claude.com/en/articles/17631495-get-started-with-claude-duet'
-  - 'https://code.claude.com/docs/en/changelog'
-  - >-
-    https://claude.com/code-with-claude/session/ldn-build-a-proactive-agent-workflow-with-claude-code
-  - 'https://www.anthropic.com/news/finance-agents'
-  - 'https://claude.com/blog'
-  - 'https://platform.claude.com/docs/en/manage-claude/inference-hooks'
-  - 'https://platform.claude.com/docs/en/manage-claude/inference-hooks-endpoint'
-  - 'https://platform.claude.com/docs/en/api/go/beta/user_profiles/create'
-  - >-
-    https://platform.claude.com/docs/en/manage-claude/inference-hooks-configuration
-  - 'https://platform.claude.com/docs/en/manage-claude/compliance-api'
-  - 'https://platform.claude.com/docs/en/api/beta/user_profiles/list'
-  - 'https://platform.claude.com/docs/en/api/beta/user_profiles/retrieve'
-  - 'https://claude.com/resources/articles/claude-enterprise-inference-hooks'
+sources: ["https://platform.claude.com/docs/en/manage-claude/inference-hooks","https://platform.claude.com/docs/en/api/beta/user_profiles","https://platform.claude.com/docs/en/manage-claude/compliance-api","https://platform.claude.com/docs/en/release-notes/overview"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: Windell Oskay
@@ -212,40 +175,10 @@ async def inference_hook(request: Request):
 
 Claude API 위에 멀티테넌트 B2B 제품을 올리고 있다면, Inference Hooks + User Profiles 조합은 기존에 애플리케이션 레이어에서 직접 구현하던 프롬프트 필터링·감사 로그 로직을 **인프라 레벨로 위임**할 수 있는 첫 번째 공식 수단이다. 차단 정책보다 로깅·컴플라이언스가 급하다면 always-allow 패턴부터 시작해 점진적으로 deny 규칙을 추가하는 방식을 권장한다.
 
+## 사용자 프로필이 비어 있을 때의 기본 동작
 
-## 참고 자료
-- [공식 자료 1](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 2](https://developers.openai.com/codex/changelog)
-- [공식 자료 3](https://openai.com/products/release-notes/)
-- [공식 자료 4](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 5](https://blog.google/innovation-and-ai/products/)
-- [공식 자료 6](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/)
-- [공식 자료 7](https://developers.googleblog.com/)
-- [공식 자료 8](https://flutter.dev/blog)
-- [공식 자료 9](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 10](https://developer.android.com/jetpack/androidx/releases/compose-animation)
-- [공식 자료 11](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 12](https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-20-974ac0734e053853)
-- [공식 자료 13](https://openai.com/news/)
-- [공식 자료 14](https://community.openai.com/c/announcements/6)
-- [공식 자료 15](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 16](https://www.anthropic.com/transparency)
-- [공식 자료 17](https://community.openai.com/latest?no_definitions=true&page=1)
-- [공식 자료 18](https://www.anthropic.com/news/3-5-models-and-computer-use)
-- [공식 자료 19](https://claude.com/resources/articles/claude-duet)
-- [공식 자료 20](https://claude.com/product/claude-duet)
-- [공식 자료 21](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-- [공식 자료 22](https://code.claude.com/docs/en/changelog)
-- [공식 자료 23](https://claude.com/code-with-claude/session/ldn-build-a-proactive-agent-workflow-with-claude-code)
-- [공식 자료 24](https://www.anthropic.com/news/finance-agents)
-- [공식 자료 25](https://claude.com/blog)
-- [공식 자료 26](https://platform.claude.com/docs/en/manage-claude/inference-hooks)
-- [공식 자료 27](https://platform.claude.com/docs/en/manage-claude/inference-hooks-endpoint)
-- [공식 자료 28](https://platform.claude.com/docs/en/api/go/beta/user_profiles/create)
-- [공식 자료 29](https://platform.claude.com/docs/en/manage-claude/inference-hooks-configuration)
-- [공식 자료 30](https://platform.claude.com/docs/en/manage-claude/compliance-api)
-- [공식 자료 31](https://platform.claude.com/docs/en/api/beta/user_profiles/list)
-- [공식 자료 32](https://platform.claude.com/docs/en/api/beta/user_profiles/retrieve)
-- [공식 자료 33](https://claude.com/resources/articles/claude-enterprise-inference-hooks)
+휴가 중인 담당자가 남긴 요약 요청을 새 담당자가 이어받는 상황을 가정하자. 이전 담당자의 문체 설정은 참고할 수 있지만 문서 열람 권한까지 넘겨받아서는 안 된다. 표시 언어는 기본값으로 대체해도 되지만 권한 정보가 없으면 조회를 보류한다.
+
+프로필 없음, 정책 조회 지연, 명시적 거절을 각각 시험해 본다. 같은 오류 문구로 합치면 설정을 다시 읽어야 하는지 관리자의 확인이 필요한지 구별하기 어렵다.
 
 커버 이미지: [Windell Oskay](https://commons.wikimedia.org/w/index.php?curid=153667928) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

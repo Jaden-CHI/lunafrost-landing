@@ -17,62 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-12-12/commons-198937996.webp
 published: true
 automated: true
-sources:
-  - 'https://hyscaler.com/insights/best-open-source-workflow-automation-tools/'
-  - 'https://www.jetadmin.io/blog/best-open-source-workflow-automation-tools/'
-  - 'https://en.wikipedia.org/wiki/Activiti_(software)'
-  - 'https://en.wikipedia.org/wiki/OpenSUSE'
-  - 'https://en.wikipedia.org/wiki/PyCharm'
-  - >-
-    https://github.com/GagnDeep/awesome-best-open-source-ai-automation-tools-2026
-  - 'https://en.wikipedia.org/wiki/OpenIDM'
-  - >-
-    https://en.wikipedia.org/wiki/Comparison_of_Business_Process_Model_and_Notation_modeling_tools
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://openalternative.co/blog/best-open-source-ai-coding-agents'
-  - 'https://kilo.ai/articles/best-cli-coding-agents'
-  - 'https://www.masaischool.com/resources/tools/free-ai-coding-agents'
-  - 'https://en.wikipedia.org/wiki/Ollama'
-  - 'https://github.com/bradagi/awesome-cli-coding-agents'
-  - 'https://amux.io/guides/best-self-hosted-ai-coding-tools-2026/'
-  - 'https://enjoy.dev/blog/local-coding-agent/'
-  - 'https://ai.dosa.dev/best/self-hosted-ai-coding-tools'
-  - 'https://www.promptquorum.com/power-local-llm/opencode-review'
-  - 'https://github.com/UK-IPOP/open-data-pipeline/releases/tag/2026-12-07'
-  - 'https://github.com/topics/data-pipeline'
-  - 'https://github.com/topics/data-pipelines'
-  - 'https://algoscale.com/blog/top-data-pipeline-tools/'
-  - 'https://en.wikipedia.org/wiki/Data_build_tool'
-  - 'https://expanso.io/blog/data-pipeline-tools/'
-  - 'https://en.wikipedia.org/wiki/Apache_Flink'
-  - 'https://fastero.com/blog/best-open-source-data-pipeline-tools-2026'
-  - 'https://findarepo.com/categories/data-engineering/'
-  - 'https://arxiv.org/pdf/2410.12189'
-  - 'https://ai.miraheze.org/wiki/DocETL'
-  - 'https://www.vldb.org/pvldb/vol18/p3035-shankar.pdf'
-  - 'https://pypi.org/project/docetl/'
-  - 'https://arxiv.org/pdf/2512.03389'
-  - 'https://github.com/ucbepic/docetl'
-  - 'https://www.docetl.org/'
-  - 'https://arxiv.org/pdf/2605.30995'
-  - 'https://arxiv.org/pdf/2504.14764'
-  - 'https://www.sh-reya.com/moar_preprint.pdf'
-  - >-
-    https://www.indiehackers.com/post/i-built-an-open-source-cli-tool-to-ingest-copy-data-between-any-databases-8efb7ffbed
-  - 'https://github.com/steache/ingestr'
-  - 'https://github.com/ilssaf/ingestr'
-  - 'https://github.com/jacksoneyton/ingestr'
-  - 'https://github.com/KingofPoly/Ingestr'
-  - 'https://news.ycombinator.com/item?id=39525071'
-  - 'https://x.com/svpino/status/2061426290700464553'
-  - 'https://en.wikipedia.org/wiki/DBeaver'
-  - 'https://devhunt.org/tool/ingestr'
-  - 'https://vldb.org/2026/program.html'
-  - 'https://dl.acm.org/doi/10.14778/3836663.3836673'
-  - 'https://arxiv.org/pdf/2606.23081'
-  - 'https://arxiv.org/html/2512.02289v3'
-  - 'https://arxiv.org/pdf/2610.02046'
-  - 'https://arxiv.org/pdf/2607.23815'
+sources: ["https://github.com/ucbepic/docetl","https://www.vldb.org/pvldb/vol18/p3035-shankar.pdf","https://doi.org/10.14778/3836663.3836673","https://pypi.org/project/docetl/","https://docetl.org"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -103,7 +48,7 @@ coverCredit:
 
 수백 건의 고객 지원 티켓, 계약서, 뉴스 기사를 LLM으로 정제·집계해야 할 때 흔히 마주치는 문제가 있습니다. 각 문서마다 프롬프트를 직접 호출하는 절차적 코드를 작성하다 보면, 긴 문서 처리, 오류 재시도, 비용 추적, 출력 스키마 정합성 유지가 모두 개발자 몫이 됩니다.
 
-[DocETL](https://github.com/ucbepic/docetl)은 이 문제를 선언형으로 해결합니다. 개발자는 "무엇을 추출·변환·집계할지"를 YAML 또는 Python API로 기술하고, DocETL이 LLM 호출 오케스트레이션, 병렬 처리, 파이프라인 최적화를 담당합니다. 논문은 [VLDB 2025에 게재](https://www.vldb.org/pvldb/vol18/p3035-shankar.pdf)되었고, 최신 옵티마이저 MOAR는 [VLDB 2026에 발표](https://dl.acm.org/doi/10.14778/3836663.3836673)되었습니다.
+[DocETL](https://github.com/ucbepic/docetl)은 이 문제를 선언형으로 해결합니다. 개발자는 "무엇을 추출·변환·집계할지"를 YAML 또는 Python API로 기술하고, DocETL이 LLM 호출 오케스트레이션, 병렬 처리, 파이프라인 최적화를 담당합니다. 논문은 [VLDB 2025에 게재](https://www.vldb.org/pvldb/vol18/p3035-shankar.pdf)되었고, 최신 옵티마이저 MOAR는 [VLDB 2026에 발표](https://doi.org/10.14778/3836663.3836673)되었습니다.
 
 [PyPI 기준 최신 릴리스는 `0.3.0`(2026-06-16)](https://pypi.org/project/docetl/)이며, 2026년 3월 VLDB MOAR 논문 기준으로 GitHub 스타 3,700개를 기록했습니다.
 
@@ -229,13 +174,19 @@ result.show()   # 5건 미리보기
 
 ## MOAR 옵티마이저: 비용과 정확도의 균형
 
-[VLDB 2026 MOAR 논문](https://dl.acm.org/doi/10.14778/3836663.3836673)에 따르면, MOAR(Multi-Objective Agentic Rewrites)는 30개 이상의 디렉티브를 제공합니다. 연산자를 개별 최적화하면 전체 최적 계획을 얻을 수 없다는 점에 착안해, **전체 파이프라인 맥락에서** 리라이트를 탐색하는 전역 탐색 알고리즘을 설계한 것이 특징입니다.
+[VLDB 2026 MOAR 논문](https://doi.org/10.14778/3836663.3836673)에 따르면, MOAR(Multi-Objective Agentic Rewrites)는 30개 이상의 디렉티브를 제공합니다. 연산자를 개별 최적화하면 전체 최적 계획을 얻을 수 없다는 점에 착안해, **전체 파이프라인 맥락에서** 리라이트를 탐색하는 전역 탐색 알고리즘을 설계한 것이 특징입니다.
 
 논문이 보고한 비용 사례: 최적화 비용 $2.37를 포함해 총 $3.65의 LLM API 비용이 소요되었습니다. 오픈소스 LLM을 사용할 경우 이 비용은 미미해진다고 논문은 명시합니다.
 
 `gpt-4o-mini`가 기본 최적화 모델로 쓰이며, [v0.2.6(2025-12-28) 릴리스](https://pypi.org/project/docetl/)부터 폴백 모델 지원이 추가되어 공급자 장애 시 대체 모델로 전환할 수 있습니다.
 
 ---
+
+## 한 문장에 불만이 두 개일 때의 집계
+
+‘배송은 늦었고 포장도 찢어졌지만 제품은 좋았다’는 후기 한 건이다. 배송과 포장 불만을 각 한 번씩 세면 불만 유형은 두 건이지만 불만을 제기한 고객은 한 명이다. 추출 전에 어느 숫자를 보고할지 정한다.
+
+후기 ID와 근거 문장을 유지한 채 유형별로 행을 펼친다. 유형 분포는 펼친 행으로 계산하고 고객 비율은 중복을 뺀 고객 ID로 계산한다. 같은 표에서 두 지표를 계산할 때 분모를 적어 두면 비율이 100%를 넘은 이유를 설명할 수 있다.
 
 ## 주의할 점
 
@@ -253,60 +204,5 @@ DocETL은 "LLM으로 문서를 처리하고 싶은데, 프롬프트 루프를 �
 - 공식 사이트: [docetl.org](https://docetl.org)
 - GitHub: [ucbepic/docetl](https://github.com/ucbepic/docetl)
 - PyPI: [pypi.org/project/docetl](https://pypi.org/project/docetl/)
-
-
-## 참고 자료
-- [참고 자료 1](https://hyscaler.com/insights/best-open-source-workflow-automation-tools/)
-- [참고 자료 2](https://www.jetadmin.io/blog/best-open-source-workflow-automation-tools/)
-- [참고 자료 3](https://en.wikipedia.org/wiki/Activiti_(software))
-- [참고 자료 4](https://en.wikipedia.org/wiki/OpenSUSE)
-- [참고 자료 5](https://en.wikipedia.org/wiki/PyCharm)
-- [참고 자료 6](https://github.com/GagnDeep/awesome-best-open-source-ai-automation-tools-2026)
-- [참고 자료 7](https://en.wikipedia.org/wiki/OpenIDM)
-- [참고 자료 8](https://en.wikipedia.org/wiki/Comparison_of_Business_Process_Model_and_Notation_modeling_tools)
-- [참고 자료 9](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 10](https://openalternative.co/blog/best-open-source-ai-coding-agents)
-- [참고 자료 11](https://kilo.ai/articles/best-cli-coding-agents)
-- [참고 자료 12](https://www.masaischool.com/resources/tools/free-ai-coding-agents)
-- [참고 자료 13](https://en.wikipedia.org/wiki/Ollama)
-- [참고 자료 14](https://github.com/bradagi/awesome-cli-coding-agents)
-- [참고 자료 15](https://amux.io/guides/best-self-hosted-ai-coding-tools-2026/)
-- [참고 자료 16](https://enjoy.dev/blog/local-coding-agent/)
-- [참고 자료 17](https://ai.dosa.dev/best/self-hosted-ai-coding-tools)
-- [참고 자료 18](https://www.promptquorum.com/power-local-llm/opencode-review)
-- [참고 자료 19](https://github.com/UK-IPOP/open-data-pipeline/releases/tag/2026-12-07)
-- [참고 자료 20](https://github.com/topics/data-pipeline)
-- [참고 자료 21](https://github.com/topics/data-pipelines)
-- [참고 자료 22](https://algoscale.com/blog/top-data-pipeline-tools/)
-- [참고 자료 23](https://en.wikipedia.org/wiki/Data_build_tool)
-- [참고 자료 24](https://expanso.io/blog/data-pipeline-tools/)
-- [참고 자료 25](https://en.wikipedia.org/wiki/Apache_Flink)
-- [참고 자료 26](https://fastero.com/blog/best-open-source-data-pipeline-tools-2026)
-- [참고 자료 27](https://findarepo.com/categories/data-engineering/)
-- [참고 자료 28](https://arxiv.org/pdf/2410.12189)
-- [참고 자료 29](https://ai.miraheze.org/wiki/DocETL)
-- [참고 자료 30](https://www.vldb.org/pvldb/vol18/p3035-shankar.pdf)
-- [참고 자료 31](https://pypi.org/project/docetl/)
-- [참고 자료 32](https://arxiv.org/pdf/2512.03389)
-- [참고 자료 33](https://github.com/ucbepic/docetl)
-- [참고 자료 34](https://www.docetl.org/)
-- [참고 자료 35](https://arxiv.org/pdf/2605.30995)
-- [참고 자료 36](https://arxiv.org/pdf/2504.14764)
-- [참고 자료 37](https://www.sh-reya.com/moar_preprint.pdf)
-- [참고 자료 38](https://www.indiehackers.com/post/i-built-an-open-source-cli-tool-to-ingest-copy-data-between-any-databases-8efb7ffbed)
-- [참고 자료 39](https://github.com/steache/ingestr)
-- [참고 자료 40](https://github.com/ilssaf/ingestr)
-- [참고 자료 41](https://github.com/jacksoneyton/ingestr)
-- [참고 자료 42](https://github.com/KingofPoly/Ingestr)
-- [참고 자료 43](https://news.ycombinator.com/item?id=39525071)
-- [참고 자료 44](https://x.com/svpino/status/2061426290700464553)
-- [참고 자료 45](https://en.wikipedia.org/wiki/DBeaver)
-- [참고 자료 46](https://devhunt.org/tool/ingestr)
-- [참고 자료 47](https://vldb.org/2026/program.html)
-- [참고 자료 48](https://dl.acm.org/doi/10.14778/3836663.3836673)
-- [참고 자료 49](https://arxiv.org/pdf/2606.23081)
-- [참고 자료 50](https://arxiv.org/html/2512.02289v3)
-- [참고 자료 51](https://arxiv.org/pdf/2610.02046)
-- [참고 자료 52](https://arxiv.org/pdf/2607.23815)
 
 커버 이미지: [Shixart1985](https://commons.wikimedia.org/w/index.php?curid=198937996) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

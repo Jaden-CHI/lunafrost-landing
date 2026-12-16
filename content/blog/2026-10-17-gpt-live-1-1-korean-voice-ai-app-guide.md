@@ -17,58 +17,7 @@ description: >-
 cover: /images/posts/gpt-live-1-1-korean-voice-ai-app-guide/commons-149787898.webp
 published: true
 automated: true
-sources:
-  - 'https://developers.openai.com/codex/changelog'
-  - 'https://community.openai.com/c/announcements/6'
-  - 'https://deploymentsafety.openai.com/gpt-6-october'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://openai.com/products/release-notes/'
-  - 'https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes'
-  - 'https://github.blog/ai-and-ml/'
-  - 'https://github.blog/changelog/'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - >-
-    https://blog.google/intl/ko-kr/products/android-play-hardware/2026-10-new-tools-for-discovery-and-engagement-kr/
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006
-  - 'https://claude.com/docs/cowork/changelog'
-  - >-
-    https://blog.google/intl/ko-kr/products/android-play-hardware/google-play-updates-october-2026-kr/
-  - >-
-    https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes
-  - >-
-    https://blog.google/intl/ko-kr/products/gemini-4-argon-in-google-antigravity-kr/
-  - >-
-    https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704
-  - 'https://openai.com/index/introducing-gpt-live-1-in-the-api/'
-  - 'https://developers.openai.com/api/docs/guides/audio'
-  - 'https://developers.openai.com/api/docs/guides/live'
-  - 'https://developers.openai.com/api/docs/guides/custom-voices'
-  - 'https://developers.openai.com/api/docs/guides/voice-agents'
-  - 'https://openai.com/index/continuous-voice-interaction-with-gpt-live/'
-  - 'https://developers.openai.com/cookbook/examples/audio/voice_agent_evaluation'
-  - 'https://developers.openai.com/api/docs/guides/live-conversations'
-  - >-
-    https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-studio-io-2026/
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/introducing-vibe-coding-in-google-ai-studio/
-  - 'https://ai.google.dev/gemini-api/docs/aistudio-build-mode'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
-  - >-
-    https://developer.android.com/blog/posts/build-native-android-apps-in-google-ai-studio
-  - >-
-    https://discuss.ai.google.dev/t/an-app-and-a-google-compiler-for-android/184766
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - 'https://blog.google/innovation-and-ai/technology/ai/io-2026-vibe-coded-quiz/'
-  - >-
-    https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/
+sources: ["https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704","https://developers.openai.com/api/docs/changelog","https://developers.openai.com/api/docs/guides/custom-voices","https://developers.openai.com/api/docs/guides/voice-agents","https://developers.openai.com/api/docs/guides/live-conversations","https://developers.openai.com/api/docs/guides/live"]
 recoveredAt: '2026-10-19T04:50:46.855Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -134,7 +83,7 @@ coverCredit:
 
 [공식 가이드](https://developers.openai.com/api/docs/guides/live-conversations)에 따르면 두 가지 delegation 방식이 있습니다.
 
-- **Native delegation:** Live가 앱을 거치는 라운드트립 없이 Decisions API를 직접 호출합니다. 지연이 가장 낮습니다.
+- **Native delegation:** Live가 앱을 거치는 라운드트립 없이 Decisions API를 직접 호출합니다. 실제 지연 차이는 같은 입력과 네트워크에서 측정해야 합니다.
 - **Custom delegation:** Live가 앱에 이벤트를 보내고, 앱이 Decisions API를 호출합니다. 비즈니스 로직 삽입이 필요할 때 선택합니다.
 
 두 방식 모두 사용자가 **아직 말하는 중**에도 실시간으로 의사결정을 내릴 수 있습니다. 예를 들어 사용자가 "오늘 서울 날씨 알려줘"라고 말하기 시작하는 순간, transcript delta 트리거를 통해 날씨 API 호출을 미리 시작할 수 있습니다.
@@ -180,43 +129,10 @@ coverCredit:
 - [Voice Agents 공식 가이드](https://developers.openai.com/api/docs/guides/voice-agents)
 - [Live Conversations 공식 가이드](https://developers.openai.com/api/docs/guides/live-conversations)
 
-## 참고 자료
-- [공식 자료 1](https://developers.openai.com/codex/changelog)
-- [공식 자료 2](https://community.openai.com/c/announcements/6)
-- [공식 자료 3](https://deploymentsafety.openai.com/gpt-6-october)
-- [공식 자료 4](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 5](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 6](https://openai.com/products/release-notes/)
-- [공식 자료 7](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)
-- [공식 자료 8](https://github.blog/ai-and-ml/)
-- [공식 자료 9](https://github.blog/changelog/)
-- [공식 자료 10](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 11](https://blog.google/intl/ko-kr/products/android-play-hardware/2026-10-new-tools-for-discovery-and-engagement-kr/)
-- [공식 자료 12](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 13](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 14](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006)
-- [공식 자료 15](https://claude.com/docs/cowork/changelog)
-- [공식 자료 16](https://blog.google/intl/ko-kr/products/android-play-hardware/google-play-updates-october-2026-kr/)
-- [공식 자료 17](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
-- [공식 자료 18](https://blog.google/intl/ko-kr/products/gemini-4-argon-in-google-antigravity-kr/)
-- [공식 자료 19](https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704)
-- [공식 자료 20](https://openai.com/index/introducing-gpt-live-1-in-the-api/)
-- [공식 자료 21](https://developers.openai.com/api/docs/guides/audio)
-- [공식 자료 22](https://developers.openai.com/api/docs/guides/live)
-- [공식 자료 23](https://developers.openai.com/api/docs/guides/custom-voices)
-- [공식 자료 24](https://developers.openai.com/api/docs/guides/voice-agents)
-- [공식 자료 25](https://openai.com/index/continuous-voice-interaction-with-gpt-live/)
-- [공식 자료 26](https://developers.openai.com/cookbook/examples/audio/voice_agent_evaluation)
-- [공식 자료 27](https://developers.openai.com/api/docs/guides/live-conversations)
-- [공식 자료 28](https://blog.google/products-and-platforms/platforms/google-play/google-play-updates-october-2026/)
-- [공식 자료 29](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-studio-io-2026/)
-- [공식 자료 30](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-vibe-coding-in-google-ai-studio/)
-- [공식 자료 31](https://ai.google.dev/gemini-api/docs/aistudio-build-mode)
-- [공식 자료 32](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/)
-- [공식 자료 33](https://developer.android.com/blog/posts/build-native-android-apps-in-google-ai-studio)
-- [공식 자료 34](https://discuss.ai.google.dev/t/an-app-and-a-google-compiler-for-android/184766)
-- [공식 자료 35](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 36](https://blog.google/innovation-and-ai/technology/ai/io-2026-vibe-coded-quiz/)
-- [공식 자료 37](https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/)
+## 예약 전화에서 첫 음성보다 중요한 마지막 한마디
+
+“금요일 세 시요. 아니, 네 시로요.”라는 문장을 시험 대화로 써 보자. 세 시에서 모델이 말을 시작하면 반응은 빨라 보여도 예약 시간은 틀린다. 첫 음성이 나온 시각, 정정 발화를 인식한 시각, 최종 확인한 시각을 따로 기록한다.
+
+확인 문구는 ‘금요일로 예약할까요?’보다 ‘금요일 오후 네 시가 맞나요?’가 낫다. 통화가 끊겼을 때도 확인 전에는 일정을 만들지 않는다는 기준을 두면 단순 지연 측정에서 빠지는 오류를 찾을 수 있다.
 
 커버 이미지: [SiliconANGLE theCUBE](https://commons.wikimedia.org/w/index.php?curid=149787898) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

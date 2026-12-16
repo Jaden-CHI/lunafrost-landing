@@ -15,58 +15,7 @@ description: >-
   설명합니다.
 cover: /images/posts/github-actions-blog-draft-pr-review-workflow/cover.webp
 published: true
-sources:
-  - >-
-    https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review
-  - >-
-    https://github.blog/changelog/2025-11-07-actions-pull_request_target-and-environment-branch-protections-changes/
-  - 'https://developers.openai.com/codex/github-action'
-  - 'https://code.claude.com/docs/en/github-actions'
-  - >-
-    https://github.blog/ai-and-ml/generative-ai/automate-your-project-with-github-models-in-actions/
-  - >-
-    https://developers.openai.com/cookbook/examples/third_party/code_quality_and_security_scan_with_github_actions
-  - >-
-    https://github.blog/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/
-  - >-
-    https://cookbook.openai.com/examples/third_party/code_quality_and_security_scan_with_github_actions
-  - 'https://github.blog/tag/agentic-workflows/'
-  - >-
-    https://support.claude.com/en/articles/14233555-set-up-code-review-for-claude-code
-  - >-
-    https://github.blog/ai-and-ml/github-copilot/from-idea-to-pr-a-guide-to-github-copilots-agentic-workflows/
-  - 'https://github.blog/2021-04-28-use-github-actions-manage-docs/'
-  - >-
-    https://github.blog/changelog/2023-03-09-github-actions-required-workflows-improvements/
-  - >-
-    https://github.blog/changelog/2020-05-26-mark-pull-requests-as-ready-for-review-review-and-merge-from-github-cli/
-  - 'https://docs.anthropic.com/en/docs/claude-code/github-actions'
-  - >-
-    https://developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk
-  - >-
-    https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/
-  - >-
-    https://github.blog/news-insights/product-news/introducing-draft-pull-requests/
-  - >-
-    https://github.blog/changelog/2025-05-01-draft-pull-requests-are-now-available-in-all-repositories/
-  - 'https://github.blog/changelog/2019-02-14-draft-pull-requests/'
-  - 'https://code.claude.com/docs/en/routines'
-  - 'https://github.blog/jp/2019-02-19-introducing-draft-pull-requests/'
-  - >-
-    https://github.blog/changelog/2025-11-06-pull-request-files-changed-public-preview-and-merge-experience-november-6-updates/
-  - >-
-    https://github.blog/changelog/2026-06-11-github-agentic-workflows-is-now-in-public-preview/
-  - >-
-    https://github.blog/ai-and-ml/automate-repository-tasks-with-github-agentic-workflows/
-  - >-
-    https://github.blog/changelog/2026-02-05-github-actions-early-february-2026-updates/
-  - >-
-    https://github.blog/jp/2026-02-16-automate-repository-tasks-with-github-agentic-workflows/
-  - 'https://github.blog/enterprise-software/automation/'
-  - 'https://github.blog/ai-and-ml/generative-ai/'
-  - 'https://github.blog/ai-and-ml/llms/'
-  - >-
-    https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/
+sources: ["https://github.blog/changelog/2025-05-01-draft-pull-requests-are-now-available-in-all-repositories/","https://code.claude.com/docs/en/github-actions","https://github.blog/changelog/2025-11-07-actions-pull_request_target-and-environment-branch-protections-changes/","https://github.blog/changelog/2026-06-11-github-agentic-workflows-is-now-in-public-preview/"]
 coverAlt: 여러 모니터와 태블릿이 있는 개발 작업환경 사진
 coverCredit:
   author: Jakub Zerdzicki
@@ -78,7 +27,7 @@ coverCredit:
 ---
 ## TL;DR
 
-- **Draft PR**로 초안을 올리면 자동 리뷰가 건너뛰어지고, `Ready for review` 전환 시점에 워크플로가 트리거된다.
+- 아래처럼 초안 제외 조건을 설정하면 **Draft PR**의 자동 리뷰를 건너뛰고, `Ready for review` 전환 시점에 워크플로가 트리거된다.
 - **Claude Code GitHub Actions**를 연동하면 PR에 AI 인라인 코멘트가 자동으로 달린다.
 - 트리거는 `pull_request_target` 대신 `pull_request`를 쓰는 것이 보안상 권장된다.
 - **GitHub Agentic Workflows**(현재 퍼블릭 프리뷰)를 쓰면 YAML 없이 Markdown으로 워크플로를 기술할 수 있다.
@@ -182,37 +131,10 @@ with:
 
 "초안을 코드처럼 리뷰한다"는 아이디어는 단순하지만, Draft PR → `ready_for_review` 트리거 → AI 인라인 코멘트로 이어지는 파이프라인을 구성하면 실제로 편집 루프가 짧아진다. YAML이 부담스럽다면 GitHub Agentic Workflows가 퍼블릭 프리뷰인 지금이 실험해볼 타이밍이다.
 
-## 참고 자료
-- [공식 자료 1](https://academy.claude.com/courses/claude-code-in-action/github-actions-and-code-review)
-- [공식 자료 2](https://github.blog/changelog/2025-11-07-actions-pull_request_target-and-environment-branch-protections-changes/)
-- [공식 자료 3](https://developers.openai.com/codex/github-action)
-- [공식 자료 4](https://code.claude.com/docs/en/github-actions)
-- [공식 자료 5](https://github.blog/ai-and-ml/generative-ai/automate-your-project-with-github-models-in-actions/)
-- [공식 자료 6](https://developers.openai.com/cookbook/examples/third_party/code_quality_and_security_scan_with_github_actions)
-- [공식 자료 7](https://github.blog/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/)
-- [공식 자료 8](https://cookbook.openai.com/examples/third_party/code_quality_and_security_scan_with_github_actions)
-- [공식 자료 9](https://github.blog/tag/agentic-workflows/)
-- [공식 자료 10](https://support.claude.com/en/articles/14233555-set-up-code-review-for-claude-code)
-- [공식 자료 11](https://github.blog/ai-and-ml/github-copilot/from-idea-to-pr-a-guide-to-github-copilots-agentic-workflows/)
-- [공식 자료 12](https://github.blog/2021-04-28-use-github-actions-manage-docs/)
-- [공식 자료 13](https://github.blog/changelog/2023-03-09-github-actions-required-workflows-improvements/)
-- [공식 자료 14](https://github.blog/changelog/2020-05-26-mark-pull-requests-as-ready-for-review-review-and-merge-from-github-cli/)
-- [공식 자료 15](https://docs.anthropic.com/en/docs/claude-code/github-actions)
-- [공식 자료 16](https://developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk)
-- [공식 자료 17](https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/)
-- [공식 자료 18](https://github.blog/news-insights/product-news/introducing-draft-pull-requests/)
-- [공식 자료 19](https://github.blog/changelog/2025-05-01-draft-pull-requests-are-now-available-in-all-repositories/)
-- [공식 자료 20](https://github.blog/changelog/2019-02-14-draft-pull-requests/)
-- [공식 자료 21](https://code.claude.com/docs/en/routines)
-- [공식 자료 22](https://github.blog/jp/2019-02-19-introducing-draft-pull-requests/)
-- [공식 자료 23](https://github.blog/changelog/2025-11-06-pull-request-files-changed-public-preview-and-merge-experience-november-6-updates/)
-- [공식 자료 24](https://github.blog/changelog/2026-06-11-github-agentic-workflows-is-now-in-public-preview/)
-- [공식 자료 25](https://github.blog/ai-and-ml/automate-repository-tasks-with-github-agentic-workflows/)
-- [공식 자료 26](https://github.blog/changelog/2026-02-05-github-actions-early-february-2026-updates/)
-- [공식 자료 27](https://github.blog/jp/2026-02-16-automate-repository-tasks-with-github-agentic-workflows/)
-- [공식 자료 28](https://github.blog/enterprise-software/automation/)
-- [공식 자료 29](https://github.blog/ai-and-ml/generative-ai/)
-- [공식 자료 30](https://github.blog/ai-and-ml/llms/)
-- [공식 자료 31](https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/)
+## 초안에서 공개로 넘어갈 때 놓치기 쉬운 변경
+
+편집자가 초안의 틀린 요금을 지적하고 작성자가 금액만 고쳤다고 하자. 리뷰 시작 시점의 변경분만 검사하면 검색 결과에 노출되는 설명에는 옛 금액이 남을 수 있다. 본문과 설명, 표에 같은 값이 쓰였는지를 마지막 커밋에서 다시 대조한다.
+
+이 블로그는 일일 자동 발행과 수동 검토를 구분한다. 아래 초안 PR 방식은 선택 가능한 편집 절차다. 승인을 필수로 둘 때는 ‘검토 시작’ 이벤트를 ‘게시 승인’과 같은 신호로 쓰지 않는다.
 
 커버 이미지: [Jakub Zerdzicki](https://unsplash.com/photos/developer-working-on-multiple-screens-in-a-dark-office-v9iowyOH7QQ) · [Unsplash License](https://unsplash.com/license). 본문 이해를 돕기 위한 자료 이미지입니다.

@@ -16,54 +16,7 @@ description: >-
 cover: /images/posts/daily-2026-12-09/commons-131731459.webp
 published: true
 automated: true
-sources:
-  - 'https://zairalabs.ai/guide/guides/open-source-tools/'
-  - >-
-    https://github.com/GagnDeep/awesome-best-open-source-ai-automation-tools-2026
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - >-
-    https://dev.to/lightningdev123/best-open-source-cli-coding-agents-to-explore-in-2026-5bn7
-  - 'https://frontman.sh/blog/best-open-source-ai-coding-tools-2026/'
-  - 'https://findarepo.com/categories/dev-tools/'
-  - 'https://digitalescapetools.com/developer-tools.html'
-  - 'https://iceberglakehouse.com/posts/agentic-coding-tools/'
-  - 'https://dashen-tech.com/en/open-source/7-essential-cli-tools-2026/'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1266'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1220'
-  - 'https://github.com/HuggerHustle/ai-radar/issues/413'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1236'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1298'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1204'
-  - 'https://en.wikipedia.org/wiki/CrewAI'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-09'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-07'
-  - 'https://github.com/StarTrail-org/LEANN/issues'
-  - 'https://github.com/StarTrail-org/LEANN/blob/main/CLAUDE.md'
-  - 'https://github.com/StarTrail-org/LEANN'
-  - 'https://github.com/StarTrail-org/LEANN/blob/main/docs/roadmap.md'
-  - 'https://github.com/StarTrail-org/LEANN/releases'
-  - 'https://github.com/StarTrail-org/LEANN/releases/tag/v0.3.8'
-  - 'https://github.com/StarTrail-org/LEANN/releases/tag/v0.3.9'
-  - 'https://github.com/StarTrail-org/LEANN/blob/main/LICENSE'
-  - 'https://github.com/StarTrail-org/LEANN/activity'
-  - 'https://github.com/StarTrail-org/LEANN/blob/main/README.md'
-  - 'https://github.com/RinDig/icm-architect'
-  - 'https://github.com/RinDig/icm-architect/blob/main/README.md'
-  - 'https://github.com/RinDig'
-  - 'https://github.com/RinDig/icm-architect/blob/main/references/core.md'
-  - 'https://gitdiscover.org/repositories/RinDig/icm-architect'
-  - 'https://bestgithubrepositories.com/RinDig/icm-architect'
-  - 'https://reporadar.spreix.com/repos/RinDig/icm-architect'
-  - 'https://repowise.dev/repo/rindig/icm-architect'
-  - >-
-    https://explainx.ai/blog/icm-architect-agent-skill-folder-structure-agent-architecture-github-2026
-  - 'https://github.com/Lesereingrape/LEANN'
-  - 'https://github.com/StarTrail-org/LEANN/blob/main/docs/configuration-guide.md'
-  - 'https://github.com/blackhatempire/leann'
-  - 'https://github.com/WizardofTryout/leann'
-  - 'https://ai-tldr.dev/tools/leann/'
-  - 'https://github.com/SuperMarioYL/LEANN'
-  - 'https://github.com/WadydX/leann'
+sources: ["https://arxiv.org/abs/2506.08276","https://ai-tldr.dev/tools/leann/","https://github.com/StarTrail-org/LEANN","https://github.com/astral-sh/uv","https://github.com/StarTrail-org/LEANN/blob/main/README.md","https://github.com/StarTrail-org/LEANN/releases"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -249,6 +202,12 @@ FAISS는 성능과 유연성이 뛰어나지만 저장소 절감이 필요한 �
 
 ---
 
+## 작은 색인이 오래된 답을 돌려주는지 확인하기
+
+테스트 문서에 ‘반품 기한 7일’을 넣어 검색한 다음 같은 문서의 값을 14일로 수정한다. 수정본이 첫 결과에 나오는지만 보지 말고 삭제한 7일 규정이 다른 조각으로 남아 있는지도 확인한다.
+
+전체 색인 크기, 변경 문서 반영 시간, 이전 답이 사라질 때까지 걸린 시간을 같이 적는다. 보관 자료는 용량이 중요하지만 자주 바뀌는 운영 규정은 최신성 때문에 다른 선택을 할 수 있다.
+
 ## 정리
 
 LEANN은 "임베딩을 저장하지 말고 필요할 때 다시 계산하자"는 단순한 아이디어를 실용적인 로컬 RAG 도구로 구현했다. 설치부터 대화형 검색까지 세 클래스로 연결되는 API 설계가 깔끔하고, `apps/` 폴더의 번들 예제 덕분에 이메일·브라우저·채팅 등 실제 개인 데이터에 바로 적용해볼 수 있다.
@@ -256,52 +215,5 @@ LEANN은 "임베딩을 저장하지 말고 필요할 때 다시 계산하자"는
 97% 저장소 절감 주장은 프로젝트 소유자의 README와 논문에 근거한 수치이며, 자신의 데이터셋과 임베딩 모델 조합에서 실제 절감 비율은 달라질 수 있다. macOS 14 버전 고정 이슈와 Windows 지원 미확인은 도입 전에 확인해야 할 사항이다.
 
 > **시작점**: `uv pip install leann` → `apps/` 폴더의 예제 중 가장 가까운 데이터 소스를 골라 실행해보는 것이 가장 빠른 진입로다.
-
-
-## 참고 자료
-- [참고 자료 1](https://zairalabs.ai/guide/guides/open-source-tools/)
-- [참고 자료 2](https://github.com/GagnDeep/awesome-best-open-source-ai-automation-tools-2026)
-- [참고 자료 3](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 4](https://dev.to/lightningdev123/best-open-source-cli-coding-agents-to-explore-in-2026-5bn7)
-- [참고 자료 5](https://frontman.sh/blog/best-open-source-ai-coding-tools-2026/)
-- [참고 자료 6](https://findarepo.com/categories/dev-tools/)
-- [참고 자료 7](https://digitalescapetools.com/developer-tools.html)
-- [참고 자료 8](https://iceberglakehouse.com/posts/agentic-coding-tools/)
-- [참고 자료 9](https://dashen-tech.com/en/open-source/7-essential-cli-tools-2026/)
-- [참고 자료 10](https://github.com/kouweizhu/agents-radar/issues/1266)
-- [참고 자료 11](https://github.com/kouweizhu/agents-radar/issues/1220)
-- [참고 자료 12](https://github.com/HuggerHustle/ai-radar/issues/413)
-- [참고 자료 13](https://github.com/kouweizhu/agents-radar/issues/1236)
-- [참고 자료 14](https://github.com/kouweizhu/agents-radar/issues/1298)
-- [참고 자료 15](https://github.com/kouweizhu/agents-radar/issues/1204)
-- [참고 자료 16](https://en.wikipedia.org/wiki/CrewAI)
-- [참고 자료 17](https://startupcorners.com/digest/devtools-digest-2026-12-09)
-- [참고 자료 18](https://startupcorners.com/digest/devtools-digest-2026-12-07)
-- [참고 자료 19](https://github.com/StarTrail-org/LEANN/issues)
-- [참고 자료 20](https://github.com/StarTrail-org/LEANN/blob/main/CLAUDE.md)
-- [참고 자료 21](https://github.com/StarTrail-org/LEANN)
-- [참고 자료 22](https://github.com/StarTrail-org/LEANN/blob/main/docs/roadmap.md)
-- [참고 자료 23](https://github.com/StarTrail-org/LEANN/releases)
-- [참고 자료 24](https://github.com/StarTrail-org/LEANN/releases/tag/v0.3.8)
-- [참고 자료 25](https://github.com/StarTrail-org/LEANN/releases/tag/v0.3.9)
-- [참고 자료 26](https://github.com/StarTrail-org/LEANN/blob/main/LICENSE)
-- [참고 자료 27](https://github.com/StarTrail-org/LEANN/activity)
-- [참고 자료 28](https://github.com/StarTrail-org/LEANN/blob/main/README.md)
-- [참고 자료 29](https://github.com/RinDig/icm-architect)
-- [참고 자료 30](https://github.com/RinDig/icm-architect/blob/main/README.md)
-- [참고 자료 31](https://github.com/RinDig)
-- [참고 자료 32](https://github.com/RinDig/icm-architect/blob/main/references/core.md)
-- [참고 자료 33](https://gitdiscover.org/repositories/RinDig/icm-architect)
-- [참고 자료 34](https://bestgithubrepositories.com/RinDig/icm-architect)
-- [참고 자료 35](https://reporadar.spreix.com/repos/RinDig/icm-architect)
-- [참고 자료 36](https://repowise.dev/repo/rindig/icm-architect)
-- [참고 자료 37](https://explainx.ai/blog/icm-architect-agent-skill-folder-structure-agent-architecture-github-2026)
-- [참고 자료 38](https://github.com/Lesereingrape/LEANN)
-- [참고 자료 39](https://github.com/StarTrail-org/LEANN/blob/main/docs/configuration-guide.md)
-- [참고 자료 40](https://github.com/blackhatempire/leann)
-- [참고 자료 41](https://github.com/WizardofTryout/leann)
-- [참고 자료 42](https://ai-tldr.dev/tools/leann/)
-- [참고 자료 43](https://github.com/SuperMarioYL/LEANN)
-- [참고 자료 44](https://github.com/WadydX/leann)
 
 커버 이미지: [José Antonio Ortigueira Amor](https://commons.wikimedia.org/w/index.php?curid=131731459) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

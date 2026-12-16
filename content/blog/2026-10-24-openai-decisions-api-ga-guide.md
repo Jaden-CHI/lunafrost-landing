@@ -17,42 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-10-24/commons-10382423.webp
 published: true
 automated: true
-sources:
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://www.anthropic.com/news'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://openai.com/products/release-notes/'
-  - 'https://openai.com/index/gpt-6-for-everyone/'
-  - 'https://openai.com/news/research/'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://help.openai.com/en/articles/9624314-model-release-notes'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://openai.com/index/sharing-ai-progress-in-mathematics/'
-  - 'https://openai.com/index/devday-2026-recap/'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/
-  - 'https://blog.google/innovation-and-ai/sundar-pichai-io-2026/'
-  - >-
-    https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/
-  - >-
-    https://blog.google/intl/ko-kr/company-news/technology/building-the-agentic-future-kr/
-  - 'https://openai.com/news/product-releases/'
-  - >-
-    https://blog.google/intl/ko-kr/products/android-play-hardware/google-play-updates-october-2026-kr/
-  - 'https://openai.com/index/decisions-api/'
-  - 'https://developers.openai.com/api/docs/guides/decisions'
-  - >-
-    https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877
-  - >-
-    https://community.openai.com/t/decisions-api-is-now-generally-available-with-new-updates/1408934
-  - 'https://vercel.com/i/what-is-openai-decisions-api'
-  - >-
-    https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877/10
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006
-  - >-
-    https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877?page=2
+sources: ["https://developers.openai.com/api/docs/changelog","https://openai.com/index/decisions-api/","https://developers.openai.com/api/docs/guides/decisions","https://community.openai.com/t/decisions-api-is-now-generally-available-with-new-updates/1408934","https://vercel.com/i/what-is-openai-decisions-api"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: Polluks
@@ -214,6 +179,12 @@ pip install openai>=3.26.0
 
 ---
 
+## 베타에서 쓰던 기준점을 그대로 옮기면 생기는 일
+
+이전 버전과 새 버전에 동일한 상담 내역을 보내고, 자동 통과에서 검토로 옮겨 간 건과 그 반대 방향의 건을 나눠 보자. 각각 8건씩 이동하면 검토 건수 총합은 같아도 실제 처리 방식은 16건에서 달라진다.
+
+[분류 오류 비용](/blog/openai-decisions-api-guide-2026)을 계산한 뒤라면 위험한 방향으로 바뀐 사례부터 읽는다. 전환 전에는 새 판정을 기록만 하고 실제 배정은 기존 규칙에 맡기면 고객에게 영향을 주지 않고 비교할 수 있다.
+
 ## 주의할 점
 
 - **지원 모델이 `gpt-6-luna` 하나뿐이다.** 다른 모델 추가 일정은 공식 발표가 없다.
@@ -223,34 +194,5 @@ pip install openai>=3.26.0
 ---
 
 Decisions API는 "모델에게 글을 쓰게 하는" 것이 아니라 "모델에게 판단만 시키는" 접근을 공식 엔드포인트로 제도화한 것이다. 분류·라우팅·검수처럼 답이 닫혀 있는 문제에는 Responses API보다 빠르고 저렴하게 동작한다. GA로 안정화됐으니, 기존 파이프라인의 병목 지점을 한 번 돌아볼 좋은 시점이다.
-
-
-## 참고 자료
-- [공식 자료 1](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 2](https://www.anthropic.com/news)
-- [공식 자료 3](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 4](https://openai.com/products/release-notes/)
-- [공식 자료 5](https://openai.com/index/gpt-6-for-everyone/)
-- [공식 자료 6](https://openai.com/news/research/)
-- [공식 자료 7](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 8](https://help.openai.com/en/articles/9624314-model-release-notes)
-- [공식 자료 9](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 10](https://openai.com/index/sharing-ai-progress-in-mathematics/)
-- [공식 자료 11](https://openai.com/index/devday-2026-recap/)
-- [공식 자료 12](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 13](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/)
-- [공식 자료 14](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/)
-- [공식 자료 15](https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/)
-- [공식 자료 16](https://blog.google/intl/ko-kr/company-news/technology/building-the-agentic-future-kr/)
-- [공식 자료 17](https://openai.com/news/product-releases/)
-- [공식 자료 18](https://blog.google/intl/ko-kr/products/android-play-hardware/google-play-updates-october-2026-kr/)
-- [공식 자료 19](https://openai.com/index/decisions-api/)
-- [공식 자료 20](https://developers.openai.com/api/docs/guides/decisions)
-- [공식 자료 21](https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877)
-- [공식 자료 22](https://community.openai.com/t/decisions-api-is-now-generally-available-with-new-updates/1408934)
-- [공식 자료 23](https://vercel.com/i/what-is-openai-decisions-api)
-- [공식 자료 24](https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877/10)
-- [공식 자료 25](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006)
-- [공식 자료 26](https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877?page=2)
 
 커버 이미지: [Polluks](https://commons.wikimedia.org/w/index.php?curid=10382423) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

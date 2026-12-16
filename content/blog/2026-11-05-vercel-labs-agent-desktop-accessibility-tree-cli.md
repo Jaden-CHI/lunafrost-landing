@@ -17,58 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-05/commons-202787675.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/598'
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/599'
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/597'
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/596'
-  - 'https://trendshift.io/'
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=5130014&slug=github-trending-november-2026-from-a-40k-star-ai-engineering-hub-to-a-6k-star-ai
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=5130019&slug=github-trending-november-2026-from-a-28k-star-aws-emulator-to-a-16k-star-ai-comm
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=5130017&slug=github-trending-november-2026-from-a-110k-star-agent-management-platform-to-a-38
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=5130015&slug=github-trending-november-2026-from-an-8k-star-rust-desktop-agent-to-a-92k-star-w
-  - 'https://github.com/jinming1345/agents-radar/issues/476'
-  - 'https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175'
-  - 'https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026'
-  - 'https://github.com/topics/ai-browser-agent'
-  - 'https://dev.to/sonotommy/10-best-open-source-ai-agents-for-2026-2l6p'
-  - 'https://github.com/topics/local-ai-agent'
-  - 'https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/'
-  - 'https://www.buildmvpfast.com/blog/best-open-source-ai-projects-github-2026'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://github.com/vercel-labs/agent-desktop'
-  - 'https://github.com/vercel-labs/agent-desktop/blob/main/docs/faq.md'
-  - 'https://techpilot.ai/tools/agent-desktop/'
-  - >-
-    https://en.spaziocrypto.com/ai/vercel-labs-agent-desktop-ai-agents-desktop-apps/
-  - 'https://cellcog.ai/blog/vercel-agent-desktop/'
-  - >-
-    https://aicybr.com/blog/vercel-agent-desktop-accessibility-tree-ai-agent-cli-setup-security
-  - >-
-    https://ccleaks.com/news/vercel-labs-agent-desktop-computer-use-ai-agents-oct-2026
-  - 'https://www.codesprintconsulting.com/blog/agent-desktop'
-  - 'https://github.com/paperclipai'
-  - 'https://github.com/paperclipai/paperclip/blob/master/README.md'
-  - 'https://github.com/paperclipai/paperclip'
-  - >-
-    https://www.linkedin.com/pulse/paperclip-open-source-control-plane-ai-agent-teams-christian-hubmann-3nx1c
-  - 'https://daily.dev/posts/ru2brqohm'
-  - 'https://github.com/agencyenterprise/paperclip-ai'
-  - 'https://contabo.com/blog/what-is-paperclip-ai/'
-  - 'https://sotaaz.com/post/paperclip-zero-human-company-en'
-  - 'https://www.kunalganglani.com/blog/paperclip-ai-review-zero-human-company'
-  - 'https://skillsllm.com/skill/paperclip'
-  - 'https://x.com/i/trending/2116412367412306391'
-  - 'https://en.wikipedia.org/wiki/Google_Antigravity'
-  - 'https://sumus.im/blog/vercel-agent-desktop'
-  - >-
-    https://techjacksolutions.com/ai-brief/vercel-labs-open-sources-agent-desktop-os-accessibility/
-  - 'https://en.wikipedia.org/wiki/Android_16'
-  - 'https://lumienai.com/news/vercel-labs-agent-desktop-open-source-computer-use'
+sources: ["https://github.com/vercel-labs/agent-desktop","https://github.com/vercel-labs/agent-desktop/blob/main/docs/faq.md","https://www.coddykit.com/pages/blog-detail?id=5130015","https://github.com/jinming1345/agents-radar/issues/476"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -212,53 +161,14 @@ GitHub 스타 수는 출처마다 집계 방식과 기준 시점이 달라 단�
 
 ---
 
+## ‘저장’ 버튼이 두 개라면
+
+뒤쪽 편집기와 앞쪽 대화상자에 같은 이름의 버튼이 있는 화면을 예로 들자. 트리에서 처음 발견한 ‘저장’을 누르는 대신 활성 창 → 대화상자 제목 → 버튼 역할 순으로 대상을 좁힌다.
+
+실행 후에는 창이 닫혔는지만 보지 말고 문서의 변경 표시가 사라졌는지 확인한다. 동일한 역할과 이름이 여전히 두 개라면 임의의 좌표를 선택하지 말고 사용자가 대상을 고르게 한다.
+
 ## 정리
 
 `vercel-labs/agent-desktop`은 AI 에이전트가 데스크톱 앱을 다루는 방식에 접근성 트리라는 새 레이어를 제시합니다. 모델을 내장하지 않아 기존 에이전트 워크플로에 CLI 한 줄로 붙일 수 있고, Apache-2.0이라 상업적 활용에도 열려 있습니다. 다만 프라이버시 경고와 Linux 미완성 커맨드, 그리고 앱별 접근성 트리 품질에 따른 한계는 프로덕션 도입 전에 반드시 확인해야 할 사항입니다.
-
-
-## 참고 자료
-- [참고 자료 1](https://github.com/marc-ko/daily-trending-repo/issues/598)
-- [참고 자료 2](https://github.com/marc-ko/daily-trending-repo/issues/599)
-- [참고 자료 3](https://github.com/marc-ko/daily-trending-repo/issues/597)
-- [참고 자료 4](https://github.com/marc-ko/daily-trending-repo/issues/596)
-- [참고 자료 5](https://trendshift.io/)
-- [참고 자료 6](https://www.coddykit.com/pages/blog-detail?id=5130014&slug=github-trending-november-2026-from-a-40k-star-ai-engineering-hub-to-a-6k-star-ai)
-- [참고 자료 7](https://www.coddykit.com/pages/blog-detail?id=5130019&slug=github-trending-november-2026-from-a-28k-star-aws-emulator-to-a-16k-star-ai-comm)
-- [참고 자료 8](https://www.coddykit.com/pages/blog-detail?id=5130017&slug=github-trending-november-2026-from-a-110k-star-agent-management-platform-to-a-38)
-- [참고 자료 9](https://www.coddykit.com/pages/blog-detail?id=5130015&slug=github-trending-november-2026-from-an-8k-star-rust-desktop-agent-to-a-92k-star-w)
-- [참고 자료 10](https://github.com/jinming1345/agents-radar/issues/476)
-- [참고 자료 11](https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175)
-- [참고 자료 12](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026)
-- [참고 자료 13](https://github.com/topics/ai-browser-agent)
-- [참고 자료 14](https://dev.to/sonotommy/10-best-open-source-ai-agents-for-2026-2l6p)
-- [참고 자료 15](https://github.com/topics/local-ai-agent)
-- [참고 자료 16](https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/)
-- [참고 자료 17](https://www.buildmvpfast.com/blog/best-open-source-ai-projects-github-2026)
-- [참고 자료 18](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 19](https://github.com/vercel-labs/agent-desktop)
-- [참고 자료 20](https://github.com/vercel-labs/agent-desktop/blob/main/docs/faq.md)
-- [참고 자료 21](https://techpilot.ai/tools/agent-desktop/)
-- [참고 자료 22](https://en.spaziocrypto.com/ai/vercel-labs-agent-desktop-ai-agents-desktop-apps/)
-- [참고 자료 23](https://cellcog.ai/blog/vercel-agent-desktop/)
-- [참고 자료 24](https://aicybr.com/blog/vercel-agent-desktop-accessibility-tree-ai-agent-cli-setup-security)
-- [참고 자료 25](https://ccleaks.com/news/vercel-labs-agent-desktop-computer-use-ai-agents-oct-2026)
-- [참고 자료 26](https://www.codesprintconsulting.com/blog/agent-desktop)
-- [참고 자료 27](https://github.com/paperclipai)
-- [참고 자료 28](https://github.com/paperclipai/paperclip/blob/master/README.md)
-- [참고 자료 29](https://github.com/paperclipai/paperclip)
-- [참고 자료 30](https://www.linkedin.com/pulse/paperclip-open-source-control-plane-ai-agent-teams-christian-hubmann-3nx1c)
-- [참고 자료 31](https://daily.dev/posts/ru2brqohm)
-- [참고 자료 32](https://github.com/agencyenterprise/paperclip-ai)
-- [참고 자료 33](https://contabo.com/blog/what-is-paperclip-ai/)
-- [참고 자료 34](https://sotaaz.com/post/paperclip-zero-human-company-en)
-- [참고 자료 35](https://www.kunalganglani.com/blog/paperclip-ai-review-zero-human-company)
-- [참고 자료 36](https://skillsllm.com/skill/paperclip)
-- [참고 자료 37](https://x.com/i/trending/2116412367412306391)
-- [참고 자료 38](https://en.wikipedia.org/wiki/Google_Antigravity)
-- [참고 자료 39](https://sumus.im/blog/vercel-agent-desktop)
-- [참고 자료 40](https://techjacksolutions.com/ai-brief/vercel-labs-open-sources-agent-desktop-os-accessibility/)
-- [참고 자료 41](https://en.wikipedia.org/wiki/Android_16)
-- [참고 자료 42](https://lumienai.com/news/vercel-labs-agent-desktop-open-source-computer-use)
 
 커버 이미지: [Sumaiya Yeasmin, Mst Masuma Akter Semi, Moustaq Karim Khan Rony, Srabani Das, Anseena Anees Sabeena, Rukshanda Rahman, Barna Biswas, Fahad Ahmed, and Adib Hossain](https://commons.wikimedia.org/w/index.php?curid=202787675) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

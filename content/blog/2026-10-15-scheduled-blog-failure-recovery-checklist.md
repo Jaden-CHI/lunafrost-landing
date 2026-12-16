@@ -67,4 +67,10 @@ coverCredit:
 
 예약일 기준으로 이미 공개된 자동 글이 있는지 검사하고, 실패하면 알림을 남기며, 복구 뒤에는 실제 페이지를 확인하는 세 가지 장치가 필요합니다. 정시 발행이 중요한 서비스라면 초안을 미리 준비하는 방식과 별도의 스케줄러도 검토해야 합니다.
 
+## 11월 7일부터 14일까지의 빈칸을 복구한 방식
+
+이 블로그의 11월 7일자 [Dify 글](/blog/dify-self-host-rag-chatbot-ai-workflow-guide)은 실제로 14일에 보완 발행했다. 목록 날짜만 보면 일주일의 지연을 알 수 없으므로 원래 편성일과 복구 시각을 별도로 남겼다.
+
+[날짜 처리 코드](https://github.com/Jaden-CHI/lunafrost-landing/blob/6128e03/scripts/blog-dates.mjs)는 양 끝을 포함해 최대 14일만 받고 이미 공개된 자동 발행일을 건너뛴다. 예컨대 8일 중 3일만 성공한 뒤 다시 실행하면 남은 다섯 날짜만 대상이다. 복구 뒤에는 파일 개수보다 날짜별 공개 글 수와 실제 주소를 확인한다.
+
 커버 이미지: [Bill Smith](https://commons.wikimedia.org/w/index.php?curid=147434244) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

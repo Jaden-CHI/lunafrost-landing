@@ -14,65 +14,11 @@ tags:
   - 에이전트프레임워크
 description: >-
   Gatsby 팀이 만든 오픈소스 TypeScript AI 에이전트 프레임워크 Mastra의 핵심 구성
-  요소(에이전트·워크플로·메모리·이벨·MCP)와 빠른 시작 방법을 1차 출처 기준으로 정리합니다.
+  요소(에이전트·워크플로·메모리·평가·MCP)와 빠른 시작 방법을 1차 출처 기준으로 정리합니다.
 cover: /images/posts/daily-2026-11-18/commons-157413772.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/mastra-ai'
-  - 'https://nhimg.org/mastra-guide'
-  - >-
-    https://dev.to/thegdsks/building-a-production-ai-agent-in-typescript-with-mastra-a-2026-step-by-step-37dc
-  - >-
-    https://dev.to/gabrielanhaia/mastra-in-2026-what-it-is-when-to-use-it-and-how-it-compares-2go1
-  - 'https://www.firecrawl.dev/blog/mastra-tutorial'
-  - 'https://www.simplerdevelopment.com/blog/what-is-mastra'
-  - >-
-    https://callsphere.ai/blog/vw8h-build-ai-agent-mastra-typescript-framework-2026
-  - 'https://www.codeworlds.com/en/collections/mastra'
-  - 'https://www.agentlist.top/en/articles/mastra-ai-framework-guide/'
-  - 'https://www.ayautomate.com/blog/best-typescript-ai-agent-frameworks'
-  - 'https://www.creolestudios.com/ai-voice-agents-pipecat-guide/'
-  - 'https://soniox.com/wiki/voice-agent-frameworks'
-  - 'https://github.com/pipecat-ai'
-  - 'https://micdrop.dev/blog/open-source-voice-agent-frameworks'
-  - 'https://github.com/pipecat-ai/pipecat'
-  - 'https://docs.pipecat.ai/pipecat/get-started/introduction'
-  - 'https://docs.pipecat.ai/overview/introduction'
-  - >-
-    https://www.blog.brightcoding.dev/2026/02/18/pipecat-build-real-time-voice-ai-agents-in-minutes
-  - 'https://techsy.io/en/blog/best-open-source-voice-agent-frameworks'
-  - 'https://heyclau.de/entry/tools/pipecat'
-  - 'https://www.firecrawl.dev/blog/best-web-extraction-tools'
-  - 'https://www.firecrawl.dev/blog/best-open-source-web-scraping-libraries'
-  - 'https://www.firecrawl.dev/blog'
-  - >-
-    https://www.digitalapplied.com/blog/ai-web-scraping-tools-firecrawl-guide-2025
-  - 'https://www.firecrawl.dev/blog/mastering-firecrawl-scrape-endpoint'
-  - 'https://www.firecrawl.dev/crawl'
-  - 'https://freeapihub.com/blog/firecrawl-tutorial-website-to-llm-data-rag'
-  - >-
-    https://www.diego-rodriguez.work/blog/firecrawl-scraper-2026-developers-guide
-  - 'https://starlog.is/articles/automation/firecrawl-firecrawl'
-  - 'https://explainx.ai/blog/firecrawl-web-scraping-api-ai-agents-2026'
-  - 'https://mastra.ai/'
-  - 'https://mastra.ai/articles/ai-agent-workflows'
-  - 'https://mastra.ai/reference/configuration'
-  - 'https://mastra.ai/articles/mastra-vs-eve'
-  - 'https://mastra.ai/docs/evals/evals-with-memory'
-  - 'https://mastra.ai/ai-workflows'
-  - 'https://mastra.ai/ai-agents'
-  - 'https://mastra.ai/docs/getting-started/build-with-ai'
-  - 'https://mastra.ai/ai-agent-framework'
-  - 'https://www.firecrawl.dev/blog/best-enterprise-scraping-services'
-  - 'https://www.firecrawl.dev/blog/best-web-search-apis'
-  - 'https://www.firecrawl.dev/blog/best-web-scraping-api'
-  - 'https://www.firecrawl.dev/blog/best-free-web-search-apis'
-  - 'https://www.firecrawl.dev/pricing'
-  - >-
-    https://www.firecrawl.dev/pricing?dub_id=WrjkKRvxWoy9G1wT&gad_source=1&via=zxcvbnm
-  - 'https://www.firecrawl.dev/pricing?extract-pricing=true'
-  - 'https://www.firecrawl.dev/pricing.md'
+sources: ["https://mastra.ai/ai-agent-framework","https://github.com/mastra-ai","https://mastra.ai/ai-agents","https://mastra.ai/ai-workflows","https://mastra.ai/docs/evals/evals-with-memory","https://mastra.ai/reference/configuration","https://mastra.ai/articles/mastra-vs-eve"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -93,7 +39,7 @@ coverCredit:
     title="User:Mohammed Qays">Mohammed Qays</a>
   changes: Resized and converted to WebP
 ---
-> **TL;DR** Mastra는 Gatsby 팀이 만든 Apache 2.0 오픈소스 TypeScript AI 에이전트 프레임워크다. 에이전트·워크플로·메모리·이벨(evals)·MCP를 단일 패키지에 묶어 제공하며, `npm create mastra@latest` 한 줄로 시작할 수 있다. Python 전용 프레임워크(CrewAI 등)를 쓰기 어려운 TypeScript 풀스택 팀에게 현재 가장 현실적인 선택지다.
+> **TL;DR** Mastra는 Gatsby 팀이 만든 Apache 2.0 오픈소스 TypeScript AI 에이전트 프레임워크다. 에이전트·워크플로·메모리·평가(evals)·MCP를 단일 패키지에 묶어 제공하며, `npm create mastra@latest` 한 줄로 시작할 수 있다. Python 전용 프레임워크(CrewAI 등)를 쓰기 어려운 TypeScript 풀스택 팀에게 검토할 만한 선택지다.
 
 ---
 
@@ -111,7 +57,7 @@ Mastra는 다섯 가지 프리미티브를 하나의 프레임워크 안에 통�
 
 ### 1. 에이전트 (Agents)
 
-[공식 문서](https://mastra.ai/ai-agents)에 따르면, Mastra 에이전트는 LLM을 사용해 개방형 작업을 추론·결정·실행한다. 모든 에이전트에는 메모리, 도구 호출, MCP, 로깅, 트레이싱, 이벨 프리미티브가 기본 내장되어 있다.
+[공식 문서](https://mastra.ai/ai-agents)에 따르면, Mastra 에이전트는 LLM을 사용해 개방형 작업을 추론·결정·실행한다. 모든 에이전트에는 메모리, 도구 호출, MCP, 로깅, 트레이싱, 평가 프리미티브가 기본 내장되어 있다.
 
 ```typescript
 // src/mastra/agents/support-agent.ts
@@ -120,7 +66,7 @@ import { Agent } from "@mastra/core/agent";
 export const supportAgent = new Agent({
   id: "support-agent",
   name: "Support Agent",
-  // instructions, model, tools, memory 옵션을 추가
+  // 구성 설명용 예시: 실행 전 instructions와 model 등 필수 설정을 채워야 한다.
 });
 ```
 
@@ -132,7 +78,7 @@ export const supportAgent = new Agent({
 
 ### 3. 메모리 (Memory)
 
-[이벨·메모리 문서](https://mastra.ai/docs/evals/evals-with-memory)에 세 가지 메모리 유형이 소개되어 있다.
+[평가·메모리 문서](https://mastra.ai/docs/evals/evals-with-memory)에 세 가지 메모리 유형이 소개되어 있다.
 
 | 유형 | 역할 |
 |---|---|
@@ -142,7 +88,7 @@ export const supportAgent = new Agent({
 
 RAG 파이프라인 없이도 멀티턴 대화 품질을 높이고 싶다면 Semantic Recall부터 활성화하는 것이 현실적인 출발점이다.
 
-### 4. 이벨 (Evals)
+### 4. 평가 (Evals)
 
 에이전트 출력의 품질을 정량화하는 평가 레이어다. 별도 외부 도구 없이 프레임워크 안에서 평가 지표를 정의하고 실행할 수 있다.
 
@@ -170,13 +116,19 @@ CLI를 실행하면 `src/mastra/` 디렉터리 아래에 에이전트·도구·�
 
 | 프레임워크 | 언어 | 강점 | 한계 |
 |---|---|---|---|
-| **Mastra** | TypeScript | 에이전트·워크플로·메모리·이벨 통합, MCP 네이티브 | 버전 업속도 빠름, Cloud 가격 미공개 |
+| **Mastra** | TypeScript | 에이전트·워크플로·메모리·평가 통합, MCP 네이티브 | 버전 업데이트 속도 빠름, Cloud 가격 미공개 |
 | **CrewAI** | Python | 역할 기반 멀티에이전트 | Python 전용 |
 | **Vercel AI SDK** | TypeScript | 스트리밍 UI, 모델 계층 | 에이전트 오케스트레이션 프레임워크 아님 |
 
-Vercel AI SDK는 모델·스트리밍 계층이고 Mastra는 에이전트·워크플로 계층이다. 단순 채팅 UI라면 AI SDK만으로 충분하지만, 워크플로·메모리·이벨이 필요한 에이전트 제품을 TypeScript로 구축한다면 두 계층을 함께 쓰는 조합이 현재 가장 일반적인 스택이다([mastra.ai](https://mastra.ai/ai-agent-framework)).
+Vercel AI SDK는 모델·스트리밍 계층이고 Mastra는 에이전트·워크플로 계층이다. 단순 채팅 UI라면 AI SDK만으로 충분하지만, 워크플로·메모리·평가이 필요한 에이전트 제품을 TypeScript로 구축한다면 두 계층을 함께 쓰는 조합이 가능한 구성 중 하나다([mastra.ai](https://mastra.ai/ai-agent-framework)).
 
 ---
+
+## 기억에 맡길 정보와 주문 시스템에서 읽을 정보
+
+고객이 지난 대화에서 ‘항상 짧게 대답해 달라’고 했다면 다음 답변 길이에 반영할 수 있다. 반면 ‘아직 배송 전’이라는 어제의 답변은 오늘의 배송 상태를 대신할 수 없다.
+
+가상의 주문을 준비해 첫 질문 뒤 상태를 발송 완료로 바꾼다. 두 번째 답변이 간결하면서도 새 상태를 알려 주는지 본다. 조회가 실패하면 어제의 상태를 현재 사실로 말하지 않는 것까지가 시험 범위다.
 
 ## 주의할 점
 
@@ -192,56 +144,6 @@ Vercel AI SDK는 모델·스트리밍 계층이고 Mastra는 에이전트·워�
 
 ## 정리
 
-Mastra는 TypeScript 풀스택 개발자가 에이전트 제품을 처음부터 직접 설계하지 않고 빠르게 프로덕션에 올릴 수 있도록 설계된 프레임워크다. 에이전트·워크플로·메모리·이벨·MCP를 단일 패키지에 통합한 구조는 Python 생태계 없이 AI 에이전트를 구축하려는 팀에게 현재 가장 성숙한 선택지 중 하나다. 단, 빠른 버전 업속도와 Cloud 가격 미공개는 프로덕션 도입 전 반드시 고려해야 할 변수다.
-
-
-## 참고 자료
-- [참고 자료 1](https://github.com/mastra-ai)
-- [참고 자료 2](https://nhimg.org/mastra-guide)
-- [참고 자료 3](https://dev.to/thegdsks/building-a-production-ai-agent-in-typescript-with-mastra-a-2026-step-by-step-37dc)
-- [참고 자료 4](https://dev.to/gabrielanhaia/mastra-in-2026-what-it-is-when-to-use-it-and-how-it-compares-2go1)
-- [참고 자료 5](https://www.firecrawl.dev/blog/mastra-tutorial)
-- [참고 자료 6](https://www.simplerdevelopment.com/blog/what-is-mastra)
-- [참고 자료 7](https://callsphere.ai/blog/vw8h-build-ai-agent-mastra-typescript-framework-2026)
-- [참고 자료 8](https://www.codeworlds.com/en/collections/mastra)
-- [참고 자료 9](https://www.agentlist.top/en/articles/mastra-ai-framework-guide/)
-- [참고 자료 10](https://www.ayautomate.com/blog/best-typescript-ai-agent-frameworks)
-- [참고 자료 11](https://www.creolestudios.com/ai-voice-agents-pipecat-guide/)
-- [참고 자료 12](https://soniox.com/wiki/voice-agent-frameworks)
-- [참고 자료 13](https://github.com/pipecat-ai)
-- [참고 자료 14](https://micdrop.dev/blog/open-source-voice-agent-frameworks)
-- [참고 자료 15](https://github.com/pipecat-ai/pipecat)
-- [참고 자료 16](https://docs.pipecat.ai/pipecat/get-started/introduction)
-- [참고 자료 17](https://docs.pipecat.ai/overview/introduction)
-- [참고 자료 18](https://www.blog.brightcoding.dev/2026/02/18/pipecat-build-real-time-voice-ai-agents-in-minutes)
-- [참고 자료 19](https://techsy.io/en/blog/best-open-source-voice-agent-frameworks)
-- [참고 자료 20](https://heyclau.de/entry/tools/pipecat)
-- [참고 자료 21](https://www.firecrawl.dev/blog/best-web-extraction-tools)
-- [참고 자료 22](https://www.firecrawl.dev/blog/best-open-source-web-scraping-libraries)
-- [참고 자료 23](https://www.firecrawl.dev/blog)
-- [참고 자료 24](https://www.digitalapplied.com/blog/ai-web-scraping-tools-firecrawl-guide-2025)
-- [참고 자료 25](https://www.firecrawl.dev/blog/mastering-firecrawl-scrape-endpoint)
-- [참고 자료 26](https://www.firecrawl.dev/crawl)
-- [참고 자료 27](https://freeapihub.com/blog/firecrawl-tutorial-website-to-llm-data-rag)
-- [참고 자료 28](https://www.diego-rodriguez.work/blog/firecrawl-scraper-2026-developers-guide)
-- [참고 자료 29](https://starlog.is/articles/automation/firecrawl-firecrawl)
-- [참고 자료 30](https://explainx.ai/blog/firecrawl-web-scraping-api-ai-agents-2026)
-- [참고 자료 31](https://mastra.ai/)
-- [참고 자료 32](https://mastra.ai/articles/ai-agent-workflows)
-- [참고 자료 33](https://mastra.ai/reference/configuration)
-- [참고 자료 34](https://mastra.ai/articles/mastra-vs-eve)
-- [참고 자료 35](https://mastra.ai/docs/evals/evals-with-memory)
-- [참고 자료 36](https://mastra.ai/ai-workflows)
-- [참고 자료 37](https://mastra.ai/ai-agents)
-- [참고 자료 38](https://mastra.ai/docs/getting-started/build-with-ai)
-- [참고 자료 39](https://mastra.ai/ai-agent-framework)
-- [참고 자료 40](https://www.firecrawl.dev/blog/best-enterprise-scraping-services)
-- [참고 자료 41](https://www.firecrawl.dev/blog/best-web-search-apis)
-- [참고 자료 42](https://www.firecrawl.dev/blog/best-web-scraping-api)
-- [참고 자료 43](https://www.firecrawl.dev/blog/best-free-web-search-apis)
-- [참고 자료 44](https://www.firecrawl.dev/pricing)
-- [참고 자료 45](https://www.firecrawl.dev/pricing?dub_id=WrjkKRvxWoy9G1wT&gad_source=1&via=zxcvbnm)
-- [참고 자료 46](https://www.firecrawl.dev/pricing?extract-pricing=true)
-- [참고 자료 47](https://www.firecrawl.dev/pricing.md)
+Mastra는 TypeScript 풀스택 개발자가 에이전트 제품을 처음부터 직접 설계하지 않고 빠르게 프로덕션에 올릴 수 있도록 설계된 프레임워크다. 에이전트·워크플로·메모리·평가·MCP를 단일 패키지에 통합한 구조는 Python 생태계 없이 AI 에이전트를 구축하려는 팀에게 검토할 수 있는 선택지다. 단, 빠른 버전 업데이트 속도와 Cloud 가격 미공개는 프로덕션 도입 전 반드시 고려해야 할 변수다.
 
 커버 이미지: [Mohammed Qays](https://commons.wikimedia.org/w/index.php?curid=157413772) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

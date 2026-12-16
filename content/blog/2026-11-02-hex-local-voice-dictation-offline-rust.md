@@ -17,70 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-02/commons-178640971.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/596'
-  - 'https://github.com/ifyour/github-trending-archive/issues'
-  - 'https://github.com/ifyour/github-trending-archive/pulls'
-  - 'https://github.com/topics/trending-repositories'
-  - 'https://github.com/explore'
-  - 'https://trendshift.io/weekly'
-  - 'https://trendshift.io/monthly'
-  - 'https://trendshift.io/'
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=5130012&slug=github-trending-november-2026-from-a-7k-star-local-first-ai-team-to-a-42k-star-m
-  - 'https://github.com/Agnuxo1/awesome-ai-agents-2026-fork'
-  - 'https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026'
-  - 'https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175'
-  - 'https://github.com/topics/ai-browser-agent'
-  - 'https://github.com/aneasystone/github-trending/wiki'
-  - 'https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/'
-  - 'https://github.com/kouweizhu/agents-radar/issues/766'
-  - 'https://github.com/browser-use/browser-use'
-  - 'https://github.com/jinming1345/agents-radar/issues/430'
-  - 'https://github.com/langba113/light-panda-browser'
-  - 'https://github.com/HMB-research/lightpanda-browser'
-  - 'https://github.com/lightpanda-io/browser/blob/main/README.md'
-  - 'https://github.com/MeshkatShB/lightpanda-browser/blob/main/README.md'
-  - 'https://github.com/jnMetaCode/browser'
-  - 'https://github.com/MeshkatShB/lightpanda-browser'
-  - 'https://github.com/jroth1111/browser'
-  - 'https://github.com/developerhub-io/lightpanda'
-  - 'https://github.com/getjerry/lightpanda'
-  - 'https://github.com/lightpanda-io/docs'
-  - 'https://github.com/anomalyco/hex'
-  - 'https://github.com/anomalyco/hex/blob/dev/README.md'
-  - 'https://github.com/anomalyco/hex/releases'
-  - 'https://github.com/anomalyco/hex/blob/dev/docs/features/README.md'
-  - 'https://flaviocopes.com/hex/'
-  - 'https://github.com/anomalyco/hex/blob/dev/docs/releasing.md'
-  - 'https://github.com/maharshi365/hex'
-  - 'https://github.com/Kamkmgamer/hex'
-  - 'https://github.com/luisalima/local-whisper'
-  - 'https://github.com/samleeney/linux-voice'
-  - 'https://www.star-history.com/lightpanda-io/browser/'
-  - 'https://enterprisedna.co/directories/mcp/lightpanda-io-browser/'
-  - 'https://github.com/lightpanda-io/browser'
-  - 'https://note.com/dmywk/n/n119518bb02ae?hl=en'
-  - >-
-    https://medium.com/open-intelligence/a-browser-built-from-scratch-for-machines-not-humans-inside-lightpanda-71093dfd373c
-  - 'https://houbb.github.io/2026/03/13/lightpanda-io-browser-01-intro'
-  - 'https://wavect.io/blog/lightpanda-headless-browser-ai-agents/'
-  - 'https://gitee.com/cellinlab/browser'
-  - >-
-    https://dev.to/sun_young_517829fc09d0c05/browser-a-chinese-translation-of-lightpanda-the-zig-headless-browser-for-ai-agents-3eb
-  - 'https://aur.archlinux.org/packages/lightpanda-bin'
-  - >-
-    https://fourweekmba.com/ai-deepseek-releases-agent-that-works-github-issues-in-parallel/
-  - >-
-    https://dev.to/paullovelace/deepseek-super-agent-a-proactive-open-source-coding-agent-prototype-what-it-actually-is-and-438a
-  - 'https://cellcog.ai/blog/deepseek-super-agent/'
-  - 'https://github.com/supersealwqas/dsh-custom-provider-settings/releases'
-  - 'https://github.com/JasonFreeLab/dsh-superpowers/releases/tag/v0.1.1'
-  - 'https://huggingface.co/SaylorTwift/deepseek-harness'
-  - 'https://docs.kanaries.net/topics/AICoding/deepseek-harness-how-to-use.md'
-  - >-
-    https://raw.githubusercontent.com/deepseek-ai/dsh-superagent-prototype/main/README.md
-  - 'https://chinamodelapi.com/news/deepseek-superagent-open-source'
+sources: ["https://github.com/anomalyco/hex","https://github.com/anomalyco/hex/blob/dev/README.md"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -203,67 +140,14 @@ nix profile install github:anomalyco/hex
 
 ---
 
+## 한국어와 코드가 섞인 받아쓰기 평가
+
+“main 브랜치 말고 feature/login에서 npm run build를 실행”을 받아쓴다고 하자. 조사 한 글자를 틀리는 것과 슬래시를 잃어버리는 것은 수정 부담이 다르다. 브랜치명과 명령은 별도 열에서 완전 일치로 채점한다.
+
+같은 녹음을 조용한 환경과 키보드 소리가 섞인 환경에서 비교한다. 자동 입력 위치는 비어 있는 메모장으로 고정한다. 설명문은 매끄러워도 식별자 교정이 반복되면 문장만 받아쓰고 코드는 직접 넣는 편이 낫다.
+
 ## 정리
 
 클라우드 음성 API가 기본값이 된 환경에서 Hex는 반대 방향을 택했다. 온디바이스 처리, 단축키 하나, 어느 앱에나 붙여넣기. 터미널, 에디터, 메모 앱, 슬랙까지 포커스가 있는 곳이면 어디든 동작한다. TypeScript 설정과 SDK로 개발자 확장성도 열려 있다. macOS Apple Silicon 사용자라면 [`brew install --cask anomalyco/tap/hex`](https://github.com/anomalyco/hex) 한 줄로 바로 시작할 수 있다.
-
-## 참고 자료
-- [참고 자료 1](https://github.com/marc-ko/daily-trending-repo/issues/596)
-- [참고 자료 2](https://github.com/ifyour/github-trending-archive/issues)
-- [참고 자료 3](https://github.com/ifyour/github-trending-archive/pulls)
-- [참고 자료 4](https://github.com/topics/trending-repositories)
-- [참고 자료 5](https://github.com/explore)
-- [참고 자료 6](https://trendshift.io/weekly)
-- [참고 자료 7](https://trendshift.io/monthly)
-- [참고 자료 8](https://trendshift.io/)
-- [참고 자료 9](https://www.coddykit.com/pages/blog-detail?id=5130012&slug=github-trending-november-2026-from-a-7k-star-local-first-ai-team-to-a-42k-star-m)
-- [참고 자료 10](https://github.com/Agnuxo1/awesome-ai-agents-2026-fork)
-- [참고 자료 11](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026)
-- [참고 자료 12](https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175)
-- [참고 자료 13](https://github.com/topics/ai-browser-agent)
-- [참고 자료 14](https://github.com/aneasystone/github-trending/wiki)
-- [참고 자료 15](https://fungies.io/top-github-repositories-ai-agent-frameworks-2026/)
-- [참고 자료 16](https://github.com/kouweizhu/agents-radar/issues/766)
-- [참고 자료 17](https://github.com/browser-use/browser-use)
-- [참고 자료 18](https://github.com/jinming1345/agents-radar/issues/430)
-- [참고 자료 19](https://github.com/langba113/light-panda-browser)
-- [참고 자료 20](https://github.com/HMB-research/lightpanda-browser)
-- [참고 자료 21](https://github.com/lightpanda-io/browser/blob/main/README.md)
-- [참고 자료 22](https://github.com/MeshkatShB/lightpanda-browser/blob/main/README.md)
-- [참고 자료 23](https://github.com/jnMetaCode/browser)
-- [참고 자료 24](https://github.com/MeshkatShB/lightpanda-browser)
-- [참고 자료 25](https://github.com/jroth1111/browser)
-- [참고 자료 26](https://github.com/developerhub-io/lightpanda)
-- [참고 자료 27](https://github.com/getjerry/lightpanda)
-- [참고 자료 28](https://github.com/lightpanda-io/docs)
-- [참고 자료 29](https://github.com/anomalyco/hex)
-- [참고 자료 30](https://github.com/anomalyco/hex/blob/dev/README.md)
-- [참고 자료 31](https://github.com/anomalyco/hex/releases)
-- [참고 자료 32](https://github.com/anomalyco/hex/blob/dev/docs/features/README.md)
-- [참고 자료 33](https://flaviocopes.com/hex/)
-- [참고 자료 34](https://github.com/anomalyco/hex/blob/dev/docs/releasing.md)
-- [참고 자료 35](https://github.com/maharshi365/hex)
-- [참고 자료 36](https://github.com/Kamkmgamer/hex)
-- [참고 자료 37](https://github.com/luisalima/local-whisper)
-- [참고 자료 38](https://github.com/samleeney/linux-voice)
-- [참고 자료 39](https://www.star-history.com/lightpanda-io/browser/)
-- [참고 자료 40](https://enterprisedna.co/directories/mcp/lightpanda-io-browser/)
-- [참고 자료 41](https://github.com/lightpanda-io/browser)
-- [참고 자료 42](https://note.com/dmywk/n/n119518bb02ae?hl=en)
-- [참고 자료 43](https://medium.com/open-intelligence/a-browser-built-from-scratch-for-machines-not-humans-inside-lightpanda-71093dfd373c)
-- [참고 자료 44](https://houbb.github.io/2026/03/13/lightpanda-io-browser-01-intro)
-- [참고 자료 45](https://wavect.io/blog/lightpanda-headless-browser-ai-agents/)
-- [참고 자료 46](https://gitee.com/cellinlab/browser)
-- [참고 자료 47](https://dev.to/sun_young_517829fc09d0c05/browser-a-chinese-translation-of-lightpanda-the-zig-headless-browser-for-ai-agents-3eb)
-- [참고 자료 48](https://aur.archlinux.org/packages/lightpanda-bin)
-- [참고 자료 49](https://fourweekmba.com/ai-deepseek-releases-agent-that-works-github-issues-in-parallel/)
-- [참고 자료 50](https://dev.to/paullovelace/deepseek-super-agent-a-proactive-open-source-coding-agent-prototype-what-it-actually-is-and-438a)
-- [참고 자료 51](https://cellcog.ai/blog/deepseek-super-agent/)
-- [참고 자료 52](https://github.com/supersealwqas/dsh-custom-provider-settings/releases)
-- [참고 자료 53](https://github.com/JasonFreeLab/dsh-superpowers/releases/tag/v0.1.1)
-- [참고 자료 54](https://huggingface.co/SaylorTwift/deepseek-harness)
-- [참고 자료 55](https://docs.kanaries.net/topics/AICoding/deepseek-harness-how-to-use.md)
-- [참고 자료 56](https://raw.githubusercontent.com/deepseek-ai/dsh-superagent-prototype/main/README.md)
-- [참고 자료 57](https://chinamodelapi.com/news/deepseek-superagent-open-source)
 
 커버 이미지: [Kenny Sunmboye](https://commons.wikimedia.org/w/index.php?curid=178640971) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

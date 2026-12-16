@@ -11,65 +11,11 @@ tags:
   - 오픈소스
   - 자동화
   - TypeScript
-description: >-
-  Claude Code·Codex 같은 CLI 코딩 에이전트를 터미널 없이 백그라운드에서 지속 실행하는 오픈소스 허브
-  agent-autoloop를 소개합니다. 커널·플러그인 구조, 릴리스 이력, 실사용 패턴을 1차 자료 기반으로 정리했습니다.
+description: "agent-autoloop의 백그라운드 실행 구조와 반복 작업이 진전 없이 계속될 때 멈출 조건을 예제로 살펴봅니다."
 cover: /images/posts/daily-2026-11-09/commons-84890862.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/606'
-  - 'https://github.com/marc-ko/daily-trending-repo/issues/604'
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-147k-star-spec-driven-toolkit-to-a-2-78-tri-5130021
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-110k-star-agent-management-platform-to-a-38-5130017
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-a-40k-star-ai-engineering-hub-to-a-6k-star-ai-5130014
-  - >-
-    https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025
-  - 'https://github.com/explore'
-  - 'https://en.wikipedia.org/wiki/Atom_(text_editor)'
-  - >-
-    https://www.coddykit.com/pages/blog-detail?id=5130015&slug=github-trending-november-2026-from-an-8k-star-rust-desktop-agent-to-a-92k-star-w
-  - 'https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175'
-  - 'https://scrapfly.io/blog/posts/best-ai-browser-agents'
-  - 'https://www.firecrawl.dev/blog/best-browser-agents'
-  - 'https://dev.to/sonotommy/10-best-open-source-ai-agents-for-2026-2l6p'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://github.com/iFurySt/open-browser-use'
-  - 'https://github.com/topics/browser-automation'
-  - 'https://github.com/browser-use'
-  - 'https://en.wikipedia.org/wiki/Codex_(AI_agent)'
-  - 'https://github.com/KKKKhazix/agent-autoloop/blob/main/README.en.md'
-  - 'https://github.com/lyh2014/agent-autoloop'
-  - 'https://github.com/wajipu/agent-autoloop'
-  - 'https://github.com/KKKKhazix/agent-autoloop'
-  - 'https://github.com/xiaozefeng/agent-autoloop'
-  - 'https://github.com/Jimmy-Prime/agent-autoloop'
-  - 'https://github.com/qiuC123/agent-autoloop'
-  - 'https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.0.0'
-  - 'https://github.com/argszero/agent-autoloop'
-  - 'https://github.com/github/spec-kit/blob/main/DEVELOPMENT.md'
-  - 'https://github.com/github/spec-kit/blob/main/README.md'
-  - 'https://github.com/github/spec-kit'
-  - >-
-    https://dev.to/petersaktor/github-spec-kit-from-vibe-coding-to-spec-driven-development-1pgd
-  - 'https://github.com/github/spec-kit/blob/main/AGENTS.md'
-  - 'https://en.wikipedia.org/wiki/Spec-driven_development'
-  - 'https://github.github.com/spec-kit/'
-  - 'https://www.paperclipped.de/en/blog/github-spec-kit-spec-driven-development/'
-  - 'https://omidsaffari.com/blog/spec-driven-development'
-  - 'https://deepwiki.com/github/spec-kit'
-  - 'https://github.com/jmservera/SquadScope/releases/tag/week-2026-W46'
-  - 'https://github.com/elavita/weekly-ai-skills/issues/17'
-  - 'https://github.com/xabierlameiro/the-last-dance/issues/277'
-  - 'https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.7.0'
-  - 'https://github.com/roomedia/ax-trend/issues/3787'
-  - 'https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.6.0'
-  - 'https://en.wikipedia.org/wiki/Delulu_Pack'
-  - >-
-    https://aipolix.com/en-us/news/agent-autoloop-self-hosted-hub-claude-code-codex-background
+sources: ["https://github.com/KKKKhazix/agent-autoloop","https://github.com/KKKKhazix/agent-autoloop/blob/main/README.en.md","https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.0.0","https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.6.0","https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.7.0"]
 editorialLane: github
 recoveredAt: '2026-11-14T01:55:40.498Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
@@ -98,7 +44,7 @@ coverCredit:
 
 ---
 
-**TL;DR** — [`KKKKhazix/agent-autoloop`](https://github.com/KKKKhazix/agent-autoloop)는 Claude Code·Codex 같은 CLI 코딩 에이전트를 사람이 터미널을 지켜보지 않아도 백그라운드에서 계속 실행되도록 오케스트레이션하는 TypeScript 허브입니다. 2026-11-03 MIT 라이선스로 공개되어 2026-11-09 기준 약 4,178개 스타를 기록했으며([관측 출처: github.com/xabierlameiro/the-last-dance, 2026-11-09T07:15Z](https://github.com/xabierlameiro/the-last-dance/issues/277)), 2026-11-14 기준 4,500+에 달합니다([관측 출처: github.com/KKKKhazix/agent-autoloop, 2026-11-14](https://github.com/KKKKhazix/agent-autoloop)).
+**TL;DR** — [`KKKKhazix/agent-autoloop`](https://github.com/KKKKhazix/agent-autoloop)는 Claude Code·Codex 같은 CLI 코딩 에이전트를 사람이 터미널을 지켜보지 않아도 백그라운드에서 계속 실행되도록 오케스트레이션하는 TypeScript 허브입니다.
 
 ---
 
@@ -209,58 +155,16 @@ README에는 이 외에도 네 가지 시나리오 템플릿이 더 제공됩니
 
 ---
 
+## 무한 반복보다 먼저 정할 종료 조건
+
+깨진 문서 링크를 고치는 작업이라면 남은 오류 URL 집합을 매 회차 저장한다. 오류가 세 건에서 두 건으로 줄면 계속하되 같은 두 주소가 반복되고 변경 파일도 같으면 멈춘다.
+
+일시적인 외부 접속 실패와 문서 안의 오탈자는 분리한다. 전자를 고치겠다며 정상 주소를 계속 바꾸면 변경만 늘어난다. 종료 기록에는 마지막 검사 결과와 사람이 판단할 주소만 남긴다.
+
 ## 정리
 
 agent-autoloop는 "에이전트를 계속 켜두고 싶다"는 단순하지만 실질적인 문제를 커널·플러그인 분리 방식으로 접근한 프로젝트입니다. 커널이 외부 의존성 없이 결정론적으로 동작하고, 에이전트·채널·CI를 모두 플러그인으로 분리한 설계는 장기적인 확장성을 고려한 선택처럼 보입니다. 다만 채널 일부의 실계정 테스트가 미완료 상태이고 개인 프로젝트라는 점은 프로덕션 도입 전에 고려해야 할 요소입니다.
 
 저장소: [github.com/KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) (MIT, TypeScript)
-
-
-## 참고 자료
-- [참고 자료 1](https://github.com/marc-ko/daily-trending-repo/issues/606)
-- [참고 자료 2](https://github.com/marc-ko/daily-trending-repo/issues/604)
-- [참고 자료 3](https://www.coddykit.com/blog/github-trending-november-2026-from-a-147k-star-spec-driven-toolkit-to-a-2-78-tri-5130021)
-- [참고 자료 4](https://www.coddykit.com/blog/github-trending-november-2026-from-a-110k-star-agent-management-platform-to-a-38-5130017)
-- [참고 자료 5](https://www.coddykit.com/blog/github-trending-november-2026-from-a-40k-star-ai-engineering-hub-to-a-6k-star-ai-5130014)
-- [참고 자료 6](https://www.coddykit.com/blog/github-trending-november-2026-from-alibaba-s-battle-tested-code-review-to-tailsc-5130025)
-- [참고 자료 7](https://github.com/explore)
-- [참고 자료 8](https://en.wikipedia.org/wiki/Atom_(text_editor))
-- [참고 자료 9](https://www.coddykit.com/pages/blog-detail?id=5130015&slug=github-trending-november-2026-from-an-8k-star-rust-desktop-agent-to-a-92k-star-w)
-- [참고 자료 10](https://gist.github.com/kevinmichaelchen/9d77b8a681238cc45297dff969686175)
-- [참고 자료 11](https://scrapfly.io/blog/posts/best-ai-browser-agents)
-- [참고 자료 12](https://www.firecrawl.dev/blog/best-browser-agents)
-- [참고 자료 13](https://dev.to/sonotommy/10-best-open-source-ai-agents-for-2026-2l6p)
-- [참고 자료 14](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 15](https://github.com/iFurySt/open-browser-use)
-- [참고 자료 16](https://github.com/topics/browser-automation)
-- [참고 자료 17](https://github.com/browser-use)
-- [참고 자료 18](https://en.wikipedia.org/wiki/Codex_(AI_agent))
-- [참고 자료 19](https://github.com/KKKKhazix/agent-autoloop/blob/main/README.en.md)
-- [참고 자료 20](https://github.com/lyh2014/agent-autoloop)
-- [참고 자료 21](https://github.com/wajipu/agent-autoloop)
-- [참고 자료 22](https://github.com/KKKKhazix/agent-autoloop)
-- [참고 자료 23](https://github.com/xiaozefeng/agent-autoloop)
-- [참고 자료 24](https://github.com/Jimmy-Prime/agent-autoloop)
-- [참고 자료 25](https://github.com/qiuC123/agent-autoloop)
-- [참고 자료 26](https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.0.0)
-- [참고 자료 27](https://github.com/argszero/agent-autoloop)
-- [참고 자료 28](https://github.com/github/spec-kit/blob/main/DEVELOPMENT.md)
-- [참고 자료 29](https://github.com/github/spec-kit/blob/main/README.md)
-- [참고 자료 30](https://github.com/github/spec-kit)
-- [참고 자료 31](https://dev.to/petersaktor/github-spec-kit-from-vibe-coding-to-spec-driven-development-1pgd)
-- [참고 자료 32](https://github.com/github/spec-kit/blob/main/AGENTS.md)
-- [참고 자료 33](https://en.wikipedia.org/wiki/Spec-driven_development)
-- [참고 자료 34](https://github.github.com/spec-kit/)
-- [참고 자료 35](https://www.paperclipped.de/en/blog/github-spec-kit-spec-driven-development/)
-- [참고 자료 36](https://omidsaffari.com/blog/spec-driven-development)
-- [참고 자료 37](https://deepwiki.com/github/spec-kit)
-- [참고 자료 38](https://github.com/jmservera/SquadScope/releases/tag/week-2026-W46)
-- [참고 자료 39](https://github.com/elavita/weekly-ai-skills/issues/17)
-- [참고 자료 40](https://github.com/xabierlameiro/the-last-dance/issues/277)
-- [참고 자료 41](https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.7.0)
-- [참고 자료 42](https://github.com/roomedia/ax-trend/issues/3787)
-- [참고 자료 43](https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.6.0)
-- [참고 자료 44](https://en.wikipedia.org/wiki/Delulu_Pack)
-- [참고 자료 45](https://aipolix.com/en-us/news/agent-autoloop-self-hosted-hub-claude-code-codex-background)
 
 커버 이미지: [Gabriela P.](https://commons.wikimedia.org/w/index.php?curid=84890862) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

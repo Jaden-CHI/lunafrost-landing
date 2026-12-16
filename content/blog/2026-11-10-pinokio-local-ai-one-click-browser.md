@@ -20,66 +20,7 @@ description: >-
 cover: /images/posts/daily-2026-11-10/commons-97529987.webp
 published: true
 automated: true
-sources:
-  - 'https://www.heygen.com/blog/best-ai-video-generator-youtube'
-  - 'https://www.youtube.com/watch?v=YW_Bra1ZHzQ'
-  - 'https://www.youtube.com/watch?v=59OsoZ3TxOM'
-  - 'https://www.youtube.com/watch?v=aYRntAEoT1c'
-  - 'https://www.youtube.com/watch?v=_m7rI6RZkSc'
-  - 'https://morphed.app/blog/ai-video-generator-for-youtube'
-  - 'https://picoai.app/blog/how-to-make-youtube-videos-with-ai-2026'
-  - 'https://www.veo3ai.io/blog/best-ai-video-generators-youtube-2026'
-  - 'https://support.google.com/youtube/answer/16631240?hl=en'
-  - 'https://www.youtube.com/watch?v=plMvGHMN504'
-  - 'https://www.youtube.com/watch?v=YQJ0mV8Ddic&xstg=CAMSBhUDzO3xHw%3D%3D'
-  - 'https://www.youtube.com/watch?v=UdO9tELznyQ'
-  - 'https://www.youtube.com/watch?v=ir4IfXhYAa0'
-  - 'https://en.wikipedia.org/wiki/BrowserStack'
-  - 'https://axiom.ai/automate/youtube/'
-  - 'https://www.youtube.com/@Browserbots'
-  - 'https://www.youtube.com/watch?v=j3bLIAEjaSE'
-  - 'https://www.youtube.com/watch?v=XhG1yg1IS3A'
-  - 'https://www.youtube.com/watch?v=aaIw2cXRjEc'
-  - 'https://www.youtube.com/watch?v=tBKLFCHOsIQ'
-  - 'https://www.youtube.com/watch?v=bi6vf9q3LYo'
-  - 'https://www.youtube.com/watch?v=_n0ir5V5tX4'
-  - 'https://www.youtube.com/watch?v=AaGaTgeARl0'
-  - 'https://www.youtube.com/channel/UCbhoRLOknzob0x7f2mXmaKQ'
-  - >-
-    https://www.youtube.com/watch?v=6hQL9dbnNqA&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
-  - 'https://www.youtube.com/watch?v=A9e5IRS4nQA'
-  - 'https://www.youtube.com/watch?v=UngVdAsQEiU'
-  - 'https://www.stork.ai/en/pinokio'
-  - 'https://www.stork.ai/en/pinokio-2'
-  - 'https://www.howtogeek.com/trying-ai-models-easier-with-app/'
-  - 'https://www.majorgeeks.com/files/details/pinokio.html'
-  - 'https://vantaige.io/ai-tool/pinokio'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://thegtmdirectory.com/tools/pinokio'
-  - 'https://simplifyaitools.com/blog/pinokio-ai-review/'
-  - 'https://www.mrtechking.com/pinokio-github/'
-  - 'https://simplifyaitools.com/pinokio-ai-browser-run-ai-tools-locally/'
-  - 'https://www.youtube.com/watch?v=jCWPqTDgplk'
-  - >-
-    https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168
-  - 'https://www.youtube.com/watch?v=oFdjQDI4D3g'
-  - 'https://www.youtube.com/watch?v=LzPbjWZjPVA'
-  - >-
-    https://dev.to/fun_fun_19313eced54af3c68/reddit-to-youtube-automation-in-n8n-the-7-stage-blueprint-2ckg
-  - 'https://www.youtube.com/playlist?list=PLJV3TvFJ-YeXfrWG4RjsAWNhls6_e1wn2'
-  - 'https://www.youtube.com/watch?v=kZPpM9AL9EE'
-  - 'https://www.youtube.com/watch?v=_X7L_YecQfM'
-  - 'https://www.youtube.com/watch?v=Yof1n5Qvtu0'
-  - 'https://github.com/pinokiocomputer'
-  - 'https://pinokio.co/apps/github-com-pinokiocomputer-program-pinokio-computer'
-  - 'https://pinokio.co/apps/github-com-pinokiocomputer-pinokio-co'
-  - 'https://github.com/pinokiocomputer/program.pinokio.computer/'
-  - >-
-    https://github.com/pinokiocomputer/program.pinokio.computer/blob/main/README.md
-  - 'https://pinokio.co/namespaces/github/pinokiocomputer'
-  - 'https://github.com/pinokiocomputer/docs.pinokio.computer/blob/main/index.md'
-  - 'https://beta.pinokio.co/apps/github-com-pinokiocomputer-pinokio'
-  - 'https://en.wikipedia.org/wiki/Pinia'
+sources: ["https://github.com/pinokiocomputer","https://github.com/pinokiocomputer/docs.pinokio.computer/blob/main/index.md","https://www.majorgeeks.com/files/details/pinokio.html"]
 editorialLane: youtube
 recoveredAt: '2026-11-14T01:58:11.057Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
@@ -218,65 +159,14 @@ Pinokio는 특정 AI 모델이나 앱이 아니라, **로컬 AI 도구 전체를
 
 ---
 
+## 설치 버튼을 두 번 누르기 전에
+
+모델 파일을 받다가 공간이 부족해졌다면 설치 폴더 크기만 보고 지우지 않는다. 앱 실행 환경, 여러 앱이 공유하는 모델, 내가 만든 출력물을 따로 적고 각각의 저장 위치를 확인한다.
+
+다시 설치할 때는 작은 예제 하나가 열리는지부터 보고 기존 출력 폴더를 연결한다. 공유 모델까지 복제해야 한다면 원클릭 설치로 줄어드는 시간과 추가 저장 비용을 같이 비교해야 한다.
+
 ## 정리
 
 Pinokio는 "로컬 AI를 써보고 싶지만 환경 설정이 두렵다"는 개발자와 크리에이터 모두를 위한 도구입니다. MIT 라이선스·무료라는 조건, 200개 이상의 카탈로그, macOS·Windows·Linux 지원이라는 사실은 [공식 GitHub](https://github.com/pinokiocomputer)과 [공식 문서](https://github.com/pinokiocomputer/docs.pinokio.computer/blob/main/index.md)로 검증됩니다. 런타임 바이너리의 비공개 범위는 커뮤니티에서 지속적으로 논의 중인 사항이므로, 프로덕션 환경 도입 전에는 이 점을 고려하세요.
-
-## 참고 자료
-- [참고 자료 1](https://www.heygen.com/blog/best-ai-video-generator-youtube)
-- [참고 자료 2](https://www.youtube.com/watch?v=YW_Bra1ZHzQ)
-- [참고 자료 3](https://www.youtube.com/watch?v=59OsoZ3TxOM)
-- [참고 자료 4](https://www.youtube.com/watch?v=aYRntAEoT1c)
-- [참고 자료 5](https://www.youtube.com/watch?v=_m7rI6RZkSc)
-- [참고 자료 6](https://morphed.app/blog/ai-video-generator-for-youtube)
-- [참고 자료 7](https://picoai.app/blog/how-to-make-youtube-videos-with-ai-2026)
-- [참고 자료 8](https://www.veo3ai.io/blog/best-ai-video-generators-youtube-2026)
-- [참고 자료 9](https://support.google.com/youtube/answer/16631240?hl=en)
-- [참고 자료 10](https://www.youtube.com/watch?v=plMvGHMN504)
-- [참고 자료 11](https://www.youtube.com/watch?v=YQJ0mV8Ddic&xstg=CAMSBhUDzO3xHw%3D%3D)
-- [참고 자료 12](https://www.youtube.com/watch?v=UdO9tELznyQ)
-- [참고 자료 13](https://www.youtube.com/watch?v=ir4IfXhYAa0)
-- [참고 자료 14](https://en.wikipedia.org/wiki/BrowserStack)
-- [참고 자료 15](https://axiom.ai/automate/youtube/)
-- [참고 자료 16](https://www.youtube.com/@Browserbots)
-- [참고 자료 17](https://www.youtube.com/watch?v=j3bLIAEjaSE)
-- [참고 자료 18](https://www.youtube.com/watch?v=XhG1yg1IS3A)
-- [참고 자료 19](https://www.youtube.com/watch?v=aaIw2cXRjEc)
-- [참고 자료 20](https://www.youtube.com/watch?v=tBKLFCHOsIQ)
-- [참고 자료 21](https://www.youtube.com/watch?v=bi6vf9q3LYo)
-- [참고 자료 22](https://www.youtube.com/watch?v=_n0ir5V5tX4)
-- [참고 자료 23](https://www.youtube.com/watch?v=AaGaTgeARl0)
-- [참고 자료 24](https://www.youtube.com/channel/UCbhoRLOknzob0x7f2mXmaKQ)
-- [참고 자료 25](https://www.youtube.com/watch?v=6hQL9dbnNqA&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D)
-- [참고 자료 26](https://www.youtube.com/watch?v=A9e5IRS4nQA)
-- [참고 자료 27](https://www.youtube.com/watch?v=UngVdAsQEiU)
-- [참고 자료 28](https://www.stork.ai/en/pinokio)
-- [참고 자료 29](https://www.stork.ai/en/pinokio-2)
-- [참고 자료 30](https://www.howtogeek.com/trying-ai-models-easier-with-app/)
-- [참고 자료 31](https://www.majorgeeks.com/files/details/pinokio.html)
-- [참고 자료 32](https://vantaige.io/ai-tool/pinokio)
-- [참고 자료 33](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 34](https://thegtmdirectory.com/tools/pinokio)
-- [참고 자료 35](https://simplifyaitools.com/blog/pinokio-ai-review/)
-- [참고 자료 36](https://www.mrtechking.com/pinokio-github/)
-- [참고 자료 37](https://simplifyaitools.com/pinokio-ai-browser-run-ai-tools-locally/)
-- [참고 자료 38](https://www.youtube.com/watch?v=jCWPqTDgplk)
-- [참고 자료 39](https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168)
-- [참고 자료 40](https://www.youtube.com/watch?v=oFdjQDI4D3g)
-- [참고 자료 41](https://www.youtube.com/watch?v=LzPbjWZjPVA)
-- [참고 자료 42](https://dev.to/fun_fun_19313eced54af3c68/reddit-to-youtube-automation-in-n8n-the-7-stage-blueprint-2ckg)
-- [참고 자료 43](https://www.youtube.com/playlist?list=PLJV3TvFJ-YeXfrWG4RjsAWNhls6_e1wn2)
-- [참고 자료 44](https://www.youtube.com/watch?v=kZPpM9AL9EE)
-- [참고 자료 45](https://www.youtube.com/watch?v=_X7L_YecQfM)
-- [참고 자료 46](https://www.youtube.com/watch?v=Yof1n5Qvtu0)
-- [참고 자료 47](https://github.com/pinokiocomputer)
-- [참고 자료 48](https://pinokio.co/apps/github-com-pinokiocomputer-program-pinokio-computer)
-- [참고 자료 49](https://pinokio.co/apps/github-com-pinokiocomputer-pinokio-co)
-- [참고 자료 50](https://github.com/pinokiocomputer/program.pinokio.computer/)
-- [참고 자료 51](https://github.com/pinokiocomputer/program.pinokio.computer/blob/main/README.md)
-- [참고 자료 52](https://pinokio.co/namespaces/github/pinokiocomputer)
-- [참고 자료 53](https://github.com/pinokiocomputer/docs.pinokio.computer/blob/main/index.md)
-- [참고 자료 54](https://beta.pinokio.co/apps/github-com-pinokiocomputer-pinokio)
-- [참고 자료 55](https://en.wikipedia.org/wiki/Pinia)
 
 커버 이미지: [Robbie Sproule from Montreal, Canada](https://commons.wikimedia.org/w/index.php?curid=97529987) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

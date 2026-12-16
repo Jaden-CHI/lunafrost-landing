@@ -16,33 +16,7 @@ description: >-
 cover: /images/posts/daily-2026-10-31/commons-149216205.webp
 published: true
 automated: true
-sources:
-  - 'https://openai.com/news/product-releases/'
-  - 'https://openai.com/products/release-notes/'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://ai.google.dev/gemini-api/docs/changelog?release=09-18-2026'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - 'https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes'
-  - 'https://github.blog/page/290/'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
-  - 'https://help.openai.com/en/articles/9624314-model-release-notes'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://community.openai.com/c/announcements/6'
-  - 'https://cdn.openai.com/pdf/gpt-6-october.pdf'
-  - 'https://www.anthropic.com/news/3-5-models-and-computer-use'
-  - 'https://ai.google.dev/gemini-api/docs/cli'
-  - 'https://ai.google.dev/api'
-  - 'https://ai.google.dev/gemini-api/docs/get-started'
-  - 'https://ai.google.dev/gemini-api/docs/quickstart'
-  - 'https://ai.google.dev/gemini-api/docs/interactions/quickstart'
-  - 'https://ai.google.dev/gemini-api/docs/interactions-overview'
-  - 'https://ai.google.dev/gemini-api/docs/generate-content/get-started'
-  - 'https://ai.google.dev/gemini-api/docs/coding-agents'
-  - 'https://ai.google.dev/gemini-api/docs/api-overview'
+sources: ["https://ai.google.dev/gemini-api/docs/changelog","https://ai.google.dev/gemini-api/docs/cli","https://ai.google.dev/gemini-api/docs/coding-agents","https://ai.google.dev/gemini-api/docs/interactions-overview","https://ai.google.dev/gemini-api/docs/api-overview"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: >-
@@ -64,7 +38,6 @@ coverCredit:
     Spulber, Haoyang Che, Zakaria Maamar, Zhao Li, Chen Yang, Yu lei
   changes: Resized and converted to WebP
 ---
-
 > **TL;DR** — Google이 2026년 10월 27일 공식 베타 출시한 `gemini-api` CLI는 SDK 코드 한 줄 없이 셸에서 Gemini를 호출할 수 있는 **무상태(stateless) · 제로 의존성** 도구입니다. AI 코딩 에이전트, 스크립트, CI 파이프라인에 바로 끼워 넣을 수 있고, 새로운 표준 엔드포인트인 Interactions API 위에서 동작합니다.
 
 ---
@@ -189,6 +162,12 @@ gemini-api generate "Summarize the transcription as bullet points." \
 
 ---
 
+## CI가 초록색인데 리뷰가 비어 있는 경우
+
+주석만 바꾼 변경과 논리식을 뒤집은 변경을 시험 파일로 준비한다. 첫 번째에는 지적 사항이 없어도 되지만 두 번째에서 빈 응답을 받으면 실제로 분석을 마쳤는지부터 구분해야 한다.
+
+결과 파일에 분석한 파일 수, 완료 여부, 지적 목록을 별도 필드로 남긴다. 파일 두 개를 읽고 지적이 0개인 것과 입력을 읽지 못해 0개인 것은 다르다. 후자를 정상으로 처리하면 자동 검토가 끊겨도 알아차리기 어렵다.
+
 ## 주의할 점
 
 [공식 릴리즈 노트](https://ai.google.dev/gemini-api/docs/changelog)는 `gemini-api`가 오픈소스 베타임을 명시하며, **마이너 버전 간에도 브레이킹 체인지가 발생할 수 있다**고 경고합니다. 자동화 환경과 CI 파이프라인에서는 특정 릴리즈 버전을 고정(pin)하는 것이 권장됩니다.
@@ -205,33 +184,5 @@ gemini-api generate "Summarize the transcription as bullet points." \
 ---
 
 `gemini-api`는 "Gemini를 쓰려면 SDK를 배워야 한다"는 진입 장벽을 낮춥니다. 셸 스크립트를 쓸 줄 안다면 오늘 당장 CI 파이프라인에 Gemini를 붙여볼 수 있습니다. 베타 기간인 만큼 버전 고정과 공식 문서 모니터링을 습관화하면서 써보시길 권합니다.
-
-
-## 참고 자료
-- [공식 자료 1](https://openai.com/news/product-releases/)
-- [공식 자료 2](https://openai.com/products/release-notes/)
-- [공식 자료 3](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 4](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 5](https://ai.google.dev/gemini-api/docs/changelog?release=09-18-2026)
-- [공식 자료 6](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 7](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 8](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)
-- [공식 자료 9](https://github.blog/page/290/)
-- [공식 자료 10](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/)
-- [공식 자료 11](https://help.openai.com/en/articles/9624314-model-release-notes)
-- [공식 자료 12](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 13](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 14](https://community.openai.com/c/announcements/6)
-- [공식 자료 15](https://cdn.openai.com/pdf/gpt-6-october.pdf)
-- [공식 자료 16](https://www.anthropic.com/news/3-5-models-and-computer-use)
-- [공식 자료 17](https://ai.google.dev/gemini-api/docs/cli)
-- [공식 자료 18](https://ai.google.dev/api)
-- [공식 자료 19](https://ai.google.dev/gemini-api/docs/get-started)
-- [공식 자료 20](https://ai.google.dev/gemini-api/docs/quickstart)
-- [공식 자료 21](https://ai.google.dev/gemini-api/docs/interactions/quickstart)
-- [공식 자료 22](https://ai.google.dev/gemini-api/docs/interactions-overview)
-- [공식 자료 23](https://ai.google.dev/gemini-api/docs/generate-content/get-started)
-- [공식 자료 24](https://ai.google.dev/gemini-api/docs/coding-agents)
-- [공식 자료 25](https://ai.google.dev/gemini-api/docs/api-overview)
 
 커버 이미지: [Authors of the preprint study: Yingbo Li, Yucong Duan, Anamaria-Beatrice Spulber, Haoyang Che, Zakaria Maamar, Zhao Li, Chen Yang, Yu lei](https://commons.wikimedia.org/w/index.php?curid=149216205) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

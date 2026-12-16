@@ -17,34 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-10-25/commons-41076785.webp
 published: true
 automated: true
-sources:
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://openai.com/news/product-releases/'
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006
-  - 'https://openai.com/products/release-notes/'
-  - 'https://community.openai.com/c/announcements/6'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://flutter.dev/blog'
-  - 'https://developers.googleblog.com/'
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - 'https://openai.com/index/gpt-6-astra/'
-  - 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
-  - 'https://www.anthropic.com/news'
-  - 'https://openai.com/research/index/release/'
-  - >-
-    https://community.openai.com/t/openai-models-are-coming-to-google-cloud/1408440
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - 'https://www.anthropic.com/claude-opus-5-5'
-  - 'https://platform.claude.com/docs/en/models/opus-5-5/overview'
-  - 'https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5'
-  - 'https://platform.claude.com/docs/en/models/opus-5/overview'
-  - 'https://platform.claude.com/docs/en/models/opus-5-5/overview.md'
-  - 'https://www.anthropic.com/claude/opus'
-  - 'https://platform.claude.com/docs/en/about-claude/pricing'
-  - 'https://anthropic.com/webinars/opus-5-5-for-work'
+sources: ["https://www.anthropic.com/claude-opus-5-5","https://platform.claude.com/docs/en/models/opus-5-5/overview","https://platform.claude.com/docs/en/about-claude/pricing","https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: 'Scott Young from Edinburgh, Scotland'
@@ -199,35 +172,14 @@ API 버전 `2026-10-21`에 맞춰 전 언어 SDK가 메이저 업됐습니다:
 
 ---
 
+## 빠른 응답에 추가 비용을 낼 작업 고르기
+
+코드 리뷰 한 건에 모델 응답 20초와 검사 대기 100초가 걸린다고 가정하자. 순차 실행에서 응답이 10초로 줄어도 전체 시간은 120초에서 110초로 약 8.3% 단축된다. 두 작업을 동시에 시작할 수 있다면 대기는 그대로 100초다.
+
+입력 직후 수정 제안을 기다리는 편집기와 밤에 일괄 실행하는 검토 작업에 같은 속도 설정을 적용할 이유는 없다. 첫 토큰 시간과 실제로 다음 작업을 시작할 수 있는 시간을 나란히 기록한다.
+
 ## 정리
 
 Claude Opus 5.5는 단순한 모델 업데이트가 아니라 **API 사용 방식 자체의 변화**를 동반합니다. `thinking` 파라미터 방식이 사라지고 `effort`로 통합된 점, Fast Mode가 정식 파라미터로 자리 잡은 점, SDK 전 언어가 메이저 버전 업된 점이 핵심입니다. 에이전틱 파이프라인을 Opus 5 기반으로 운영 중이라면 breaking change 4종을 먼저 확인한 뒤 마이그레이션을 진행하세요.
-
-
-## 참고 자료
-- [공식 자료 1](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 2](https://openai.com/news/product-releases/)
-- [공식 자료 3](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006)
-- [공식 자료 4](https://openai.com/products/release-notes/)
-- [공식 자료 5](https://community.openai.com/c/announcements/6)
-- [공식 자료 6](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 7](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 8](https://flutter.dev/blog)
-- [공식 자료 9](https://developers.googleblog.com/)
-- [공식 자료 10](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 11](https://openai.com/index/gpt-6-astra/)
-- [공식 자료 12](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- [공식 자료 13](https://www.anthropic.com/news)
-- [공식 자료 14](https://openai.com/research/index/release/)
-- [공식 자료 15](https://community.openai.com/t/openai-models-are-coming-to-google-cloud/1408440)
-- [공식 자료 16](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 17](https://www.anthropic.com/claude-opus-5-5)
-- [공식 자료 18](https://platform.claude.com/docs/en/models/opus-5-5/overview)
-- [공식 자료 19](https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5)
-- [공식 자료 20](https://platform.claude.com/docs/en/models/opus-5/overview)
-- [공식 자료 21](https://platform.claude.com/docs/en/models/opus-5-5/overview.md)
-- [공식 자료 22](https://www.anthropic.com/claude/opus)
-- [공식 자료 23](https://platform.claude.com/docs/en/about-claude/pricing)
-- [공식 자료 24](https://anthropic.com/webinars/opus-5-5-for-work)
 
 커버 이미지: [Scott Young from Edinburgh, Scotland](https://commons.wikimedia.org/w/index.php?curid=41076785) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

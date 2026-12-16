@@ -19,67 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-11-24/commons-167276435.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/MartinDelophy/ai-video-editor'
-  - 'https://www.youtube.com/watch?v=-YYhDsoCQXI'
-  - 'https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html'
-  - 'https://en.wikipedia.org/wiki/LTX-2'
-  - 'https://en.wikipedia.org/wiki/Kling_AI'
-  - 'https://www.youtube.com/watch?v=mTLVWgLa_S4'
-  - 'https://en.wikipedia.org/wiki/Veo_(text-to-video_model)'
-  - >-
-    https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Its-Finally-Here-The-First-TRUE-Open-Source-AI-Video-and-Audio-Generator
-  - 'https://guaardvark.com/tutorials/video-generation/'
-  - 'https://github.com/PurpleDoubleD/locally-uncensored'
-  - 'https://www.youtube.com/watch?v=gIY2NBICIN4'
-  - 'https://www.youtube.com/watch?v=sTUD4drYYrk'
-  - 'https://www.youtube.com/watch?v=UdO9tELznyQ'
-  - 'https://www.youtube.com/watch?v=BEVE8t-sCFs'
-  - 'https://www.youtube.com/watch?v=BbmqAf63rpQ'
-  - 'https://en.wikipedia.org/wiki/BrowserStack'
-  - 'https://www.youtube.com/watch?v=XhG1yg1IS3A'
-  - 'https://www.testmuai.com/blog/no-code-browser-automation/'
-  - 'https://www.youtube.com/@Browserbots'
-  - 'https://www.youtube.com/watch?v=wa7ygoBzgcI'
-  - 'https://www.youtube.com/watch?v=ZsprSDlDvTI'
-  - 'https://epochal.app/blog/local-ai-video-generator'
-  - 'https://en.wikipedia.org/wiki/Generative_artificial_intelligence'
-  - 'https://en.wikipedia.org/wiki/ESTsoft'
-  - 'https://www.youtube.com/watch?v=E-dHYiEcWN8'
-  - 'https://en.wikipedia.org/wiki/Genie_(AI_model)'
-  - 'https://www.youtube.com/watch?v=1hWEiNoylBM'
-  - 'https://www.minimax.io/news/minimax-h3-open-source'
-  - 'https://github.com/OpenVDN/vdn-minimax-h3'
-  - 'https://github.com/FlashML-org/FreeVideo'
-  - 'https://x.com/MiniMax_AI/status/2099381310733328784'
-  - 'https://github.com/MiniMax-AI/MiniMax-H3'
-  - 'https://github.com/Mini-Max-H3'
-  - 'https://en.wikipedia.org/wiki/MiniMax_Group'
-  - 'https://github.com/Smite79/MiniMax-H3-LongVideos'
-  - >-
-    https://github.com/vllm-project/vllm-omni/blob/main/recipes/MiniMaxAI/MiniMax-H3.md
-  - 'https://decrypt.co/316027/open-source-video-generators-full-length-movies'
-  - 'https://stable-diffusion-art.com/framepack/'
-  - >-
-    https://dev.to/haroonch_rashid_72f1d7e31/framepack-make-free-ai-videos-up-to-60-seconds-long-on-a-6gb-laptop-gpu-5475
-  - 'https://learnopencv.com/framepack-video-diffusion/'
-  - >-
-    https://book.st-hakky.com/en/purpose/free-video-generation-ai-framepack-local-video-creation
-  - 'https://framepack-ai.com/'
-  - >-
-    https://aipure.ai/articles/how-to-install-and-use-framepack-the-best-free-open-source-ai-video-generator-for-long-videos
-  - 'https://localaimaster.com/blog/framepack-setup-guide'
-  - 'https://www.productcool.com/product/web'
-  - 'https://jsdevspace.substack.com/p/javascript-pulse-weekly-dev-digest'
-  - 'https://www.youtube.com/watch?v=8HutJ9W5pTg'
-  - 'https://www.youtube.com/watch?v=d_wEd-fZcdg'
-  - 'https://www.youtube.com/watch?v=Idg1PqBcr5c'
-  - 'https://www.youtube.com/watch?v=ffk1XcQtToU'
-  - 'https://www.youtube.com/watch?v=JCN1Y8i1be8'
-  - 'https://www.youtube.com/watch?v=SQW2Dago-n0'
-  - 'https://www.youtube.com/watch?v=QspwNyspB10'
-  - 'https://www.youtube.com/watch?v=pPWnWcWNPrA'
-  - 'https://www.youtube.com/watch?v=0brPzRxYuII'
+sources: ["https://github.com/MiniMax-AI/MiniMax-H3","https://www.minimax.io/news/minimax-h3-open-source","https://github.com/vllm-project/vllm-omni/blob/main/recipes/MiniMaxAI/MiniMax-H3.md","https://github.com/FlashML-org/FreeVideo","https://github.com/Smite79/MiniMax-H3-LongVideos","https://github.com/OpenVDN/vdn-minimax-h3"]
 editorialLane: youtube
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -182,6 +122,12 @@ MiniMax H3의 단일 추론 최대 길이는 15초다. [H3-LongVideos(GitHub: Sm
 
 ---
 
+## 짧은 생성 구간으로 긴 대화를 편집하는 예
+
+두 사람의 대화를 시간 간격만으로 자르면 한 사람이 말을 끝내기 전에 다음 구간의 입 모양과 배경음이 시작될 수 있다. 대본에서 화자가 바뀌는 쉼을 먼저 표시하고 앞뒤에 편집 여유를 둔다.
+
+접합부에서는 대사의 마지막 받침, 방 안의 잔향, 등장인물의 시선 방향을 따로 확인한다. 영상은 자연스러운데 소리만 튄다면 배경음을 별도 트랙으로 길게 유지하는 편이 전체 영상을 다시 만드는 것보다 단순하다.
+
 ## 정리
 
 MiniMax H3는 오디오와 비디오를 단일 패스로 생성한다는 점에서 기존 로컬 영상 생성 도구와 아키텍처 수준의 차이를 갖는다. FreeVideo는 이 모델을 소비자 GPU(VRAM 8GB)에서 실행할 수 있도록 하는 현재 가장 접근하기 쉬운 오픈소스 경로다. 단, 모델 가중치 라이선스 조항을 반드시 직접 읽어본 후 프로젝트에 적용 여부를 판단하길 권한다.
@@ -189,63 +135,5 @@ MiniMax H3는 오디오와 비디오를 단일 패스로 생성한다는 점에�
 - 공식 모델 저장소: [github.com/MiniMax-AI/MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3)
 - FreeVideo 저장소: [github.com/FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo)
 - 공식 오픈소스 발표: [minimax.io/news/minimax-h3-open-source](https://www.minimax.io/news/minimax-h3-open-source)
-
-
-## 참고 자료
-- [참고 자료 1](https://github.com/MartinDelophy/ai-video-editor)
-- [참고 자료 2](https://www.youtube.com/watch?v=-YYhDsoCQXI)
-- [참고 자료 3](https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html)
-- [참고 자료 4](https://en.wikipedia.org/wiki/LTX-2)
-- [참고 자료 5](https://en.wikipedia.org/wiki/Kling_AI)
-- [참고 자료 6](https://www.youtube.com/watch?v=mTLVWgLa_S4)
-- [참고 자료 7](https://en.wikipedia.org/wiki/Veo_(text-to-video_model))
-- [참고 자료 8](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Its-Finally-Here-The-First-TRUE-Open-Source-AI-Video-and-Audio-Generator)
-- [참고 자료 9](https://guaardvark.com/tutorials/video-generation/)
-- [참고 자료 10](https://github.com/PurpleDoubleD/locally-uncensored)
-- [참고 자료 11](https://www.youtube.com/watch?v=gIY2NBICIN4)
-- [참고 자료 12](https://www.youtube.com/watch?v=sTUD4drYYrk)
-- [참고 자료 13](https://www.youtube.com/watch?v=UdO9tELznyQ)
-- [참고 자료 14](https://www.youtube.com/watch?v=BEVE8t-sCFs)
-- [참고 자료 15](https://www.youtube.com/watch?v=BbmqAf63rpQ)
-- [참고 자료 16](https://en.wikipedia.org/wiki/BrowserStack)
-- [참고 자료 17](https://www.youtube.com/watch?v=XhG1yg1IS3A)
-- [참고 자료 18](https://www.testmuai.com/blog/no-code-browser-automation/)
-- [참고 자료 19](https://www.youtube.com/@Browserbots)
-- [참고 자료 20](https://www.youtube.com/watch?v=wa7ygoBzgcI)
-- [참고 자료 21](https://www.youtube.com/watch?v=ZsprSDlDvTI)
-- [참고 자료 22](https://epochal.app/blog/local-ai-video-generator)
-- [참고 자료 23](https://en.wikipedia.org/wiki/Generative_artificial_intelligence)
-- [참고 자료 24](https://en.wikipedia.org/wiki/ESTsoft)
-- [참고 자료 25](https://www.youtube.com/watch?v=E-dHYiEcWN8)
-- [참고 자료 26](https://en.wikipedia.org/wiki/Genie_(AI_model))
-- [참고 자료 27](https://www.youtube.com/watch?v=1hWEiNoylBM)
-- [참고 자료 28](https://www.minimax.io/news/minimax-h3-open-source)
-- [참고 자료 29](https://github.com/OpenVDN/vdn-minimax-h3)
-- [참고 자료 30](https://github.com/FlashML-org/FreeVideo)
-- [참고 자료 31](https://x.com/MiniMax_AI/status/2099381310733328784)
-- [참고 자료 32](https://github.com/MiniMax-AI/MiniMax-H3)
-- [참고 자료 33](https://github.com/Mini-Max-H3)
-- [참고 자료 34](https://en.wikipedia.org/wiki/MiniMax_Group)
-- [참고 자료 35](https://github.com/Smite79/MiniMax-H3-LongVideos)
-- [참고 자료 36](https://github.com/vllm-project/vllm-omni/blob/main/recipes/MiniMaxAI/MiniMax-H3.md)
-- [참고 자료 37](https://decrypt.co/316027/open-source-video-generators-full-length-movies)
-- [참고 자료 38](https://stable-diffusion-art.com/framepack/)
-- [참고 자료 39](https://dev.to/haroonch_rashid_72f1d7e31/framepack-make-free-ai-videos-up-to-60-seconds-long-on-a-6gb-laptop-gpu-5475)
-- [참고 자료 40](https://learnopencv.com/framepack-video-diffusion/)
-- [참고 자료 41](https://book.st-hakky.com/en/purpose/free-video-generation-ai-framepack-local-video-creation)
-- [참고 자료 42](https://framepack-ai.com/)
-- [참고 자료 43](https://aipure.ai/articles/how-to-install-and-use-framepack-the-best-free-open-source-ai-video-generator-for-long-videos)
-- [참고 자료 44](https://localaimaster.com/blog/framepack-setup-guide)
-- [참고 자료 45](https://www.productcool.com/product/web)
-- [참고 자료 46](https://jsdevspace.substack.com/p/javascript-pulse-weekly-dev-digest)
-- [참고 자료 47](https://www.youtube.com/watch?v=8HutJ9W5pTg)
-- [참고 자료 48](https://www.youtube.com/watch?v=d_wEd-fZcdg)
-- [참고 자료 49](https://www.youtube.com/watch?v=Idg1PqBcr5c)
-- [참고 자료 50](https://www.youtube.com/watch?v=ffk1XcQtToU)
-- [참고 자료 51](https://www.youtube.com/watch?v=JCN1Y8i1be8)
-- [참고 자료 52](https://www.youtube.com/watch?v=SQW2Dago-n0)
-- [참고 자료 53](https://www.youtube.com/watch?v=QspwNyspB10)
-- [참고 자료 54](https://www.youtube.com/watch?v=pPWnWcWNPrA)
-- [참고 자료 55](https://www.youtube.com/watch?v=0brPzRxYuII)
 
 커버 이미지: [Jayvee Enaguas \(The Harvett Vault\)](https://commons.wikimedia.org/w/index.php?curid=167276435) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

@@ -19,58 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-11-25/commons-84529165.webp
 published: true
 automated: true
-sources:
-  - 'https://ai.miraheze.org/wiki/Pipecat'
-  - 'https://github.com/pipecat-ai'
-  - 'https://micdrop.dev/blog/open-source-voice-agent-frameworks'
-  - 'https://github.com/pipecat-ai/pipecat'
-  - 'https://docs.pipecat.ai/pipecat/get-started/introduction'
-  - 'https://docs.pipecat.ai/overview/introduction'
-  - >-
-    https://www.blog.brightcoding.dev/2026/02/18/pipecat-build-real-time-voice-ai-agents-in-minutes
-  - 'https://techsy.io/en/blog/best-open-source-voice-agent-frameworks'
-  - 'https://www.everydev.ai/tools/pipecat'
-  - 'https://heyclau.de/entry/tools/pipecat'
-  - 'https://dupple.com/reviews/huly'
-  - 'https://openalternative.co/huly'
-  - 'https://betterstack.com/community/guides/linux/huly/'
-  - >-
-    https://blog.elest.io/self-host-huly-one-open-source-app-to-replace-jira-linear-and-notion/
-  - 'https://www.opentechhub.io/huly/'
-  - 'https://toolradar.com/guides/best-open-source-project-management-tools'
-  - 'https://selfhostedprojectmanagement.com/solutions/huly'
-  - 'https://doolpa.com/article/huly'
-  - >-
-    https://www.pistack.xyz/posts/plane-vs-huly-vs-taiga-self-hosted-project-management-guide-2026/
-  - 'https://selfhostedguides.com/huly-project-management-platform/'
-  - 'https://www.firecrawl.dev/blog'
-  - 'https://www.firecrawl.dev/blog/best-mcp-servers-for-developers'
-  - 'https://www.firecrawl.dev/blog/firecrawl-mcp-in-cursor'
-  - 'https://glama.ai/mcp/best/web-scraping'
-  - 'https://github.com/firecrawl'
-  - 'https://espressio.ai/blog/firecrawl-web-scraping-guide-2026/'
-  - 'https://www.firecrawl.dev/blog/best-web-search-mcp'
-  - 'https://hysenlabs.com/projects/firecrawl-firecrawl-mcp-server'
-  - 'https://tokenmix.ai/blog/firecrawl-mcp-server-web-scraping-via-mcp-2026'
-  - 'https://futureagi.com/blog/how-to-optimize-pipecat-latency-2026/'
-  - 'https://docs.speechmatics.com/integrations-and-sdks/pipecat'
-  - 'https://callsphere.ai/blog/vw4h-build-voice-agent-pipecat-self-hosted'
-  - 'https://www.arunbaby.com/ai-agents/0018-voice-agent-frameworks/'
-  - >-
-    https://ai-box.eu/en/news/local-voice-agent-wiring-asr-llm-and-tts-into-a-loop-with-nvidia-pipecat-locally/2603/
-  - 'https://docs.pipecat.ai/pipecat/learn/text-to-speech'
-  - 'https://www.assemblyai.com/docs/voice-agents/pipecat'
-  - 'https://blog.codeminer42.com/building-your-first-voice-agent/'
-  - 'https://deepgram.com/blog/build-voice-agent-pipecat-deepgram-flux-stt-tts'
-  - 'https://www.channel.tel/blog/voice-ai-pipeline-stt-tts-latency-budget'
-  - 'https://docs.pipecat.ai/api-reference/server/services/supported-services'
-  - 'https://docs.pipecat.ai/pipecat/fundamentals/service-settings'
-  - 'https://docs.pipecat.ai/api-reference/server/services/llm/anannas'
-  - 'https://docs.pipecat.ai/llms.txt'
-  - 'https://docs.pipecat.ai/pipecat/get-started/quickstart'
-  - 'https://docs.pipecat.ai/api-reference/server/services/tts/google'
-  - 'https://docs.pipecat.ai/api-reference/server/services/tts/maya'
-  - 'https://docs.pipecat.ai/pipecat/features/openai-audio-models-and-apis'
+sources: ["https://docs.pipecat.ai/overview/introduction","https://github.com/pipecat-ai/pipecat","https://docs.pipecat.ai/api-reference/server/services/supported-services","https://docs.pipecat.ai/pipecat/learn/text-to-speech","https://docs.pipecat.ai/pipecat/get-started/quickstart","https://callsphere.ai/blog/vw4h-build-voice-agent-pipecat-self-hosted","https://github.com/rhasspy/piper","https://docs.pipecat.ai/pipecat/get-started/introduction","https://micdrop.dev/blog/open-source-voice-agent-frameworks","https://ai.miraheze.org/wiki/Pipecat"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -226,6 +175,12 @@ Pipecat의 차별점은 단일 에이전트부터 핸드오프·병렬 팬아웃
 
 ---
 
+## 사람이 말을 끊었을 때 버릴 응답 정하기
+
+“배송 주소를 읽어 드리겠습니다”라는 안내 중 사용자가 “잠깐, 주소 바꿀게요”라고 말하는 대본을 준비한다. 음성 재생만 멈추고 이전 답변의 나머지 조각을 남기면 새 대화 도중 옛 주소가 재생될 수 있다.
+
+발화마다 번호를 붙여 중단 시점 이후에 도착한 이전 발화의 조각을 구분한다. 마이크 입력 시작, 이전 소리 종료, 새 답변 시작을 따로 기록하면 인식 지연과 재생 대기열 문제를 가를 수 있다.
+
 ## 시작하기 전 체크리스트
 
 1. Python 환경 준비 (공식 문서에서 최소 버전 확인)
@@ -235,54 +190,5 @@ Pipecat의 차별점은 단일 에이전트부터 핸드오프·병렬 팬아웃
 5. 로컬 테스트 후 Pipecat Cloud 또는 자체 서버 배포 여부 결정
 
 NVIDIA는 [Pipecat 위에 ACE Controller 로봇 운영체제를 구축](https://ai.miraheze.org/wiki/Pipecat)했을 만큼 프레임워크의 범용성이 검증되어 있습니다. 음성 대화 에이전트를 직접 만들어보고 싶다면 Pipecat은 현재 가장 성숙한 오픈소스 선택지 중 하나입니다.
-
-## 참고 자료
-- [참고 자료 1](https://ai.miraheze.org/wiki/Pipecat)
-- [참고 자료 2](https://github.com/pipecat-ai)
-- [참고 자료 3](https://micdrop.dev/blog/open-source-voice-agent-frameworks)
-- [참고 자료 4](https://github.com/pipecat-ai/pipecat)
-- [참고 자료 5](https://docs.pipecat.ai/pipecat/get-started/introduction)
-- [참고 자료 6](https://docs.pipecat.ai/overview/introduction)
-- [참고 자료 7](https://www.blog.brightcoding.dev/2026/02/18/pipecat-build-real-time-voice-ai-agents-in-minutes)
-- [참고 자료 8](https://techsy.io/en/blog/best-open-source-voice-agent-frameworks)
-- [참고 자료 9](https://www.everydev.ai/tools/pipecat)
-- [참고 자료 10](https://heyclau.de/entry/tools/pipecat)
-- [참고 자료 11](https://dupple.com/reviews/huly)
-- [참고 자료 12](https://openalternative.co/huly)
-- [참고 자료 13](https://betterstack.com/community/guides/linux/huly/)
-- [참고 자료 14](https://blog.elest.io/self-host-huly-one-open-source-app-to-replace-jira-linear-and-notion/)
-- [참고 자료 15](https://www.opentechhub.io/huly/)
-- [참고 자료 16](https://toolradar.com/guides/best-open-source-project-management-tools)
-- [참고 자료 17](https://selfhostedprojectmanagement.com/solutions/huly)
-- [참고 자료 18](https://doolpa.com/article/huly)
-- [참고 자료 19](https://www.pistack.xyz/posts/plane-vs-huly-vs-taiga-self-hosted-project-management-guide-2026/)
-- [참고 자료 20](https://selfhostedguides.com/huly-project-management-platform/)
-- [참고 자료 21](https://www.firecrawl.dev/blog)
-- [참고 자료 22](https://www.firecrawl.dev/blog/best-mcp-servers-for-developers)
-- [참고 자료 23](https://www.firecrawl.dev/blog/firecrawl-mcp-in-cursor)
-- [참고 자료 24](https://glama.ai/mcp/best/web-scraping)
-- [참고 자료 25](https://github.com/firecrawl)
-- [참고 자료 26](https://espressio.ai/blog/firecrawl-web-scraping-guide-2026/)
-- [참고 자료 27](https://www.firecrawl.dev/blog/best-web-search-mcp)
-- [참고 자료 28](https://hysenlabs.com/projects/firecrawl-firecrawl-mcp-server)
-- [참고 자료 29](https://tokenmix.ai/blog/firecrawl-mcp-server-web-scraping-via-mcp-2026)
-- [참고 자료 30](https://futureagi.com/blog/how-to-optimize-pipecat-latency-2026/)
-- [참고 자료 31](https://docs.speechmatics.com/integrations-and-sdks/pipecat)
-- [참고 자료 32](https://callsphere.ai/blog/vw4h-build-voice-agent-pipecat-self-hosted)
-- [참고 자료 33](https://www.arunbaby.com/ai-agents/0018-voice-agent-frameworks/)
-- [참고 자료 34](https://ai-box.eu/en/news/local-voice-agent-wiring-asr-llm-and-tts-into-a-loop-with-nvidia-pipecat-locally/2603/)
-- [참고 자료 35](https://docs.pipecat.ai/pipecat/learn/text-to-speech)
-- [참고 자료 36](https://www.assemblyai.com/docs/voice-agents/pipecat)
-- [참고 자료 37](https://blog.codeminer42.com/building-your-first-voice-agent/)
-- [참고 자료 38](https://deepgram.com/blog/build-voice-agent-pipecat-deepgram-flux-stt-tts)
-- [참고 자료 39](https://www.channel.tel/blog/voice-ai-pipeline-stt-tts-latency-budget)
-- [참고 자료 40](https://docs.pipecat.ai/api-reference/server/services/supported-services)
-- [참고 자료 41](https://docs.pipecat.ai/pipecat/fundamentals/service-settings)
-- [참고 자료 42](https://docs.pipecat.ai/api-reference/server/services/llm/anannas)
-- [참고 자료 43](https://docs.pipecat.ai/llms.txt)
-- [참고 자료 44](https://docs.pipecat.ai/pipecat/get-started/quickstart)
-- [참고 자료 45](https://docs.pipecat.ai/api-reference/server/services/tts/google)
-- [참고 자료 46](https://docs.pipecat.ai/api-reference/server/services/tts/maya)
-- [참고 자료 47](https://docs.pipecat.ai/pipecat/features/openai-audio-models-and-apis)
 
 커버 이미지: [Jonathan Cutrer from San Angelo, Texas, United States](https://commons.wikimedia.org/w/index.php?curid=84529165) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

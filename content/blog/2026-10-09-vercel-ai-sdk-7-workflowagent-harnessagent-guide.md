@@ -16,48 +16,7 @@ description: >-
 cover: /images/posts/vercel-ai-sdk-7-workflowagent-harnessagent-guide/ai-accountability.webp
 published: true
 automated: true
-sources:
-  - 'https://vercel.com/blog/ai-sdk-6'
-  - 'https://vercel.com/changelog/ai-sdk-7'
-  - 'https://community.vercel.com/c/announcements/27'
-  - 'https://vercel.com/docs'
-  - 'https://community.vercel.com/t/vercel-weekly-2026-08-17/47755'
-  - 'https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk'
-  - 'https://vercel.com/changelog/chat-sdk-now-includes-ai-sdk-tools'
-  - 'https://community.vercel.com/t/vercel-weekly-2026-06-29/44602'
-  - 'https://community.vercel.com/t/vercel-weekly-2026-09-21/49532'
-  - 'https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk-python'
-  - 'https://vercel.com/i/v0-vs-cursor'
-  - 'https://openai.com/index/introducing-upgrades-to-codex/'
-  - 'https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor'
-  - 'https://code.claude.com/docs/en/changelog'
-  - 'https://developers.openai.com/codex/ide'
-  - 'https://vercel.com/i/cursor-vs-claude-code'
-  - 'https://vercel.com/i/codex-plugins'
-  - 'https://vercel.com/changelog/cursor-ai-sdk-harness-adapter'
-  - >-
-    https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/
-  - >-
-    https://claude.com/resources/webinars/how-cursor-pioneering-coding-frontiers-claude-opus-4
-  - 'https://openai.com/index/cloudflare-openai-agent-cloud/'
-  - 'https://vercel.com/i/vercel-ai-gateway-vs-cloudflare-ai-gateway'
-  - 'https://claude.com/marketplace/connectors/cloudflare'
-  - 'https://vercel.com/i/openrouter-alternatives'
-  - 'https://vercel.com/kb/guide/migrate-to-vercel-from-cloudflare'
-  - 'https://vercel.com/kb/guide/next-js-on-vercel-vs-cloudflare'
-  - 'https://vercel.com/blog/fluid-compute-benchmark-results'
-  - 'https://vercel.com/i/best-ai-gateways'
-  - 'https://vercel.com/kb/guide/vercel-ai-sdk-vs-tanstack-ai'
-  - >-
-    https://community.openai.com/t/cloudflare-error-1016-origin-dns-error-on-api-openai-com-at-2026-01-07-11-43-utc/1371280
-  - 'https://vercel.com/blog/a-new-programming-model-for-durable-execution'
-  - 'https://vercel.com/kb/guide/what-is-workflowagent'
-  - 'https://vercel.com/kb/guide/ai-gateway-and-ai-sdk'
-  - 'https://vercel.com/i/ai-agent-frameworks'
-  - 'https://vercel.com/kb/guide/run-research-workspace-vercel'
-  - 'https://vercel.com/changelog/page/32'
-  - 'https://vercel.com/blog/vercel-ship-2026-recap'
-  - 'https://vercel.com/kb/guide/durableagent-to-workflowagent'
+sources: ["https://vercel.com/changelog/ai-sdk-7","https://vercel.com/kb/guide/what-is-workflowagent","https://vercel.com/blog/a-new-programming-model-for-durable-execution","https://vercel.com/changelog/cursor-ai-sdk-harness-adapter","https://vercel.com/kb/guide/ai-gateway-and-ai-sdk","https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk","https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk-python","https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"]
 coverAlt: AI 시스템의 책임성을 표현한 개념 일러스트
 coverCredit:
   author: Google DeepMind / Champ Panupong Techawongthawonas
@@ -174,6 +133,12 @@ const agent = new HarnessAgent({
 
 ---
 
+## 작업을 다시 시작할 지점이 선택을 가른다
+
+매주 보고서를 만들어 메일로 보내는 일을 예로 들자. 자료 수집과 집계가 끝나고 발송만 실패했다면 이미 확정된 보고서를 재사용해야 한다. 재시도 때마다 에이전트가 자료를 새로 고르면 수신자별로 숫자가 달라진다.
+
+수집 → 집계 → 승인 → 발송은 순서를 고정하고, 근거가 약한 항목에 한해 보완 자료를 찾는 부분만 자율적으로 둔다. 어느 도구가 더 유연한지보다 실패 후 어느 파일과 승인 기록을 재사용할 수 있는지로 두 방식을 비교할 수 있다.
+
 ## 주의할 점
 
 - **Realtime 음성·비디오 생성**은 아직 `experimental` 상태다. 프로덕션 사용은 권장하지 않는다.
@@ -184,45 +149,5 @@ const agent = new HarnessAgent({
 ---
 
 Vercel AI SDK 7은 TypeScript 스택 위에서 프로덕션 에이전트를 운영하려는 팀에게 실질적인 선택지가 됐다. WorkflowAgent의 내구성 보장과 HarnessAgent의 벤더 중립성은 특히 서버리스 환경에서 반복적으로 마주치는 문제들을 SDK 레벨에서 해결해 준다. 다만 Node.js 22 강제와 ESM 전환이라는 선행 비용은 기존 프로젝트라면 무시할 수 없으니, 마이그레이션 계획을 먼저 세우는 것이 현실적이다.
-
-## 참고 자료
-- [공식 자료 1](https://vercel.com/blog/ai-sdk-6)
-- [공식 자료 2](https://vercel.com/changelog/ai-sdk-7)
-- [공식 자료 3](https://community.vercel.com/c/announcements/27)
-- [공식 자료 4](https://vercel.com/docs)
-- [공식 자료 5](https://community.vercel.com/t/vercel-weekly-2026-08-17/47755)
-- [공식 자료 6](https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk)
-- [공식 자료 7](https://vercel.com/changelog/chat-sdk-now-includes-ai-sdk-tools)
-- [공식 자료 8](https://community.vercel.com/t/vercel-weekly-2026-06-29/44602)
-- [공식 자료 9](https://community.vercel.com/t/vercel-weekly-2026-09-21/49532)
-- [공식 자료 10](https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk-python)
-- [공식 자료 11](https://vercel.com/i/v0-vs-cursor)
-- [공식 자료 12](https://openai.com/index/introducing-upgrades-to-codex/)
-- [공식 자료 13](https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor)
-- [공식 자료 14](https://code.claude.com/docs/en/changelog)
-- [공식 자료 15](https://developers.openai.com/codex/ide)
-- [공식 자료 16](https://vercel.com/i/cursor-vs-claude-code)
-- [공식 자료 17](https://vercel.com/i/codex-plugins)
-- [공식 자료 18](https://vercel.com/changelog/cursor-ai-sdk-harness-adapter)
-- [공식 자료 19](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/)
-- [공식 자료 20](https://claude.com/resources/webinars/how-cursor-pioneering-coding-frontiers-claude-opus-4)
-- [공식 자료 21](https://openai.com/index/cloudflare-openai-agent-cloud/)
-- [공식 자료 22](https://vercel.com/i/vercel-ai-gateway-vs-cloudflare-ai-gateway)
-- [공식 자료 23](https://claude.com/marketplace/connectors/cloudflare)
-- [공식 자료 24](https://vercel.com/i/openrouter-alternatives)
-- [공식 자료 25](https://vercel.com/kb/guide/migrate-to-vercel-from-cloudflare)
-- [공식 자료 26](https://vercel.com/kb/guide/next-js-on-vercel-vs-cloudflare)
-- [공식 자료 27](https://vercel.com/blog/fluid-compute-benchmark-results)
-- [공식 자료 28](https://vercel.com/i/best-ai-gateways)
-- [공식 자료 29](https://vercel.com/kb/guide/vercel-ai-sdk-vs-tanstack-ai)
-- [공식 자료 30](https://community.openai.com/t/cloudflare-error-1016-origin-dns-error-on-api-openai-com-at-2026-01-07-11-43-utc/1371280)
-- [공식 자료 31](https://vercel.com/blog/a-new-programming-model-for-durable-execution)
-- [공식 자료 32](https://vercel.com/kb/guide/what-is-workflowagent)
-- [공식 자료 33](https://vercel.com/kb/guide/ai-gateway-and-ai-sdk)
-- [공식 자료 34](https://vercel.com/i/ai-agent-frameworks)
-- [공식 자료 35](https://vercel.com/kb/guide/run-research-workspace-vercel)
-- [공식 자료 36](https://vercel.com/changelog/page/32)
-- [공식 자료 37](https://vercel.com/blog/vercel-ship-2026-recap)
-- [공식 자료 38](https://vercel.com/kb/guide/durableagent-to-workflowagent)
 
 커버 이미지: [Google DeepMind / Champ Panupong Techawongthawonas](https://unsplash.com/photos/diagram-schematic-mWztzk66I7Q) · [Unsplash License](https://unsplash.com/license). 본문 이해를 돕기 위한 자료 이미지이며 제품 화면은 아닙니다.

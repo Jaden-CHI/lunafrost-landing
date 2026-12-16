@@ -16,39 +16,7 @@ description: >-
 cover: /images/posts/daily-2026-10-21/commons-127063240.webp
 published: true
 automated: true
-sources:
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://support.claude.com/en/articles/12138966-release-notes'
-  - 'https://developers.openai.com/codex/changelog'
-  - 'https://openai.com/products/release-notes/'
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
-  - >-
-    https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - 'https://community.openai.com/c/announcements/6'
-  - 'https://ai.google.dev/gemini-api/docs/changelog'
-  - >-
-    https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-20-974ac0734e053853
-  - 'https://openai.com/news/'
-  - 'https://platform.claude.com/docs/en/release-notes/overview'
-  - 'https://help.openai.com/en/articles/9624314-model-release-notes'
-  - 'https://www.anthropic.com/transparency'
-  - 'https://community.openai.com/latest?no_definitions=true&page=1'
-  - 'https://developers.openai.com/api/docs/guides/prompt-caching'
-  - 'https://developers.openai.com/api/docs/pricing'
-  - 'https://openai.com/index/api-prompt-caching/'
-  - 'https://developers.openai.com/cookbook/examples/prompt_caching_201'
-  - >-
-    https://community.openai.com/t/12-hour-prompt-caching-day-16-of-28-days-of-quality-of-life-improvements-and-or-a-full-reset/1403525?page=5
-  - 'https://openai.com/index/introducing-codex/'
-  - >-
-    https://community.openai.com/t/ultrafast-is-rolling-out-today-for-gpt-6-1-sol-in-the-api-codex-and-chatgpt-work/1404475
-  - 'https://openai.com/index/gpt-5-1-for-developers/'
-  - >-
-    https://community.openai.com/t/i-find-the-5-6-pricing-to-be-seriously-misleading/1390309/2
+sources: ["https://developers.openai.com/api/docs/guides/prompt-caching","https://developers.openai.com/api/docs/changelog","https://developers.openai.com/api/docs/pricing","https://developers.openai.com/cookbook/examples/prompt_caching_201"]
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
   author: Dave Ruske
@@ -182,38 +150,16 @@ B2B 환경에서는 사용자가 수 시간 동안 자리를 비웠다가 다시
 
 ---
 
+## 캐시가 이득인 최소 반복 횟수 계산
+
+같은 분량을 읽는 일반 비용을 1, 최초 기록 비용을 1.5, 이후 적중 비용을 0.2로 가정하자. 두 번 모두 일반 요청이면 2이고 기록 후 한 번 적중하면 1.7이다. 두 번째가 빗나가 다시 기록하면 3이 된다. 실제 요금표가 아닌 비교 예다.
+
+기간을 늘리기 전 동일한 앞부분을 가진 요청끼리 묶어 두 번째 호출까지의 간격을 본다. 하루 한 번만 바뀌는 지침도 사용자별 정보가 맨 앞에 들어가면 재사용 기회가 줄어든다. 저장 기간보다 먼저 비교할 값은 실제로 적중한 입력량이다.
+
 ## 마치며
 
 12시간 TTL 프롬프트 캐싱은 단순한 단가 할인이 아니라 **캐시 아키텍처를 설계하는 문제**다. 지침·참조 자료처럼 하루 내내 변하지 않는 블록은 12h TTL 브레이크포인트 앞에 두고, 세션 컨텍스트처럼 자주 바뀌는 블록은 30m TTL로 분리하는 계층 구조가 핵심이다. `cache_write_tokens_details`로 TTL별 실제 쓰기 비용을 모니터링하면서 워크로드에 맞는 TTL 조합을 찾는 것이 시작점이 될 것이다.
 
 > 이 글의 가격·API 파라미터는 2026-10-21 기준 공식 문서에서 확인된 값입니다. 발행 전 [OpenAI 공식 가격표](https://developers.openai.com/api/docs/pricing)를 재확인하세요.
-
-
-## 참고 자료
-- [공식 자료 1](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 2](https://support.claude.com/en/articles/12138966-release-notes)
-- [공식 자료 3](https://developers.openai.com/codex/changelog)
-- [공식 자료 4](https://openai.com/products/release-notes/)
-- [공식 자료 5](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/)
-- [공식 자료 6](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
-- [공식 자료 7](https://developers.openai.com/api/docs/deprecations)
-- [공식 자료 8](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 9](https://community.openai.com/c/announcements/6)
-- [공식 자료 10](https://ai.google.dev/gemini-api/docs/changelog)
-- [공식 자료 11](https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-20-974ac0734e053853)
-- [공식 자료 12](https://openai.com/news/)
-- [공식 자료 13](https://platform.claude.com/docs/en/release-notes/overview)
-- [공식 자료 14](https://help.openai.com/en/articles/9624314-model-release-notes)
-- [공식 자료 15](https://www.anthropic.com/transparency)
-- [공식 자료 16](https://community.openai.com/latest?no_definitions=true&page=1)
-- [공식 자료 17](https://developers.openai.com/api/docs/guides/prompt-caching)
-- [공식 자료 18](https://developers.openai.com/api/docs/pricing)
-- [공식 자료 19](https://openai.com/index/api-prompt-caching/)
-- [공식 자료 20](https://developers.openai.com/cookbook/examples/prompt_caching_201)
-- [공식 자료 21](https://community.openai.com/t/12-hour-prompt-caching-day-16-of-28-days-of-quality-of-life-improvements-and-or-a-full-reset/1403525?page=5)
-- [공식 자료 22](https://openai.com/index/introducing-codex/)
-- [공식 자료 23](https://community.openai.com/t/ultrafast-is-rolling-out-today-for-gpt-6-1-sol-in-the-api-codex-and-chatgpt-work/1404475)
-- [공식 자료 24](https://openai.com/index/gpt-5-1-for-developers/)
-- [공식 자료 25](https://community.openai.com/t/i-find-the-5-6-pricing-to-be-seriously-misleading/1390309/2)
 
 커버 이미지: [Dave Ruske](https://commons.wikimedia.org/w/index.php?curid=127063240) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

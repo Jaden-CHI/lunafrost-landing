@@ -10,71 +10,11 @@ tags:
   - Claude Code
   - 오픈소스
   - 병렬 개발
-description: >-
-  여러 AI 코딩 에이전트를 Git worktree에서 충돌 없이 병렬로 실행하는 오픈소스 데스크톱 앱 Emdash Classic의 작동
-  방식과 활용법을 정리했습니다.
+description: "Emdash Classic으로 여러 코딩 에이전트를 Git worktree에서 병렬로 사용할 때 포트와 테스트 데이터, 통합 검사를 나누는 방법을 정리합니다."
 cover: /images/posts/daily-2026-12-16/commons-199291480.webp
 published: true
 automated: true
-sources:
-  - 'https://en.wikipedia.org/wiki/OpenH264'
-  - 'https://github.com/datnguyenquy94/news-radar/issues/1304'
-  - 'https://en.wikipedia.org/wiki/OpenHarmony'
-  - 'https://en.wikipedia.org/wiki/Uno_Platform'
-  - 'https://en.wikipedia.org/wiki/PHP_Development_Tools'
-  - 'https://en.wikipedia.org/wiki/OpenSUSE'
-  - 'https://en.wikipedia.org/wiki/WiX'
-  - 'https://en.wikipedia.org/wiki/OpenJDK'
-  - 'https://github.com/Zijian-Ni/awesome-ai-agents-2026'
-  - 'https://ucstrategies.com/news/new-ai-tools-december-2026/'
-  - 'https://dupple.com/learn/best-ai-workflow-automation-tools'
-  - 'https://en.wikipedia.org/wiki/Flowable'
-  - 'https://en.wikipedia.org/wiki/Automation_Anywhere'
-  - 'https://blog.n8n.io/best-ai-workflow-automation-tools/'
-  - 'https://techreviewer.co/categories/ai-workflow-automation'
-  - 'https://tray.ai/blog/best-ai-workflow-automation-tools/'
-  - 'https://www.whenever.dev/blog/best-ai-workflow-automation-tools'
-  - 'https://www.incredible.one/blog/ai-workflow-automation-tools'
-  - 'https://plotly.com/blog/best-local-llm-2026/'
-  - 'https://www.f6s.com/software/category/local-llm'
-  - 'https://www.storagereview.com/best/local-llm-tools'
-  - 'https://pinggy.io/blog/top_5_local_llm_tools_and_models/'
-  - 'https://en.wikipedia.org/wiki/Ollama'
-  - 'https://www.unite.ai/best-llm-tools-to-run-models-locally/'
-  - 'https://en.wikipedia.org/wiki/Llama.cpp'
-  - 'https://vdf.ai/resources/local-llm/'
-  - 'https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/'
-  - 'https://en.wikipedia.org/wiki/Apertus_(LLM)'
-  - 'https://github.com/generalaction/emdash'
-  - 'https://github.com/generalaction/emdash/blob/main/README.md'
-  - 'https://github.com/franorzabal-hub/emdash'
-  - 'https://github.com/generalaction/emdash?tab=readme-ov-file'
-  - 'https://github.com/shi-vy/emdash'
-  - 'https://github.com/blazery/emdash'
-  - 'https://github.com/SoeunFather/emdash'
-  - 'https://github.com/AmoKorankye/emdash-ade'
-  - 'https://github.com/DevxD98/emdash'
-  - 'https://github.com/jamesbraid/emdash'
-  - 'https://github.com/wizarck/paperclip-mcp'
-  - 'https://github.com/paperclipai/paperclip/blob/master/README.md'
-  - 'https://github.com/paperclipai/paperclip/blob/master/cli/README.md'
-  - 'https://github.com/paperclipai'
-  - 'https://github.com/darljed/paperclip-mcp'
-  - 'https://github.com/devli13/mcp-paperclip'
-  - 'https://github.com/elevateinformatics/paperclip-mcp'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://github.com/paperclipai/paperclip/releases'
-  - 'https://munderdiffl.in/blog/emdash-alternatives/'
-  - >-
-    https://dev.to/nora_podium/t3-code-alternatives-in-2026-what-to-use-when-you-need-a-backlog-a-cloud-or-your-own-server-4869
-  - 'https://emdash.com/changelog'
-  - 'https://en.wikipedia.org/wiki/Team_Fortress_2_Classified'
-  - 'https://wayf.ai/blog/emdash-cms-review/'
-  - 'https://groundingpage.com/facts/emdash/'
-  - 'https://aibesttool.com/ai/emdash'
-  - 'https://aimap.page/en/software/emdash/download/'
-  - 'https://en.wikipedia.org/wiki/Commodore_OS'
-  - 'https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement'
+sources: ["https://github.com/generalaction/emdash","https://github.com/generalaction/emdash/blob/main/README.md","https://emdash.com/changelog"]
 editorialLane: practical
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -155,7 +95,7 @@ AI 코딩 에이전트를 쓰다 보면 자연스럽게 "두 가지 방향을 �
 | 플랫폼 | macOS, Windows, Linux |
 | 없는 것 | 브라우저 클라이언트, 모바일 앱, 자체 이슈 보드 |
 
-가장 중요한 비용 주의사항은 병렬 실행이다. 에이전트 3개를 동시에 돌리면 API 토큰 소비도 3배로 증가한다. 작업을 나누기 전에 각 에이전트 프로바이더의 컨텍스트 창 크기와 단가를 확인하고 태스크 범위를 적절히 조정하는 것이 좋다.
+가장 중요한 비용 주의사항은 병렬 실행이다. 세 에이전트에 같은 원문을 각각 보내면 그 부분의 입력량은 세 배가 된다. 전체 비용은 각 작업의 출력과 재시도, 캐시 적용에 따라 달라진다. 작업을 나누기 전에 각 에이전트 프로바이더의 컨텍스트 창 크기와 단가를 확인하고 태스크 범위를 적절히 조정하는 것이 좋다.
 
 ---
 
@@ -167,71 +107,17 @@ AI 코딩 에이전트를 쓰다 보면 자연스럽게 "두 가지 방향을 �
 
 ---
 
+## 작업 폴더가 달라도 충돌하는 세 가지
+
+한 에이전트는 가입 화면을, 다른 에이전트는 가입 API를 수정한다고 하자. 파일이 달라도 두 개발 서버가 같은 포트를 쓰거나 같은 시험 DB를 초기화하면 엉뚱한 화면을 검증하게 된다. 포트·DB 이름·결과물 경로를 작업별로 정한다.
+
+마지막에는 화면이 보내는 필드명과 서버가 읽는 필드명을 한 요청으로 맞춰 본다. 양쪽 단위 검사가 모두 성공해도 한쪽은 displayName, 다른 쪽은 name을 기대할 수 있다. 이 검사는 분리된 작업 폴더가 아니라 두 변경을 합친 상태에서 한다.
+
 ## 정리
 
 Emdash Classic은 "AI 에이전트 한 번에 하나씩"이라는 병목을 없애기 위한 실용적인 도구다. Git worktree를 직접 관리하는 번거로움을 없애고, 이슈 트래커에서 PR까지의 흐름을 하나의 앱으로 연결한다는 점이 개발자에게 실질적인 가치다. Classic 모드로 전환됐으나 오픈소스인 만큼 현재 기능 수준에서 충분히 사용 가능하고, 팀 단위 기능이 필요하다면 Emdash 2.0 early access를 주시할 만하다.
 
-> 최신 버전: v1.2.13 (2026-11-19 기준, [aimap.page](https://aimap.page/en/software/emdash/download/) 메타데이터)  
+
 > 소스코드: [github.com/generalaction/emdash](https://github.com/generalaction/emdash)
-
-
-## 참고 자료
-- [참고 자료 1](https://en.wikipedia.org/wiki/OpenH264)
-- [참고 자료 2](https://github.com/datnguyenquy94/news-radar/issues/1304)
-- [참고 자료 3](https://en.wikipedia.org/wiki/OpenHarmony)
-- [참고 자료 4](https://en.wikipedia.org/wiki/Uno_Platform)
-- [참고 자료 5](https://en.wikipedia.org/wiki/PHP_Development_Tools)
-- [참고 자료 6](https://en.wikipedia.org/wiki/OpenSUSE)
-- [참고 자료 7](https://en.wikipedia.org/wiki/WiX)
-- [참고 자료 8](https://en.wikipedia.org/wiki/OpenJDK)
-- [참고 자료 9](https://github.com/Zijian-Ni/awesome-ai-agents-2026)
-- [참고 자료 10](https://ucstrategies.com/news/new-ai-tools-december-2026/)
-- [참고 자료 11](https://dupple.com/learn/best-ai-workflow-automation-tools)
-- [참고 자료 12](https://en.wikipedia.org/wiki/Flowable)
-- [참고 자료 13](https://en.wikipedia.org/wiki/Automation_Anywhere)
-- [참고 자료 14](https://blog.n8n.io/best-ai-workflow-automation-tools/)
-- [참고 자료 15](https://techreviewer.co/categories/ai-workflow-automation)
-- [참고 자료 16](https://tray.ai/blog/best-ai-workflow-automation-tools/)
-- [참고 자료 17](https://www.whenever.dev/blog/best-ai-workflow-automation-tools)
-- [참고 자료 18](https://www.incredible.one/blog/ai-workflow-automation-tools)
-- [참고 자료 19](https://plotly.com/blog/best-local-llm-2026/)
-- [참고 자료 20](https://www.f6s.com/software/category/local-llm)
-- [참고 자료 21](https://www.storagereview.com/best/local-llm-tools)
-- [참고 자료 22](https://pinggy.io/blog/top_5_local_llm_tools_and_models/)
-- [참고 자료 23](https://en.wikipedia.org/wiki/Ollama)
-- [참고 자료 24](https://www.unite.ai/best-llm-tools-to-run-models-locally/)
-- [참고 자료 25](https://en.wikipedia.org/wiki/Llama.cpp)
-- [참고 자료 26](https://vdf.ai/resources/local-llm/)
-- [참고 자료 27](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
-- [참고 자료 28](https://en.wikipedia.org/wiki/Apertus_(LLM))
-- [참고 자료 29](https://github.com/generalaction/emdash)
-- [참고 자료 30](https://github.com/generalaction/emdash/blob/main/README.md)
-- [참고 자료 31](https://github.com/franorzabal-hub/emdash)
-- [참고 자료 32](https://github.com/generalaction/emdash?tab=readme-ov-file)
-- [참고 자료 33](https://github.com/shi-vy/emdash)
-- [참고 자료 34](https://github.com/blazery/emdash)
-- [참고 자료 35](https://github.com/SoeunFather/emdash)
-- [참고 자료 36](https://github.com/AmoKorankye/emdash-ade)
-- [참고 자료 37](https://github.com/DevxD98/emdash)
-- [참고 자료 38](https://github.com/jamesbraid/emdash)
-- [참고 자료 39](https://github.com/wizarck/paperclip-mcp)
-- [참고 자료 40](https://github.com/paperclipai/paperclip/blob/master/README.md)
-- [참고 자료 41](https://github.com/paperclipai/paperclip/blob/master/cli/README.md)
-- [참고 자료 42](https://github.com/paperclipai)
-- [참고 자료 43](https://github.com/darljed/paperclip-mcp)
-- [참고 자료 44](https://github.com/devli13/mcp-paperclip)
-- [참고 자료 45](https://github.com/elevateinformatics/paperclip-mcp)
-- [참고 자료 46](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 47](https://github.com/paperclipai/paperclip/releases)
-- [참고 자료 48](https://munderdiffl.in/blog/emdash-alternatives/)
-- [참고 자료 49](https://dev.to/nora_podium/t3-code-alternatives-in-2026-what-to-use-when-you-need-a-backlog-a-cloud-or-your-own-server-4869)
-- [참고 자료 50](https://emdash.com/changelog)
-- [참고 자료 51](https://en.wikipedia.org/wiki/Team_Fortress_2_Classified)
-- [참고 자료 52](https://wayf.ai/blog/emdash-cms-review/)
-- [참고 자료 53](https://groundingpage.com/facts/emdash/)
-- [참고 자료 54](https://aibesttool.com/ai/emdash)
-- [참고 자료 55](https://aimap.page/en/software/emdash/download/)
-- [참고 자료 56](https://en.wikipedia.org/wiki/Commodore_OS)
-- [참고 자료 57](https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement)
 
 커버 이미지: [Shixart1985](https://commons.wikimedia.org/w/index.php?curid=199291480) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

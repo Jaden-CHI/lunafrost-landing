@@ -19,66 +19,7 @@ description: >-
 cover: /images/posts/daily-2026-11-30/commons-150801116.webp
 published: true
 automated: true
-sources:
-  - 'https://trendshift.io/'
-  - 'https://en.wikipedia.org/wiki/TLDR_Pages'
-  - 'https://gittrend.io/'
-  - 'https://githot.dev/en'
-  - 'https://topgit.dev/trending/daily'
-  - 'https://gitstock.org/trending/2026-11-30'
-  - 'https://gitstock.org/trending/weekly/2026-11-30'
-  - 'https://github.day/trending'
-  - 'https://githubtrends.app/'
-  - 'https://note.com/fujimotec/n/nac701f0f686b?hl=en'
-  - 'https://en.wikipedia.org/wiki/Atom_(text_editor)'
-  - 'https://repowise.dev/blog/engineering/trending-github-repos'
-  - 'https://gitstock.org/trending/2026-11-29'
-  - 'https://gitstock.org/trending/2026-11-28'
-  - 'https://gitstock.org/trending/2026-11-26'
-  - 'https://gitstock.org/trending/weekly/2026-11-29'
-  - 'https://gitstock.org/trending/weekly/2026-11-26'
-  - 'https://github.com/n8n-io/nod'
-  - 'https://github.com/yangshun2005/nod-cn'
-  - 'https://github.com/n8n-io'
-  - >-
-    https://news.lavx.hu/article/n8n-io-nod-a-personal-agent-for-computer-based-work-2026-11-20
-  - 'https://github.com/rajnishmanitiwari/nod'
-  - 'https://github.com/n8n-io/nod/blob/main/docs/README.md'
-  - 'https://blog.n8n.io/meet-nod/'
-  - 'https://github.com/n8n-io/nod/blob/main/index.html'
-  - 'https://en.wikipedia.org/wiki/N8n'
-  - 'https://github.com/Tracer-Cloud'
-  - 'https://github.com/yangshun2005/opensre-cn'
-  - >-
-    https://dev.to/sun_young_517829fc09d0c05/opensre-a-chinese-walkthrough-of-the-open-source-cicd-reliability-agent-p0g
-  - 'https://github.com/Tracer-Cloud/opensre/releases/tag/v0.1.2026.11.25'
-  - 'https://github.com/Tracer-Cloud/opensre/'
-  - 'https://github.com/Tracer-Cloud/opensre/releases'
-  - >-
-    https://dev.to/spanobserver/opensre-sre-agent-ai-wired-into-your-observability-tools-54kl
-  - 'https://github.com/Tracer-Cloud/opensre/blob/main/AGENTS.md'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://en.wikipedia.org/wiki/Camunda'
-  - 'https://en.wikipedia.org/wiki/Diagrams.net'
-  - 'https://en.wikipedia.org/wiki/Apache_IoTDB'
-  - 'https://freakyjolly.com/n8n-nod-personal-agent-guide/'
-  - >-
-    https://alphasignal.ai/repo/n8n-open-sources-nod-a-local-ai-agent-that-blocks-unauthorized-actions
-  - 'https://sumus.im/blog/n8n-nod'
-  - 'https://en.wikipedia.org/wiki/Apache_Beam'
-  - 'https://en.wikipedia.org/wiki/Apache_OFBiz'
-  - 'https://ryandoser.com/n8n-nod/'
-  - 'https://kevinwelter.com/en/blog/nod-n8n'
-  - 'https://github.com/cursor'
-  - 'https://munderdiffl.in/blog/what-are-cursor-plugins/'
-  - 'https://github.com/0x7067/plugins'
-  - 'https://github.com/cursor/plugins'
-  - 'https://github.com/roedyrustam/cursorplugins'
-  - 'https://github.com/dsgid/cursor-plugins'
-  - >-
-    https://aitoolly.com/ai-news/article/2026-11-30-cursor-releases-official-plugin-specifications-and-repository-for-developer-tools
-  - 'https://en.wikipedia.org/wiki/Cura_(software)'
-  - 'https://github.com/cursor/plugins/blob/main/README.md'
+sources: ["https://github.com/Tracer-Cloud/opensre","https://gitstock.org/trending/2026-11-30","https://github.com/Tracer-Cloud/opensre/","https://github.com/Tracer-Cloud/opensre/releases/tag/v0.1.2026.11.25"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -183,6 +124,12 @@ Docker 이미지 사용 방식은 퀵스타트 문서에 별도로 안내되어 
 
 ---
 
+## 마지막 오류보다 먼저 읽을 로그
+
+가상 기록을 시간 순으로 놓아 보자. 10:02 의존성 설치 실패, 10:03 테스트 파일 없음, 10:04 결과 업로드 실패다. 마지막 문장만 보면 저장소 문제처럼 보이지만 테스트 파일은 처음부터 만들어지지 않았다.
+
+첫 실패를 고친 뒤 같은 커밋으로 재실행해 뒤의 두 오류가 함께 사라지는지 본다. 사라지지 않으면 별도 문제로 분리한다. 원인 분석 보고서에는 이처럼 가설을 틀렸다고 판정할 수 있는 확인 절차가 있어야 한다.
+
 ## 주의할 점
 
 [README](https://github.com/Tracer-Cloud/opensre/)는 **공개 알파** 상태를 명시합니다. 핵심 워크플로는 초기 탐색에 활용할 수 있지만, API와 통합 방식은 변경될 수 있습니다.
@@ -202,61 +149,5 @@ CI 에이전트라는 카테고리 자체는 새롭지 않지만, OpenSRE의 접
 ---
 
 **저장소:** [github.com/Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) · **확인일:** 2026-11-30
-
-## 참고 자료
-- [참고 자료 1](https://trendshift.io/)
-- [참고 자료 2](https://en.wikipedia.org/wiki/TLDR_Pages)
-- [참고 자료 3](https://gittrend.io/)
-- [참고 자료 4](https://githot.dev/en)
-- [참고 자료 5](https://topgit.dev/trending/daily)
-- [참고 자료 6](https://gitstock.org/trending/2026-11-30)
-- [참고 자료 7](https://gitstock.org/trending/weekly/2026-11-30)
-- [참고 자료 8](https://github.day/trending)
-- [참고 자료 9](https://githubtrends.app/)
-- [참고 자료 10](https://note.com/fujimotec/n/nac701f0f686b?hl=en)
-- [참고 자료 11](https://en.wikipedia.org/wiki/Atom_(text_editor))
-- [참고 자료 12](https://repowise.dev/blog/engineering/trending-github-repos)
-- [참고 자료 13](https://gitstock.org/trending/2026-11-29)
-- [참고 자료 14](https://gitstock.org/trending/2026-11-28)
-- [참고 자료 15](https://gitstock.org/trending/2026-11-26)
-- [참고 자료 16](https://gitstock.org/trending/weekly/2026-11-29)
-- [참고 자료 17](https://gitstock.org/trending/weekly/2026-11-26)
-- [참고 자료 18](https://github.com/n8n-io/nod)
-- [참고 자료 19](https://github.com/yangshun2005/nod-cn)
-- [참고 자료 20](https://github.com/n8n-io)
-- [참고 자료 21](https://news.lavx.hu/article/n8n-io-nod-a-personal-agent-for-computer-based-work-2026-11-20)
-- [참고 자료 22](https://github.com/rajnishmanitiwari/nod)
-- [참고 자료 23](https://github.com/n8n-io/nod/blob/main/docs/README.md)
-- [참고 자료 24](https://blog.n8n.io/meet-nod/)
-- [참고 자료 25](https://github.com/n8n-io/nod/blob/main/index.html)
-- [참고 자료 26](https://en.wikipedia.org/wiki/N8n)
-- [참고 자료 27](https://github.com/Tracer-Cloud)
-- [참고 자료 28](https://github.com/yangshun2005/opensre-cn)
-- [참고 자료 29](https://dev.to/sun_young_517829fc09d0c05/opensre-a-chinese-walkthrough-of-the-open-source-cicd-reliability-agent-p0g)
-- [참고 자료 30](https://github.com/Tracer-Cloud/opensre/releases/tag/v0.1.2026.11.25)
-- [참고 자료 31](https://github.com/Tracer-Cloud/opensre/)
-- [참고 자료 32](https://github.com/Tracer-Cloud/opensre/releases)
-- [참고 자료 33](https://dev.to/spanobserver/opensre-sre-agent-ai-wired-into-your-observability-tools-54kl)
-- [참고 자료 34](https://github.com/Tracer-Cloud/opensre/blob/main/AGENTS.md)
-- [참고 자료 35](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 36](https://en.wikipedia.org/wiki/Camunda)
-- [참고 자료 37](https://en.wikipedia.org/wiki/Diagrams.net)
-- [참고 자료 38](https://en.wikipedia.org/wiki/Apache_IoTDB)
-- [참고 자료 39](https://freakyjolly.com/n8n-nod-personal-agent-guide/)
-- [참고 자료 40](https://alphasignal.ai/repo/n8n-open-sources-nod-a-local-ai-agent-that-blocks-unauthorized-actions)
-- [참고 자료 41](https://sumus.im/blog/n8n-nod)
-- [참고 자료 42](https://en.wikipedia.org/wiki/Apache_Beam)
-- [참고 자료 43](https://en.wikipedia.org/wiki/Apache_OFBiz)
-- [참고 자료 44](https://ryandoser.com/n8n-nod/)
-- [참고 자료 45](https://kevinwelter.com/en/blog/nod-n8n)
-- [참고 자료 46](https://github.com/cursor)
-- [참고 자료 47](https://munderdiffl.in/blog/what-are-cursor-plugins/)
-- [참고 자료 48](https://github.com/0x7067/plugins)
-- [참고 자료 49](https://github.com/cursor/plugins)
-- [참고 자료 50](https://github.com/roedyrustam/cursorplugins)
-- [참고 자료 51](https://github.com/dsgid/cursor-plugins)
-- [참고 자료 52](https://aitoolly.com/ai-news/article/2026-11-30-cursor-releases-official-plugin-specifications-and-repository-for-developer-tools)
-- [참고 자료 53](https://en.wikipedia.org/wiki/Cura_(software))
-- [참고 자료 54](https://github.com/cursor/plugins/blob/main/README.md)
 
 커버 이미지: [Ogidya](https://commons.wikimedia.org/w/index.php?curid=150801116) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

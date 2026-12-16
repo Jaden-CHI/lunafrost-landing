@@ -20,71 +20,7 @@ description: >-
 cover: /images/posts/daily-2026-11-20/commons-202599857.webp
 published: true
 automated: true
-sources:
-  - >-
-    https://huggingface.co/blog/MonsterMMORPG/the-secret-to-free-local-ai-image-generation-is
-  - 'https://www.youtube.com/watch?v=BdnHh9oekCk'
-  - 'https://www.youtube.com/watch?v=ESELhY-G_9w&vl=en-US'
-  - 'https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D'
-  - 'https://www.youtube.com/shorts/QIfy_q0E78c'
-  - 'https://www.youtube.com/watch?v=Q1NiZp0wSBs'
-  - 'https://www.youtube.com/watch?v=TFVb4ni5uVY'
-  - 'https://www.youtube.com/watch?v=-ggUdBjGpFw'
-  - 'https://en.wikipedia.org/wiki/Ideogram_(text-to-image_model)'
-  - 'https://www.youtube.com/watch?v=KsLmhcQGUSQ'
-  - 'https://www.youtube.com/watch?v=plMvGHMN504'
-  - 'https://www.youtube.com/watch?v=UdO9tELznyQ'
-  - 'https://en.wikipedia.org/wiki/BrowserStack'
-  - 'https://www.youtube.com/@Browserbots'
-  - 'https://www.youtube.com/watch?v=j3bLIAEjaSE'
-  - 'https://www.youtube.com/watch?v=9KX6UkeiIdE'
-  - 'https://www.youtube.com/watch?v=bQTxINH9GbI'
-  - 'https://www.youtube.com/watch?v=XhG1yg1IS3A'
-  - 'https://www.youtube.com/watch?v=CuoBJlbknp4'
-  - 'https://www.youtube.com/watch?v=RL_PDX_BVxw'
-  - 'https://github.com/jamiepine/voicebox'
-  - 'https://en.wikipedia.org/wiki/LTX-2'
-  - 'https://www.youtube.com/watch?v=yNy5-akjFMg'
-  - 'https://www.youtube.com/watch?v=1hWEiNoylBM'
-  - 'https://en.wikipedia.org/wiki/Text-to-video_model'
-  - 'https://www.youtube.com/playlist?list=PLGGEd9DPh_5k'
-  - 'https://www.youtube.com/watch?v=bdf6BxyxCnQ'
-  - >-
-    https://pinggy.io/blog/best_free_open_source_ai_image_generators_to_self_host/
-  - >-
-    https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md
-  - 'https://github.com/mcmonkeyprojects/SwarmUI'
-  - >-
-    https://www.pixelsham.com/2025/04/09/swarmui-net-a-free-open-source-modular-ai-image-generation-web-user-interface/
-  - 'https://ai.miraheze.org/wiki/SwarmUI'
-  - 'https://www.promptquorum.com/power-local-llm/stableswarmui-review'
-  - 'https://en.wikipedia.org/wiki/ComfyUI'
-  - 'https://awesomeosai.com/self-hosted/image-generation'
-  - 'https://www.bestfreewebresources.com/swarmui-guide-2026'
-  - 'https://github.com/seanbud/Kokoro-Clipboard-TTS'
-  - 'https://github.com/PierrunoYT/Kokoro-TTS-Local'
-  - 'https://github.com/nazdridoy/kokoro-tts'
-  - 'https://github.com/khrasedul-dev/Local-TTS'
-  - 'https://github.com/dnvriend/kokoro-tts-tool'
-  - 'https://www.visionstory.ai/open-source/kokoro-tts'
-  - 'https://github.com/hexgrad/kokoro'
-  - 'https://localaimaster.com/blog/kokoro-tts-local-setup'
-  - 'https://localaimaster.com/blog/best-local-tts-models'
-  - >-
-    https://www.explainx.ai/blog/kokoro-local-cpu-tts-openai-compatible-guide-2026
-  - >-
-    https://www.classcentral.com/course/youtube-the-secret-to-free-local-ai-image-generation-is-finally-here-492563
-  - >-
-    https://medium.com/@furkangozukara/the-secret-to-free-local-ai-image-generation-is-finally-here-91da73c2707e
-  - >-
-    https://www.classcentral.com/course/youtube-swarmui-free-kaggle-account-notebook-full-tutorial-sd-1-5-sdxl-sd-3-5-flux-hunyuan-skyreels-432160
-  - 'https://www.youtube.com/watch?v=SNyofCxYyds'
-  - 'https://www.youtube.com/watch?v=T2Ulh5KHCGE'
-  - >-
-    https://civitai.com/articles/21082/the-secret-to-free-local-ai-image-generation-is-finally-here
-  - 'https://www.youtube.com/watch?v=iBXwCMFsuvQ'
-  - >-
-    https://civitai.com/articles/5844/zero-to-hero-stable-diffusion-3-tutorial-with-amazing-swarmui-sd-web-ui-that-utilizes-comfyui
+sources: ["https://github.com/mcmonkeyprojects/SwarmUI","https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md"]
 editorialLane: youtube
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -199,60 +135,10 @@ SwarmUI의 가장 큰 차별점 중 하나는 멀티-GPU 아키텍처입니다. 
 
 SwarmUI는 "ComfyUI는 너무 복잡하고, 클라우드 API는 비용이 부담된다"는 두 불편함을 동시에 해소하려는 프로젝트입니다. 멀티-GPU 환경을 갖춘 개발자나 최신 이미지·영상 모델을 로컬에서 빠르게 실험하고 싶은 크리에이터라면 공식 저장소([mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI))와 [Model Support 문서](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)부터 확인해보세요.
 
-## 참고 자료
-- [참고 자료 1](https://huggingface.co/blog/MonsterMMORPG/the-secret-to-free-local-ai-image-generation-is)
-- [참고 자료 2](https://www.youtube.com/watch?v=BdnHh9oekCk)
-- [참고 자료 3](https://www.youtube.com/watch?v=ESELhY-G_9w&vl=en-US)
-- [참고 자료 4](https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D)
-- [참고 자료 5](https://www.youtube.com/shorts/QIfy_q0E78c)
-- [참고 자료 6](https://www.youtube.com/watch?v=Q1NiZp0wSBs)
-- [참고 자료 7](https://www.youtube.com/watch?v=TFVb4ni5uVY)
-- [참고 자료 8](https://www.youtube.com/watch?v=-ggUdBjGpFw)
-- [참고 자료 9](https://en.wikipedia.org/wiki/Ideogram_(text-to-image_model))
-- [참고 자료 10](https://www.youtube.com/watch?v=KsLmhcQGUSQ)
-- [참고 자료 11](https://www.youtube.com/watch?v=plMvGHMN504)
-- [참고 자료 12](https://www.youtube.com/watch?v=UdO9tELznyQ)
-- [참고 자료 13](https://en.wikipedia.org/wiki/BrowserStack)
-- [참고 자료 14](https://www.youtube.com/@Browserbots)
-- [참고 자료 15](https://www.youtube.com/watch?v=j3bLIAEjaSE)
-- [참고 자료 16](https://www.youtube.com/watch?v=9KX6UkeiIdE)
-- [참고 자료 17](https://www.youtube.com/watch?v=bQTxINH9GbI)
-- [참고 자료 18](https://www.youtube.com/watch?v=XhG1yg1IS3A)
-- [참고 자료 19](https://www.youtube.com/watch?v=CuoBJlbknp4)
-- [참고 자료 20](https://www.youtube.com/watch?v=RL_PDX_BVxw)
-- [참고 자료 21](https://github.com/jamiepine/voicebox)
-- [참고 자료 22](https://en.wikipedia.org/wiki/LTX-2)
-- [참고 자료 23](https://www.youtube.com/watch?v=yNy5-akjFMg)
-- [참고 자료 24](https://www.youtube.com/watch?v=1hWEiNoylBM)
-- [참고 자료 25](https://en.wikipedia.org/wiki/Text-to-video_model)
-- [참고 자료 26](https://www.youtube.com/playlist?list=PLGGEd9DPh_5k)
-- [참고 자료 27](https://www.youtube.com/watch?v=bdf6BxyxCnQ)
-- [참고 자료 28](https://pinggy.io/blog/best_free_open_source_ai_image_generators_to_self_host/)
-- [참고 자료 29](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)
-- [참고 자료 30](https://github.com/mcmonkeyprojects/SwarmUI)
-- [참고 자료 31](https://www.pixelsham.com/2025/04/09/swarmui-net-a-free-open-source-modular-ai-image-generation-web-user-interface/)
-- [참고 자료 32](https://ai.miraheze.org/wiki/SwarmUI)
-- [참고 자료 33](https://www.promptquorum.com/power-local-llm/stableswarmui-review)
-- [참고 자료 34](https://en.wikipedia.org/wiki/ComfyUI)
-- [참고 자료 35](https://awesomeosai.com/self-hosted/image-generation)
-- [참고 자료 36](https://www.bestfreewebresources.com/swarmui-guide-2026)
-- [참고 자료 37](https://github.com/seanbud/Kokoro-Clipboard-TTS)
-- [참고 자료 38](https://github.com/PierrunoYT/Kokoro-TTS-Local)
-- [참고 자료 39](https://github.com/nazdridoy/kokoro-tts)
-- [참고 자료 40](https://github.com/khrasedul-dev/Local-TTS)
-- [참고 자료 41](https://github.com/dnvriend/kokoro-tts-tool)
-- [참고 자료 42](https://www.visionstory.ai/open-source/kokoro-tts)
-- [참고 자료 43](https://github.com/hexgrad/kokoro)
-- [참고 자료 44](https://localaimaster.com/blog/kokoro-tts-local-setup)
-- [참고 자료 45](https://localaimaster.com/blog/best-local-tts-models)
-- [참고 자료 46](https://www.explainx.ai/blog/kokoro-local-cpu-tts-openai-compatible-guide-2026)
-- [참고 자료 47](https://www.classcentral.com/course/youtube-the-secret-to-free-local-ai-image-generation-is-finally-here-492563)
-- [참고 자료 48](https://medium.com/@furkangozukara/the-secret-to-free-local-ai-image-generation-is-finally-here-91da73c2707e)
-- [참고 자료 49](https://www.classcentral.com/course/youtube-swarmui-free-kaggle-account-notebook-full-tutorial-sd-1-5-sdxl-sd-3-5-flux-hunyuan-skyreels-432160)
-- [참고 자료 50](https://www.youtube.com/watch?v=SNyofCxYyds)
-- [참고 자료 51](https://www.youtube.com/watch?v=T2Ulh5KHCGE)
-- [참고 자료 52](https://civitai.com/articles/21082/the-secret-to-free-local-ai-image-generation-is-finally-here)
-- [참고 자료 53](https://www.youtube.com/watch?v=iBXwCMFsuvQ)
-- [참고 자료 54](https://civitai.com/articles/5844/zero-to-hero-stable-diffusion-3-tutorial-with-amazing-swarmui-sd-web-ui-that-utilizes-comfyui)
+## GPU 한 장을 더 쓰기 전에 작업을 나누는 법
+
+긴 고해상도 출력 한 건 뒤로 썸네일 시안 열 건이 밀렸다고 하자. 시안을 기다리는 디자이너에게 중요한 값은 전체 생성량이 아니라 첫 시안을 받는 시간이다.
+
+같은 모델을 쓰는 시안끼리 모은 경우와 도착순으로 처리한 경우를 비교한다. 모델 교체 시간과 가장 오래 기다린 작업도 기록해야 시안만 빨라지고 최종본이 계속 뒤로 밀리는 상황을 발견할 수 있다.
 
 커버 이미지: [Lizzy Ofusori, Tebogo Bokaba, and Siyabonga](https://commons.wikimedia.org/w/index.php?curid=202599857) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

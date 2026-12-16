@@ -74,4 +74,10 @@ coverCredit:
 
 최종 게시까지는 구조 확인, 사실 확인, 이미지 확인, 빌드 확인을 각각 통과하도록 구성합니다. 어느 단계가 실패했는지 로그에 명확히 남으면 다음 수정이 문자열 추측 작업으로 흐르지 않습니다.
 
+## 닫힌 JSON만으로 발행을 허용하지 않는 이유
+
+이 블로그의 [응답 처리 코드](https://github.com/Jaden-CHI/lunafrost-landing/blob/6128e03/scripts/blog-output.mjs)와 [게시물 검사](https://github.com/Jaden-CHI/lunafrost-landing/blob/6128e03/scripts/blog-content.mjs)는 서로 다른 오류를 다룬다. 응답이 중간에 끊긴 것과 정상 종료된 글의 날짜가 잘못된 것은 복구 방법이 다르다.
+
+예를 들어 본문에 인용 부호가 있어도 정상적인 도구 입력이면 본문을 보존한다. 반면 2월 30일을 발행일로 받은 경우에는 날짜 필드만 바로잡을 수 있다. 두 경우 모두 처음부터 리서치를 다시 하면 같은 자료에 비용을 두 번 쓰게 된다.
+
 커버 이미지: [Wang, Tianming, Zhu Chen, Quanliang Shang, Cong Ma, Xiangyu Chen, and Enhua Xiao](https://commons.wikimedia.org/w/index.php?curid=115250264) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

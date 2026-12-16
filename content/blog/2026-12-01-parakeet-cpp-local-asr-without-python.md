@@ -17,72 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-12-01/commons-116509317.webp
 published: true
 automated: true
-sources:
-  - 'https://www.youtube.com/watch?v=-YYhDsoCQXI'
-  - 'https://www.youtube.com/watch?v=BMiP6pXZe48'
-  - 'https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html'
-  - 'https://www.youtube.com/watch?v=bRNw7BR-JrI'
-  - 'https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D'
-  - 'https://www.youtube.com/watch?v=6uTjXHkLKko'
-  - 'https://www.youtube.com/watch?v=gNd_IuuNNDs'
-  - 'https://zeroskillai.com/faceless-youtube-ai-automation/'
-  - >-
-    https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda
-  - 'https://www.youtube.com/watch?v=UdO9tELznyQ'
-  - 'https://www.youtube.com/watch?v=bu7W1xp920A&vl=bn'
-  - 'https://www.youtube.com/watch?v=gIY2NBICIN4'
-  - 'https://www.youtube.com/watch?v=CHw0wAsbBQo'
-  - 'https://www.youtube.com/watch?v=kLGGeBpiKCo'
-  - 'https://www.youtube.com/watch?v=sTUD4drYYrk'
-  - 'https://www.youtube.com/watch?v=plMvGHMN504'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Operator'
-  - 'https://www.youtube.com/watch?v=9tMjK6QwJHc'
-  - 'https://www.youtube.com/watch?v=YXd60MyW9N0'
-  - >-
-    https://www.youtube.com/watch?v=yNy5-akjFMg&xstg=CAMSEBUJ_b-oH-PhF0yjBgb_zzE%3D
-  - 'https://www.youtube.com/watch?v=JDMRCiEMfAg'
-  - 'https://www.youtube.com/watch?v=MQqEk2b2b-A'
-  - 'https://www.youtube.com/watch?v=Lw7mrsG58KY'
-  - 'https://en.wikipedia.org/wiki/LTX-2'
-  - 'https://www.youtube.com/watch?v=1hWEiNoylBM'
-  - 'https://www.youtube.com/playlist?list=PLGGEd9DPh_5k'
-  - 'https://en.wikipedia.org/wiki/LTX_Studio'
-  - 'https://github.com/groxaxo/parakeet-tdt-0.6b-v3-fastapi-openai'
-  - 'https://openwhispr.com/blog/parakeet-vs-whisper-vs-nemotron'
-  - 'https://arxiv.org/pdf/2607.14846'
-  - 'https://github.com/achetronic/parakeet'
-  - 'https://localaimaster.com/blog/local-speech-to-speech-assistant'
-  - 'https://builderai.tools/tool/parakeet-tdt'
-  - 'https://whisper.remskill.com/blog/parakeet-model'
-  - 'https://awesomeosai.com/self-hosted/speech-to-text'
-  - >-
-    https://www.creativeainews.com/articles/parakeet-cpp-nvidia-parakeet-ggml-2026/
-  - 'https://github.com/browser-act'
-  - >-
-    https://finance.yahoo.com/sectors/technology/articles/browseract-open-sources-two-ai-153600047.html
-  - >-
-    https://natlawreview.com/press-releases/browseract-open-sources-two-ai-agent-skills-giving-agents-power-use-real-web
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://github.com/browseract-ai/docs'
-  - 'https://en.wikipedia.org/wiki/BrowserStack'
-  - 'https://en.wikipedia.org/wiki/Codex_(AI_agent)'
-  - >-
-    https://www.globenewswire.com/news-release/2026/05/14/3295199/0/en/BrowserAct-Open-Sources-Two-AI-Agent-Skills-Giving-Agents-the-Power-to-Use-the-Real-Web.html
-  - 'https://vibecrowd.ai/repos/browser-act--skills'
-  - 'https://baeseokjae.github.io/posts/browseract-skills-2026/'
-  - 'https://github.com/mudler/parakeet.cpp'
-  - 'https://github.com/latentsig/parakeet.cpp'
-  - 'https://github.com/mudler/parakeet.cpp/blob/master/README.md'
-  - 'https://github.com/sizeak/parakeet.cpp'
-  - 'https://github.com/nabil6391/parakeet.cpp'
-  - 'https://github.com/pratik-saptarshi/parakeet.cpp'
-  - >-
-    https://medium.com/@hellorahulk/running-nvidia-nemotron-3-5-asr-locally-with-parakeet-cpp-and-how-it-beat-whisper-on-my-laptop-42105b504307
-  - 'https://news.creeta.com/en/parakeet-cpp-gguf-guide-2026/'
-  - 'https://github.com/mproffitt/parakeet.cpp'
-  - >-
-    https://modelslab.com/blog/audio-generation/parakeet-cpp-vs-whisper-self-hosted-asr-comparison-2026
-  - 'https://www.youtube.com/watch?v=yJ-anIAl4y8'
+sources: ["https://github.com/mudler/parakeet.cpp","https://huggingface.co/mudler/parakeet-cpp-gguf","https://localai.io","https://github.com/mudler/parakeet.cpp/blob/master/README.md"]
 editorialLane: youtube
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -243,6 +178,12 @@ Bundle GGUF를 사용하면 `--diar`와 `--sound`에 별도 파일을 지정할 
 
 ---
 
+## 전사 속도를 비교하는 두 개의 시계
+
+10분짜리 녹음을 2분에 처리했다고 가정하면 처리 시간과 음성 길이의 비율은 0.2다. 하지만 시작 준비에 30초가 걸리고 사람이 고유명사를 5분간 고치면 실제 납품까지는 7분 30초다.
+
+처음 한 파일과 연속 열 파일을 분리해 측정한다. 짧은 메모는 준비 시간이, 긴 인터뷰는 인명과 시간표시 교정이 더 큰 부담일 수 있다. 같은 언어와 녹음을 쓰지 않은 속도 수치는 순위를 매기는 데 사용하지 않는다.
+
 ## 정리
 
 `parakeet.cpp`는 whisper.cpp 사용자라면 익숙한 ggml 생태계 위에서 NVIDIA Parakeet 모델을 Python 없이 돌릴 수 있게 해 주는 프로젝트입니다. VAD·화자 분리·음향 이벤트를 하나의 명령으로 처리하는 씬 분석은 오디오 후처리 워크플로를 단순화하는 데 실용적입니다. MIT 라이선스와 Docker 이미지 지원으로 개인 프로젝트부터 소규모 팀 도구까지 진입 장벽이 낮습니다.
@@ -250,65 +191,5 @@ Bundle GGUF를 사용하면 `--diar`와 `--sound`에 별도 파일을 지정할 
 한국어 지원 여부 등 미확인 항목은 공식 저장소의 모델 테이블을 직접 확인하세요.
 
 > 📎 공식 저장소: [github.com/mudler/parakeet.cpp](https://github.com/mudler/parakeet.cpp)
-
-
-## 참고 자료
-- [참고 자료 1](https://www.youtube.com/watch?v=-YYhDsoCQXI)
-- [참고 자료 2](https://www.youtube.com/watch?v=BMiP6pXZe48)
-- [참고 자료 3](https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html)
-- [참고 자료 4](https://www.youtube.com/watch?v=bRNw7BR-JrI)
-- [참고 자료 5](https://www.youtube.com/watch?v=p_PcFsbVh6I&xstg=CAMSBhUDzO3xHw%3D%3D)
-- [참고 자료 6](https://www.youtube.com/watch?v=6uTjXHkLKko)
-- [참고 자료 7](https://www.youtube.com/watch?v=gNd_IuuNNDs)
-- [참고 자료 8](https://zeroskillai.com/faceless-youtube-ai-automation/)
-- [참고 자료 9](https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda)
-- [참고 자료 10](https://www.youtube.com/watch?v=UdO9tELznyQ)
-- [참고 자료 11](https://www.youtube.com/watch?v=bu7W1xp920A&vl=bn)
-- [참고 자료 12](https://www.youtube.com/watch?v=gIY2NBICIN4)
-- [참고 자료 13](https://www.youtube.com/watch?v=CHw0wAsbBQo)
-- [참고 자료 14](https://www.youtube.com/watch?v=kLGGeBpiKCo)
-- [참고 자료 15](https://www.youtube.com/watch?v=sTUD4drYYrk)
-- [참고 자료 16](https://www.youtube.com/watch?v=plMvGHMN504)
-- [참고 자료 17](https://en.wikipedia.org/wiki/OpenAI_Operator)
-- [참고 자료 18](https://www.youtube.com/watch?v=9tMjK6QwJHc)
-- [참고 자료 19](https://www.youtube.com/watch?v=YXd60MyW9N0)
-- [참고 자료 20](https://www.youtube.com/watch?v=yNy5-akjFMg&xstg=CAMSEBUJ_b-oH-PhF0yjBgb_zzE%3D)
-- [참고 자료 21](https://www.youtube.com/watch?v=JDMRCiEMfAg)
-- [참고 자료 22](https://www.youtube.com/watch?v=MQqEk2b2b-A)
-- [참고 자료 23](https://www.youtube.com/watch?v=Lw7mrsG58KY)
-- [참고 자료 24](https://en.wikipedia.org/wiki/LTX-2)
-- [참고 자료 25](https://www.youtube.com/watch?v=1hWEiNoylBM)
-- [참고 자료 26](https://www.youtube.com/playlist?list=PLGGEd9DPh_5k)
-- [참고 자료 27](https://en.wikipedia.org/wiki/LTX_Studio)
-- [참고 자료 28](https://github.com/groxaxo/parakeet-tdt-0.6b-v3-fastapi-openai)
-- [참고 자료 29](https://openwhispr.com/blog/parakeet-vs-whisper-vs-nemotron)
-- [참고 자료 30](https://arxiv.org/pdf/2607.14846)
-- [참고 자료 31](https://github.com/achetronic/parakeet)
-- [참고 자료 32](https://localaimaster.com/blog/local-speech-to-speech-assistant)
-- [참고 자료 33](https://builderai.tools/tool/parakeet-tdt)
-- [참고 자료 34](https://whisper.remskill.com/blog/parakeet-model)
-- [참고 자료 35](https://awesomeosai.com/self-hosted/speech-to-text)
-- [참고 자료 36](https://www.creativeainews.com/articles/parakeet-cpp-nvidia-parakeet-ggml-2026/)
-- [참고 자료 37](https://github.com/browser-act)
-- [참고 자료 38](https://finance.yahoo.com/sectors/technology/articles/browseract-open-sources-two-ai-153600047.html)
-- [참고 자료 39](https://natlawreview.com/press-releases/browseract-open-sources-two-ai-agent-skills-giving-agents-power-use-real-web)
-- [참고 자료 40](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 41](https://github.com/browseract-ai/docs)
-- [참고 자료 42](https://en.wikipedia.org/wiki/BrowserStack)
-- [참고 자료 43](https://en.wikipedia.org/wiki/Codex_(AI_agent))
-- [참고 자료 44](https://www.globenewswire.com/news-release/2026/05/14/3295199/0/en/BrowserAct-Open-Sources-Two-AI-Agent-Skills-Giving-Agents-the-Power-to-Use-the-Real-Web.html)
-- [참고 자료 45](https://vibecrowd.ai/repos/browser-act--skills)
-- [참고 자료 46](https://baeseokjae.github.io/posts/browseract-skills-2026/)
-- [참고 자료 47](https://github.com/mudler/parakeet.cpp)
-- [참고 자료 48](https://github.com/latentsig/parakeet.cpp)
-- [참고 자료 49](https://github.com/mudler/parakeet.cpp/blob/master/README.md)
-- [참고 자료 50](https://github.com/sizeak/parakeet.cpp)
-- [참고 자료 51](https://github.com/nabil6391/parakeet.cpp)
-- [참고 자료 52](https://github.com/pratik-saptarshi/parakeet.cpp)
-- [참고 자료 53](https://medium.com/@hellorahulk/running-nvidia-nemotron-3-5-asr-locally-with-parakeet-cpp-and-how-it-beat-whisper-on-my-laptop-42105b504307)
-- [참고 자료 54](https://news.creeta.com/en/parakeet-cpp-gguf-guide-2026/)
-- [참고 자료 55](https://github.com/mproffitt/parakeet.cpp)
-- [참고 자료 56](https://modelslab.com/blog/audio-generation/parakeet-cpp-vs-whisper-self-hosted-asr-comparison-2026)
-- [참고 자료 57](https://www.youtube.com/watch?v=yJ-anIAl4y8)
 
 커버 이미지: [Yuri Litvinenko / 30pin](https://commons.wikimedia.org/w/index.php?curid=116509317) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

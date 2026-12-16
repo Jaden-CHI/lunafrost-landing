@@ -14,39 +14,7 @@ description: 'OpenAI Agents API 퍼블릭 베타의 핵심 기능, API 키 설�
 cover: /images/posts/openai-agents-api-guide-2026/ai-neural-inputs.webp
 published: true
 automated: true
-sources:
-  - >-
-    https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-march-2026/
-  - 'https://openai.com/index/devday-2026-recap/'
-  - >-
-    https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/
-  - >-
-    https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026/
-  - >-
-    https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-april-2026/
-  - >-
-    https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
-  - >-
-    https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006
-  - 'https://flutter.dev/blog/flutter-darts-2026-roadmap?gi=678b7871ff7a'
-  - 'https://vercel.com/i/openai-devday-2026'
-  - 'https://developers.googleblog.com/search/'
-  - 'https://developer.android.com/'
-  - 'https://developer.apple.com/news/'
-  - 'https://flutter.dev/'
-  - 'https://developer.android.com/jetpack/androidx/releases/webkit'
-  - 'https://developer.apple.com/news/releases/'
-  - 'https://developer.android.com/tools/releases/platforms'
-  - 'https://openai.com/index/introducing-apps-in-chatgpt/'
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://openai.com/index/introducing-the-agents-api/'
-  - 'https://developers.openai.com/api/docs/guides/agents'
-  - 'https://developers.openai.com/api/docs/guides/agents-api/quickstart'
-  - 'https://help.openai.com/en/articles/20001551-agents-api-beta-faq'
-  - >-
-    https://community.openai.com/t/introducing-the-agents-api-and-hosted-sandboxes/1396481
-  - 'https://developers.openai.com/cookbook/topic/agents'
-  - 'https://community.openai.com/c/announcements/6'
+sources: ["https://openai.com/index/introducing-the-agents-api/","https://developers.openai.com/api/docs/guides/agents","https://openai.com/index/devday-2026-recap/","https://developers.openai.com/api/docs/guides/agents-api/quickstart","https://help.openai.com/en/articles/20001551-agents-api-beta-faq","https://developers.openai.com/api/docs/changelog","https://community.openai.com/t/introducing-the-agents-api-and-hosted-sandboxes/1396481"]
 coverAlt: 신경망의 입력과 출력을 표현한 다채로운 입체 구조
 coverCredit:
   author: Google DeepMind / Rose Pilkington
@@ -159,35 +127,14 @@ DevDay에서 함께 소개된 GPT‑6.1 Sol은 에이전트 코딩·컴퓨터 �
 
 ---
 
+## 대화가 끊겼을 때 주문이 두 번 생기지 않으려면
+
+고객이 ‘지난 주문과 똑같이 보내 줘’라고 한 뒤 연결이 끊기는 상황을 생각해 보자. 대화에는 주문 완료 답변이 없더라도 결제 시스템에는 이미 주문이 있을 수 있다. 세션 복원만으로는 이 둘을 구분할 수 없다.
+
+주문 요청에 별도의 작업 번호를 붙이고 재연결 때 주문 시스템에서 그 번호의 상태를 조회한다. 완료면 영수증을 보여 주고, 처리 중이면 기다리며, 상태를 알 수 없으면 재주문 전에 확인을 요청한다. 평가할 때도 답변 문구보다 실제 생성된 주문 건수를 센다.
+
 ## 정리
 
 Agents API는 "에이전트 인프라를 직접 구축하지 않고 에이전트 앱을 만들고 싶은" 개발자에게 실질적인 선택지를 제공한다. Codex 하네스가 세션 관리와 모델-도구 조율을 처리하므로, 개발팀은 비즈니스 로직과 도구 설계에 집중할 수 있다. 현재 퍼블릭 베타 단계이므로 프로덕션 투입 전에 [공식 커뮤니티 공지](https://community.openai.com/t/introducing-the-agents-api-and-hosted-sandboxes/1396481)와 Changelog를 주기적으로 확인하는 것을 권장한다.
-
-## 참고 자료
-- [공식 자료 1](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-march-2026/)
-- [공식 자료 2](https://openai.com/index/devday-2026-recap/)
-- [공식 자료 3](https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/)
-- [공식 자료 4](https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026/)
-- [공식 자료 5](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-april-2026/)
-- [공식 자료 6](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/)
-- [공식 자료 7](https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006)
-- [공식 자료 8](https://flutter.dev/blog/flutter-darts-2026-roadmap?gi=678b7871ff7a)
-- [공식 자료 9](https://vercel.com/i/openai-devday-2026)
-- [공식 자료 10](https://developers.googleblog.com/search/)
-- [공식 자료 11](https://developer.android.com/)
-- [공식 자료 12](https://developer.apple.com/news/)
-- [공식 자료 13](https://flutter.dev/)
-- [공식 자료 14](https://developer.android.com/jetpack/androidx/releases/webkit)
-- [공식 자료 15](https://developer.apple.com/news/releases/)
-- [공식 자료 16](https://developer.android.com/tools/releases/platforms)
-- [공식 자료 17](https://openai.com/index/introducing-apps-in-chatgpt/)
-- [공식 자료 18](https://developers.openai.com/api/docs/changelog)
-- [공식 자료 19](https://openai.com/index/introducing-the-agents-api/)
-- [공식 자료 20](https://developers.openai.com/api/docs/guides/agents)
-- [공식 자료 21](https://developers.openai.com/api/docs/guides/agents-api/quickstart)
-- [공식 자료 22](https://help.openai.com/en/articles/20001551-agents-api-beta-faq)
-- [공식 자료 23](https://community.openai.com/t/introducing-the-agents-api-and-hosted-sandboxes/1396481)
-- [공식 자료 24](https://developers.openai.com/cookbook/topic/agents)
-- [공식 자료 25](https://community.openai.com/c/announcements/6)
 
 커버 이미지: [Google DeepMind / Rose Pilkington](https://unsplash.com/photos/a-close-up-of-a-puzzle-erunoELfh50) · [Unsplash License](https://unsplash.com/license). 본문 이해를 돕기 위한 자료 이미지이며 제품 화면은 아닙니다.

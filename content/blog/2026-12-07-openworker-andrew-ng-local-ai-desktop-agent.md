@@ -18,55 +18,7 @@ description: >-
 cover: /images/posts/daily-2026-12-07/commons-104989018.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/datnguyenquy94/news-radar/issues/1298'
-  - 'https://github.com/HuggerHustle/ai-radar/issues/413'
-  - 'https://github.com/explore'
-  - 'https://en.wikipedia.org/wiki/Gitea'
-  - 'https://en.wikipedia.org/wiki/TLDR_Pages'
-  - 'https://en.wikipedia.org/wiki/Atom_(text_editor)'
-  - 'https://gitstock.org/trending/2026-12-06'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-06'
-  - 'https://gitstock.org/trending/2026-12-07'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-05'
-  - 'https://trendshift.io/yearly'
-  - 'https://en.wikipedia.org/wiki/CrewAI'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://en.wikipedia.org/wiki/Codex_(AI_agent)'
-  - 'https://www.alextech.ai/en/news/github-digest-01-december-2026'
-  - 'https://gittrend.io/'
-  - >-
-    https://dev.to/sun_young_517829fc09d0c05/openworker-a-chinese-translation-of-andrew-ngs-agent-desktop-app-and-what-it-adds-4n06
-  - 'https://github.com/yangshun2005/openworker-cn'
-  - >-
-    https://github.com/openagents-org/openagents/blob/develop/docs/agents/openworker.md
-  - 'https://x.com/AndrewYNg/status/2080333504446108104'
-  - 'https://github.com/andrewyng/openworker/blob/main/README.md'
-  - 'https://github.com/andrewyng/openworker/blob/main/harness/README.md'
-  - 'https://toolin.ai/en/blog/openworker-andrew-ng-open-source-desktop-agent'
-  - 'https://github.com/thesysdev/skills'
-  - 'https://github.com/thesysdev'
-  - 'https://github.com/thesysdev/open-intelligent-ui/blob/main/README.md'
-  - 'https://github.com/skalingclouds/openui-thesys'
-  - 'https://github.com/roomedia/ax-trend/issues/4274'
-  - 'https://raw.githubusercontent.com/thesysdev/openui/main/README.md'
-  - 'https://en.wikipedia.org/wiki/GitHub_Copilot'
-  - 'https://gtmstacker.com/registry/tool/thesys-openui/'
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - >-
-    https://medium.com/@sudarshan-koirala/openworker-andrew-ngs-open-source-ai-coworker-that-delivers-finished-work-84509e57330c
-  - >-
-    https://dev.to/arshtechpro/openworker-andrew-ngs-local-first-ai-coworker-explained-for-developers-3hc9
-  - 'https://theaiagentindex.com/agents/openworker'
-  - 'https://moclaw.ai/blog/what-is-openworker'
-  - 'https://en.wikipedia.org/wiki/OpenClaw'
-  - >-
-    https://dibi8.com/resources/ai-tools/openworker-ai-coworker-desktop-agent-2026/
-  - >-
-    https://www.marktechpost.com/2026/07/23/andrew-ng-just-released-openworker-an-open-source-local-first-desktop-ai-coworker-that-returns-finished-deliverables-instead-of-chat/
-  - >-
-    https://mer.vin/2026/07/openworker-andrew-ngs-open-source-desktop-agent-that-delivers-finished-work/
-  - 'https://aiwiki.ai/wiki/openworker'
+sources: ["https://gitstock.org/trending/2026-12-07","https://x.com/AndrewYNg/status/2080333504446108104","https://github.com/andrewyng/openworker/blob/main/README.md","https://github.com/andrewyng/openworker/blob/main/harness/README.md","https://github.com/andrewyng/openworker"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -182,7 +134,6 @@ npx @openworkerai/openworker-harness-builder --agent copilot --project .
 
 ## 릴리스 현황과 한계
 
-[marktechpost.com(2026-07-23)](https://www.marktechpost.com/2026/07/23/andrew-ng-just-released-openworker-an-open-source-local-first-desktop-ai-coworker-that-returns-finished-deliverables-instead-of-chat/) 보도 기준으로 2026년 7월 23일 오픈 베타로 공개됐다. 2026년 10월 5일 v0.3.1이 최신 데스크톱 릴리스(2026년 11월 기준)이며, [theaiagentindex.com(2026년 11월 관측)](https://theaiagentindex.com/agents/openworker) 기준으로 GitHub 저장소 스타는 약 19,700개다. MIT 라이선스이며 유료 티어는 없다.
 
 **현시점 확인되지 않은 항목**은 명확히 구분해 둔다.
 
@@ -194,52 +145,14 @@ npx @openworkerai/openworker-harness-builder --agent copilot --project .
 
 ## 개발자·크리에이터 관점 요약
 
-OpenWorker가 흥미로운 이유는 세 가지다. 첫째, **결과물 중심 설계**다. 대화를 반복하는 대신 에이전트가 파일을 직접 쓴다. 둘째, **로컬 퍼스트 아키텍처**다. OAuth 브로커를 제외한 모든 처리가 로컬에서 일어나고, 오프라인 자격 증명 모드도 지원한다. 셋째, **멀티 에이전트 타깃 Harness SDK**다. Claude, Copilot, Cursor 등 각자의 에이전트 환경을 쓰는 팀도 하나의 스킬 정의로 함께 활용할 수 있다.
+OpenWorker가 흥미로운 이유는 세 가지다. 첫째, **결과물 중심 설계**다. 대화를 반복하는 대신 에이전트가 파일을 직접 쓴다. 둘째, **로컬 퍼스트 아키텍처**다. 연결한 모델과 외부 서비스에 따라 데이터 전송 범위가 달라지며, 오프라인 자격 증명 모드도 지원한다. 셋째, **멀티 에이전트 타깃 Harness SDK**다. Claude, Copilot, Cursor 등 각자의 에이전트 환경을 쓰는 팀도 하나의 스킬 정의로 함께 활용할 수 있다.
 
 오픈 베타 단계인 만큼 프로덕션 도입 전에 직접 로컬 환경에서 검증해 볼 것을 권장한다. 소스는 [github.com/andrewyng/openworker](https://github.com/andrewyng/openworker)에 공개되어 있다.
 
+## 산출물이 ‘완성’됐다고 판단하는 기준
 
-## 참고 자료
-- [참고 자료 1](https://github.com/datnguyenquy94/news-radar/issues/1298)
-- [참고 자료 2](https://github.com/HuggerHustle/ai-radar/issues/413)
-- [참고 자료 3](https://github.com/explore)
-- [참고 자료 4](https://en.wikipedia.org/wiki/Gitea)
-- [참고 자료 5](https://en.wikipedia.org/wiki/TLDR_Pages)
-- [참고 자료 6](https://en.wikipedia.org/wiki/Atom_(text_editor))
-- [참고 자료 7](https://gitstock.org/trending/2026-12-06)
-- [참고 자료 8](https://startupcorners.com/digest/devtools-digest-2026-12-06)
-- [참고 자료 9](https://gitstock.org/trending/2026-12-07)
-- [참고 자료 10](https://startupcorners.com/digest/devtools-digest-2026-12-05)
-- [참고 자료 11](https://trendshift.io/yearly)
-- [참고 자료 12](https://en.wikipedia.org/wiki/CrewAI)
-- [참고 자료 13](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 14](https://en.wikipedia.org/wiki/Codex_(AI_agent))
-- [참고 자료 15](https://www.alextech.ai/en/news/github-digest-01-december-2026)
-- [참고 자료 16](https://gittrend.io/)
-- [참고 자료 17](https://dev.to/sun_young_517829fc09d0c05/openworker-a-chinese-translation-of-andrew-ngs-agent-desktop-app-and-what-it-adds-4n06)
-- [참고 자료 18](https://github.com/yangshun2005/openworker-cn)
-- [참고 자료 19](https://github.com/openagents-org/openagents/blob/develop/docs/agents/openworker.md)
-- [참고 자료 20](https://x.com/AndrewYNg/status/2080333504446108104)
-- [참고 자료 21](https://github.com/andrewyng/openworker/blob/main/README.md)
-- [참고 자료 22](https://github.com/andrewyng/openworker/blob/main/harness/README.md)
-- [참고 자료 23](https://toolin.ai/en/blog/openworker-andrew-ng-open-source-desktop-agent)
-- [참고 자료 24](https://github.com/thesysdev/skills)
-- [참고 자료 25](https://github.com/thesysdev)
-- [참고 자료 26](https://github.com/thesysdev/open-intelligent-ui/blob/main/README.md)
-- [참고 자료 27](https://github.com/skalingclouds/openui-thesys)
-- [참고 자료 28](https://github.com/roomedia/ax-trend/issues/4274)
-- [참고 자료 29](https://raw.githubusercontent.com/thesysdev/openui/main/README.md)
-- [참고 자료 30](https://en.wikipedia.org/wiki/GitHub_Copilot)
-- [참고 자료 31](https://gtmstacker.com/registry/tool/thesys-openui/)
-- [참고 자료 32](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 33](https://medium.com/@sudarshan-koirala/openworker-andrew-ngs-open-source-ai-coworker-that-delivers-finished-work-84509e57330c)
-- [참고 자료 34](https://dev.to/arshtechpro/openworker-andrew-ngs-local-first-ai-coworker-explained-for-developers-3hc9)
-- [참고 자료 35](https://theaiagentindex.com/agents/openworker)
-- [참고 자료 36](https://moclaw.ai/blog/what-is-openworker)
-- [참고 자료 37](https://en.wikipedia.org/wiki/OpenClaw)
-- [참고 자료 38](https://dibi8.com/resources/ai-tools/openworker-ai-coworker-desktop-agent-2026/)
-- [참고 자료 39](https://www.marktechpost.com/2026/07/23/andrew-ng-just-released-openworker-an-open-source-local-first-desktop-ai-coworker-that-returns-finished-deliverables-instead-of-chat/)
-- [참고 자료 40](https://mer.vin/2026/07/openworker-andrew-ngs-open-source-desktop-agent-that-delivers-finished-work/)
-- [참고 자료 41](https://aiwiki.ai/wiki/openworker)
+주간 매출표를 만드는 작업이라면 파일이 열린다는 것만으로는 부족하다. 가상 주문 세 건을 1만 원, 2만 원, 취소 1만 원으로 만들고 취소 건을 집계에서 제외한다는 규칙을 먼저 준다. 기대 매출은 3만 원이다.
+
+합계가 맞더라도 취소 행을 원본에서 지웠다면 검산이 어려워진다. 원본 보존, 제외 사유 표시, 계산식 유지까지 확인하고 다음 주 파일로 바꿨을 때 결과가 갱신되는지 본다.
 
 커버 이미지: [switthoft](https://commons.wikimedia.org/w/index.php?curid=104989018) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

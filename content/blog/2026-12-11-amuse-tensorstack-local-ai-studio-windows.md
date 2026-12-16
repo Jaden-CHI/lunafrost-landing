@@ -23,59 +23,7 @@ description: >-
 cover: /images/posts/daily-2026-12-11/commons-80487858.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/KTS-o7/faceless-gen'
-  - 'https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html'
-  - 'https://www.youtube.com/shorts/VPqBHw0ryL4'
-  - 'https://www.youtube.com/watch?v=ZfVcKNtQvbk'
-  - 'https://en.wikipedia.org/wiki/Kling_AI'
-  - 'https://en.wikipedia.org/wiki/Veo_(text-to-video_model)'
-  - 'https://en.wikipedia.org/wiki/NotebookLM'
-  - 'https://guaardvark.com/tutorials/video-generation/'
-  - 'https://www.youtube.com/watch?v=6PiN3Edhae4'
-  - >-
-    https://www.promptquorum.com/ko/power-local-llm/autonomous-local-agents-actually-work
-  - 'https://brightdata.com/blog/ai/best-agent-browsers'
-  - 'https://techsilo.landlord77.com/entry/local-ai-agent-pc-guide-2026'
-  - 'https://en.wikipedia.org/wiki/List_of_AI-assisted_software_development_tools'
-  - 'https://en.wikipedia.org/wiki/ESTsoft'
-  - 'https://en.wikipedia.org/wiki/Google_AI_Studio'
-  - 'https://en.wikipedia.org/wiki/AI_browser'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://www.youtube.com/watch?v=gIY2NBICIN4'
-  - 'https://github.com/starg2/AmuseAI'
-  - 'https://github.com/saddam213/TensorStack'
-  - 'https://huggingface.co/TensorStack/Amuse'
-  - 'https://github.com/TensorStack-AI/AmuseAI'
-  - 'https://www.nemovideo.com/model/amuse-ai'
-  - 'https://gitcode.com/gh_mirrors/am/AmuseAI'
-  - 'https://www.tensorstack.ai/'
-  - 'https://www.tensorstack.ai/amuse.html'
-  - 'https://www.amuse-ai.com/'
-  - 'https://github.com/rajkumarb5285/Faceless-Youtube-automation-'
-  - 'https://github.com/KTS-o7'
-  - 'https://github.com/DemonMMM/faceless-video-gen-from-local'
-  - 'https://github.com/YT-Wizards/faceless-studio-guide'
-  - 'https://github.com/Star-DreamDev/faceless-youtube-factory'
-  - 'https://github.com/pyaralucky/Faceless-'
-  - 'https://github.com/jjasnek-ops/awesome-faceless'
-  - 'https://github.com/SamurAIGPT/AI-Faceless-Video-Generator'
-  - 'https://www.youtube.com/watch?v=sSmk08ZqQlE'
-  - 'https://www.youtube.com/watch?v=NKY2JfsWT8g'
-  - 'https://en.wikipedia.org/wiki/Amuse_Inc.'
-  - 'https://www.youtube.com/watch?v=Kp7h3DvgVd8'
-  - 'https://www.youtube.com/watch?v=plG4tcXfEh8'
-  - 'https://www.youtube.com/watch?v=WCkaGD1CQDI'
-  - 'https://www.youtube.com/watch?v=N-s0cEsXkY4'
-  - 'https://www.youtube.com/watch?v=CWjy88yuBvk'
-  - >-
-    https://huggingface.co/datasets/santhosh27k/wan2gp-studio/blob/main/docs/CHANGELOG.md
-  - 'https://github.com/deepbeepmeep/WanGP/blob/main/docs/CHANGELOG.md'
-  - 'https://github.com/saddam213/AmuseAI/releases'
-  - 'https://note.com/chic_sage5875/n/nc81cdf4229c3?hl=en'
-  - 'https://github.com/saddam213/AmuseAI'
-  - 'https://github.com/timoncool/ACE-Step-Studio/blob/main/CHANGELOG.md'
-  - 'https://en.wikipedia.org/wiki/OpenAI_o3'
+sources: ["https://www.amuse-ai.com/","https://github.com/saddam213/TensorStack","https://github.com/saddam213/AmuseAI","https://www.tensorstack.ai/amuse.html","https://github.com/saddam213/AmuseAI/releases"]
 editorialLane: youtube
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -210,63 +158,16 @@ git clone https://github.com/saddam213/AmuseAI.git
 
 ---
 
+## 로컬 이미지 생성이 내 PC에 맞는지 비교하기
+
+같은 프롬프트와 해상도에서 첫 실행 준비 시간, 두 번째 이미지가 나올 때까지의 시간, 동시에 열어 둔 편집기의 반응을 기록한다. 가능하면 모델과 시드도 고정한다. 처음 내려받는 시간은 반복 생성 시간에 섞지 않는다.
+
+하루에 한 장을 만드는 사람은 시작부터 저장까지의 시간이, 여러 시안을 만드는 사람은 열 장 중 실제로 선택한 수가 더 중요하다. 후보를 고르고 보정한 시간까지 포함해야 작업 전체의 이득을 판단할 수 있다.
+
 ## 정리
 
 Amuse는 ComfyUI, 별도 TTS 앱, 음악 생성 파이프라인을 각각 운영하는 대신, 단일 Windows UI에서 이미지·영상·음악·음성·LLM을 모두 로컬로 처리하고 싶은 개발자와 크리에이터에게 현실적인 선택지다. 클라우드 의존 없이 데이터가 로컬에 머문다는 점도 프라이버시 측면에서 메리트다.
 
 다만 현재 **Windows 전용**이고 영상·대형 모델에는 VRAM 16 GB 이상이 필요하며, v4.0.0과 v3.8.7의 출처 간 버전 표기 불일치가 있으므로 설치 전 [GitHub Releases](https://github.com/saddam213/AmuseAI/releases)를 직접 확인하는 것이 안전하다.
-
-
-## 참고 자료
-- [참고 자료 1](https://github.com/KTS-o7/faceless-gen)
-- [참고 자료 2](https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html)
-- [참고 자료 3](https://www.youtube.com/shorts/VPqBHw0ryL4)
-- [참고 자료 4](https://www.youtube.com/watch?v=ZfVcKNtQvbk)
-- [참고 자료 5](https://en.wikipedia.org/wiki/Kling_AI)
-- [참고 자료 6](https://en.wikipedia.org/wiki/Veo_(text-to-video_model))
-- [참고 자료 7](https://en.wikipedia.org/wiki/NotebookLM)
-- [참고 자료 8](https://guaardvark.com/tutorials/video-generation/)
-- [참고 자료 9](https://www.youtube.com/watch?v=6PiN3Edhae4)
-- [참고 자료 10](https://www.promptquorum.com/ko/power-local-llm/autonomous-local-agents-actually-work)
-- [참고 자료 11](https://brightdata.com/blog/ai/best-agent-browsers)
-- [참고 자료 12](https://techsilo.landlord77.com/entry/local-ai-agent-pc-guide-2026)
-- [참고 자료 13](https://en.wikipedia.org/wiki/List_of_AI-assisted_software_development_tools)
-- [참고 자료 14](https://en.wikipedia.org/wiki/ESTsoft)
-- [참고 자료 15](https://en.wikipedia.org/wiki/Google_AI_Studio)
-- [참고 자료 16](https://en.wikipedia.org/wiki/AI_browser)
-- [참고 자료 17](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 18](https://www.youtube.com/watch?v=gIY2NBICIN4)
-- [참고 자료 19](https://github.com/starg2/AmuseAI)
-- [참고 자료 20](https://github.com/saddam213/TensorStack)
-- [참고 자료 21](https://huggingface.co/TensorStack/Amuse)
-- [참고 자료 22](https://github.com/TensorStack-AI/AmuseAI)
-- [참고 자료 23](https://www.nemovideo.com/model/amuse-ai)
-- [참고 자료 24](https://gitcode.com/gh_mirrors/am/AmuseAI)
-- [참고 자료 25](https://www.tensorstack.ai/)
-- [참고 자료 26](https://www.tensorstack.ai/amuse.html)
-- [참고 자료 27](https://www.amuse-ai.com/)
-- [참고 자료 28](https://github.com/rajkumarb5285/Faceless-Youtube-automation-)
-- [참고 자료 29](https://github.com/KTS-o7)
-- [참고 자료 30](https://github.com/DemonMMM/faceless-video-gen-from-local)
-- [참고 자료 31](https://github.com/YT-Wizards/faceless-studio-guide)
-- [참고 자료 32](https://github.com/Star-DreamDev/faceless-youtube-factory)
-- [참고 자료 33](https://github.com/pyaralucky/Faceless-)
-- [참고 자료 34](https://github.com/jjasnek-ops/awesome-faceless)
-- [참고 자료 35](https://github.com/SamurAIGPT/AI-Faceless-Video-Generator)
-- [참고 자료 36](https://www.youtube.com/watch?v=sSmk08ZqQlE)
-- [참고 자료 37](https://www.youtube.com/watch?v=NKY2JfsWT8g)
-- [참고 자료 38](https://en.wikipedia.org/wiki/Amuse_Inc.)
-- [참고 자료 39](https://www.youtube.com/watch?v=Kp7h3DvgVd8)
-- [참고 자료 40](https://www.youtube.com/watch?v=plG4tcXfEh8)
-- [참고 자료 41](https://www.youtube.com/watch?v=WCkaGD1CQDI)
-- [참고 자료 42](https://www.youtube.com/watch?v=N-s0cEsXkY4)
-- [참고 자료 43](https://www.youtube.com/watch?v=CWjy88yuBvk)
-- [참고 자료 44](https://huggingface.co/datasets/santhosh27k/wan2gp-studio/blob/main/docs/CHANGELOG.md)
-- [참고 자료 45](https://github.com/deepbeepmeep/WanGP/blob/main/docs/CHANGELOG.md)
-- [참고 자료 46](https://github.com/saddam213/AmuseAI/releases)
-- [참고 자료 47](https://note.com/chic_sage5875/n/nc81cdf4229c3?hl=en)
-- [참고 자료 48](https://github.com/saddam213/AmuseAI)
-- [참고 자료 49](https://github.com/timoncool/ACE-Step-Studio/blob/main/CHANGELOG.md)
-- [참고 자료 50](https://en.wikipedia.org/wiki/OpenAI_o3)
 
 커버 이미지: [Don DeBold from San Jose, CA, USA](https://commons.wikimedia.org/w/index.php?curid=80487858) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

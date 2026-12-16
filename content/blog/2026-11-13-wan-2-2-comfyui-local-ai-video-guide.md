@@ -17,68 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-13/commons-195948357.webp
 published: true
 automated: true
-sources:
-  - 'https://github.com/mudler/LocalAI'
-  - 'https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html'
-  - 'https://en.wikipedia.org/wiki/LTX-2'
-  - 'https://localai.io/docs/features/video-generation/index.html'
-  - 'https://localai.io/docs/features/video-generation/'
-  - 'https://localaimaster.com/blog/local-ai-video-generation'
-  - 'https://techiehub.blog/best-local-ai-video-generator/'
-  - 'https://zeroskillai.com/faceless-youtube-ai-automation/'
-  - 'https://hardwarepedia.com/blog/local-ai-image-video-generation-guide-2026'
-  - 'https://brunch.co.kr/@skychang44/698'
-  - 'https://www.youtube.com/watch?v=ZPx3Kn-SDck'
-  - >-
-    https://www.gpters.org/nocode/post/images-videos-narration-even-htZizFfXxBGRumE
-  - 'https://www.gpters.org/media/post/ainocode-too-can-become-aOqnnTkroIs0OQS'
-  - 'https://imaginevid.io/ko/blog/make-youtube-shorts-with-ai'
-  - >-
-    https://word.toy0727.co.kr/2026%EB%85%84-%EC%B5%9C%EC%8B%A0-ai-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%B0%8F-%EC%98%81%EC%83%81-%EC%83%9D%EC%84%B1%ED%88%B4-%EA%B8%B0%EB%8A%A5-%EB%B9%84%EA%B5%90%EC%99%80-%EC%A0%9C%EC%9E%91-%EA%B0%80/
-  - 'https://pxz.ai/ko/blog/how-to-create-youtube-videos-with-ai'
-  - 'https://openart.ai/blog/ai-youtube-channel-ideas/'
-  - >-
-    https://apps.apple.com/us/app/ai-%EB%B9%84%EB%94%94%EC%98%A4-%EC%83%9D%EC%84%B1%EA%B8%B0-%ED%85%8D%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A1%9C-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91/id6751633020?l=ko
-  - 'https://github.com/Comfy-Org/ComfyUI/discussions/13660'
-  - 'https://github.com/Comfy-Org/ComfyUI-Manager/discussions/2846'
-  - 'https://github.com/pawapawa007/comfyui-guide'
-  - 'https://github.com/comfy-org'
-  - 'https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/README.md'
-  - 'https://github.com/comfy-org/comfyui-manager/blob/main/glob/README.md'
-  - 'https://github.com/comfy-org/ComfyUI-Manager'
-  - 'https://en.wikipedia.org/wiki/ComfyUI'
-  - >-
-    https://github.com/ZHO-ZHO-ZHO/ComfyUI-Manager-Zh-Chinese/blob/main/README.md
-  - 'https://www.youtube.com/watch?v=rev1UOLM2-E'
-  - 'https://www.youtube.com/watch?v=Z_-cUmaK9z4'
-  - 'https://www.youtube.com/watch?v=ymjQ3KKsSHk'
-  - 'https://www.youtube.com/watch?v=baz2OFKeqSw'
-  - 'https://www.youtube.com/watch?v=QpjxFWwc9zw'
-  - 'https://www.youtube.com/watch?v=YZTvL8C_xz4'
-  - 'https://www.youtube.com/watch?v=kDgOhDQZMy0'
-  - 'https://www.youtube.com/watch?v=SVDKYwt-DBg'
-  - 'https://www.mindstudio.ai/models/wan-2-2'
-  - >-
-    https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B/blob/main/README_en.md
-  - 'https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md'
-  - 'https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-InP/blob/main/README_en.md'
-  - >-
-    https://huggingface.co/Wan-AI/Wan2.2-S2V-14B/blob/314f4779dae5684c5a3b08d5236c2cd9c14577b4/README.md
-  - 'https://en.wikipedia.org/wiki/Qwen'
-  - 'https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B/raw/main/README.md'
-  - 'https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B/blob/main/README.md'
-  - >-
-    https://tech-now.io/en/blogs/alibaba-wan-2-2-the-open-source-ai-video-model-that-aims-to-democratize-cinematic-creation/
-  - 'https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/main/README.md'
-  - 'https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B'
-  - 'https://docs.comfy.org/tutorials/video/wan/wan2_2'
-  - 'https://www.youtube.com/watch?v=6XL6cJipSsc'
-  - >-
-    https://www.stablediffusiontutorials.com/2025/08/wan-2.2-video-generation.html
-  - 'https://localaimaster.com/blog/wan-video-generation-guide'
-  - 'https://offlinecreator.com/tool/comfyui/for/video-generation'
-  - 'https://www.sozee.ai/resources/uncensored-ai-video-generator-workflow/'
-  - 'https://papayabytes.substack.com/p/guide-comfyui-and-wan-22-image-to'
+sources: ["https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B","https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B","https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-InP","https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/main/README.md","https://docs.comfy.org/tutorials/video/wan/wan2_2","https://github.com/comfy-org/ComfyUI-Manager","https://github.com/Wan-Video/Wan2.2","https://github.com/Comfy-Org/ComfyUI/discussions/13660"]
 editorialLane: youtube
 recoveredAt: '2026-11-14T02:06:24.587Z'
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
@@ -211,60 +150,10 @@ ModelScope CLI도 동일하게 지원됩니다.
 
 추가 확인이 필요하다면 [공식 GitHub Issues](https://github.com/Wan-Video/Wan2.2)와 [ComfyUI Discussions](https://github.com/Comfy-Org/ComfyUI/discussions/13660)를 참고하세요.
 
+## 첫 시험에서는 카메라와 피사체 중 하나만 움직이기
 
-## 참고 자료
-- [참고 자료 1](https://github.com/mudler/LocalAI)
-- [참고 자료 2](https://locallyuncensored.com/blog/local-ai-image-and-video-generator.html)
-- [참고 자료 3](https://en.wikipedia.org/wiki/LTX-2)
-- [참고 자료 4](https://localai.io/docs/features/video-generation/index.html)
-- [참고 자료 5](https://localai.io/docs/features/video-generation/)
-- [참고 자료 6](https://localaimaster.com/blog/local-ai-video-generation)
-- [참고 자료 7](https://techiehub.blog/best-local-ai-video-generator/)
-- [참고 자료 8](https://zeroskillai.com/faceless-youtube-ai-automation/)
-- [참고 자료 9](https://hardwarepedia.com/blog/local-ai-image-video-generation-guide-2026)
-- [참고 자료 10](https://brunch.co.kr/@skychang44/698)
-- [참고 자료 11](https://www.youtube.com/watch?v=ZPx3Kn-SDck)
-- [참고 자료 12](https://www.gpters.org/nocode/post/images-videos-narration-even-htZizFfXxBGRumE)
-- [참고 자료 13](https://www.gpters.org/media/post/ainocode-too-can-become-aOqnnTkroIs0OQS)
-- [참고 자료 14](https://imaginevid.io/ko/blog/make-youtube-shorts-with-ai)
-- [참고 자료 15](https://word.toy0727.co.kr/2026%EB%85%84-%EC%B5%9C%EC%8B%A0-ai-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%B0%8F-%EC%98%81%EC%83%81-%EC%83%9D%EC%84%B1%ED%88%B4-%EA%B8%B0%EB%8A%A5-%EB%B9%84%EA%B5%90%EC%99%80-%EC%A0%9C%EC%9E%91-%EA%B0%80/)
-- [참고 자료 16](https://pxz.ai/ko/blog/how-to-create-youtube-videos-with-ai)
-- [참고 자료 17](https://openart.ai/blog/ai-youtube-channel-ideas/)
-- [참고 자료 18](https://apps.apple.com/us/app/ai-%EB%B9%84%EB%94%94%EC%98%A4-%EC%83%9D%EC%84%B1%EA%B8%B0-%ED%85%8D%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%A1%9C-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91/id6751633020?l=ko)
-- [참고 자료 19](https://github.com/Comfy-Org/ComfyUI/discussions/13660)
-- [참고 자료 20](https://github.com/Comfy-Org/ComfyUI-Manager/discussions/2846)
-- [참고 자료 21](https://github.com/pawapawa007/comfyui-guide)
-- [참고 자료 22](https://github.com/comfy-org)
-- [참고 자료 23](https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/README.md)
-- [참고 자료 24](https://github.com/comfy-org/comfyui-manager/blob/main/glob/README.md)
-- [참고 자료 25](https://github.com/comfy-org/ComfyUI-Manager)
-- [참고 자료 26](https://en.wikipedia.org/wiki/ComfyUI)
-- [참고 자료 27](https://github.com/ZHO-ZHO-ZHO/ComfyUI-Manager-Zh-Chinese/blob/main/README.md)
-- [참고 자료 28](https://www.youtube.com/watch?v=rev1UOLM2-E)
-- [참고 자료 29](https://www.youtube.com/watch?v=Z_-cUmaK9z4)
-- [참고 자료 30](https://www.youtube.com/watch?v=ymjQ3KKsSHk)
-- [참고 자료 31](https://www.youtube.com/watch?v=baz2OFKeqSw)
-- [참고 자료 32](https://www.youtube.com/watch?v=QpjxFWwc9zw)
-- [참고 자료 33](https://www.youtube.com/watch?v=YZTvL8C_xz4)
-- [참고 자료 34](https://www.youtube.com/watch?v=kDgOhDQZMy0)
-- [참고 자료 35](https://www.youtube.com/watch?v=SVDKYwt-DBg)
-- [참고 자료 36](https://www.mindstudio.ai/models/wan-2-2)
-- [참고 자료 37](https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B/blob/main/README_en.md)
-- [참고 자료 38](https://huggingface.co/Comfy-Org/Wan-2.2/blob/main/README.md)
-- [참고 자료 39](https://huggingface.co/alibaba-pai/Wan2.2-Fun-5B-InP/blob/main/README_en.md)
-- [참고 자료 40](https://huggingface.co/Wan-AI/Wan2.2-S2V-14B/blob/314f4779dae5684c5a3b08d5236c2cd9c14577b4/README.md)
-- [참고 자료 41](https://en.wikipedia.org/wiki/Qwen)
-- [참고 자료 42](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B/raw/main/README.md)
-- [참고 자료 43](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B/blob/main/README.md)
-- [참고 자료 44](https://tech-now.io/en/blogs/alibaba-wan-2-2-the-open-source-ai-video-model-that-aims-to-democratize-cinematic-creation/)
-- [참고 자료 45](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/main/README.md)
-- [참고 자료 46](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B)
-- [참고 자료 47](https://docs.comfy.org/tutorials/video/wan/wan2_2)
-- [참고 자료 48](https://www.youtube.com/watch?v=6XL6cJipSsc)
-- [참고 자료 49](https://www.stablediffusiontutorials.com/2025/08/wan-2.2-video-generation.html)
-- [참고 자료 50](https://localaimaster.com/blog/wan-video-generation-guide)
-- [참고 자료 51](https://offlinecreator.com/tool/comfyui/for/video-generation)
-- [참고 자료 52](https://www.sozee.ai/resources/uncensored-ai-video-generator-workflow/)
-- [참고 자료 53](https://papayabytes.substack.com/p/guide-comfyui-and-wan-22-image-to)
+제품 사진을 짧은 영상으로 만들 때 ‘카메라가 돌면서 상자가 열리는 장면’을 한꺼번에 요청하면 글자가 깨진 원인을 찾기 어렵다. 카메라를 고정한 버전과 상자를 닫아 둔 버전을 먼저 나눠 만든다.
+
+첫 프레임과 마지막 프레임뿐 아니라 움직임이 가장 큰 중간 프레임을 대조한다. 제품명 보존이 필수라면 글자가 뒤집힌 컷은 제외하고 로고를 편집 단계에서 별도로 얹는 방법과 비교한다.
 
 커버 이미지: [Shixart1985](https://commons.wikimedia.org/w/index.php?curid=195948357) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

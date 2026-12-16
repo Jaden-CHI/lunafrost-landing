@@ -16,64 +16,7 @@ description: >-
 cover: /images/posts/daily-2026-12-13/commons-84529171.webp
 published: true
 automated: true
-sources:
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://momenticmarketing.com/ai-updates'
-  - >-
-    https://headlinesbriefing.substack.com/p/developer-and-ai-thursday-december-5cb
-  - >-
-    https://www.thehansindia.com/tech/upcoming-ai-updates-in-december-2026-google-openai-and-more-1147442
-  - 'https://releasebot.io/updates/anthropic/claude-developer-platform'
-  - >-
-    https://worldattention.com/stories/december-2026-major-technology-firms-ai-product-launches-5612fadadf
-  - 'https://iadecider.com/ai-news/2026/12'
-  - 'https://www.boutlet.io/posts/cmxacivff01u610o1gbsbnsra'
-  - >-
-    https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-november-28-december-4-2026
-  - 'https://developers.openai.com/api/docs/changelog'
-  - 'https://en.wikipedia.org/wiki/GPT-5.5'
-  - 'https://en.wikipedia.org/wiki/GPT-5.2'
-  - 'https://en.wikipedia.org/wiki/OpenAI_o3'
-  - 'https://en.wikipedia.org/wiki/Claude_(language_model)'
-  - 'https://en.wikipedia.org/wiki/OpenAI_o1'
-  - 'https://github.com/sahuagin/mu/issues/831'
-  - 'https://docs.anthropic.com/en/release-notes/api'
-  - >-
-    https://hidekazu-konishi.com/entry/who_holds_a_running_tool_call_on_claude.html
-  - 'https://releasebot.io/updates/anthropic'
-  - 'https://releasebot.io/updates/anthropic/claude'
-  - 'https://cellcog.ai/blog/claude-async-tools/'
-  - 'https://claude.com/resources/articles/async-tools'
-  - 'https://x.com/ClaudeDevs/status/2130763921577726006'
-  - 'https://ihacloud.co/blog/ai-model-news-10-december-2026'
-  - 'https://developers.openai.com/api/docs/deprecations'
-  - >-
-    https://dev.to/prajwalsaggurthi/openai-shuts-down-gpt-5-and-o3-on-11-december-what-breaks-and-the-tts-1-gpt-4o-and-whisper-1-11eo
-  - >-
-    https://dev.to/ovulab/gpt-5-shuts-down-tomorrow-your-bill-jumps-4x-unless-you-switch-now-536n
-  - 'https://tecadmin.net/openai-gpt-5-o3-shutdown-december-2026/'
-  - >-
-    https://dev.to/paullovelace/openai-shuts-down-gpt-5-and-o3-in-the-api-today-the-migration-map-and-price-changes-2cdf
-  - 'https://en.wikipedia.org/wiki/GPT-4o'
-  - 'https://bearly.ai/guides/ai-model-deprecations'
-  - 'https://en.wikipedia.org/wiki/GPT-4.5'
-  - 'https://www.edgefirm.io/news/openai-gpt-5-o3-api-shutdown-december-2026'
-  - >-
-    https://dev.to/jimclydegm/anthropics-claude-async-tools-a-developer-guide-3nb8
-  - 'https://platform.claude.com/docs/en/managed-agents/async-tools'
-  - 'https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools'
-  - >-
-    https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/
-  - >-
-    https://ashutoshai.com/ai-compass/2026/12/09/anthropic-claude-async-tools-messages-api/
-  - 'https://news.sulat.com/2026/12/10/claude-async-tools/'
-  - >-
-    https://i10x.ai/news/claude-async-tools-wait-tool-running-results-timeouts-approvals
-  - >-
-    https://www.techtimes.com/articles/332495/20261211/anthropic-launches-claude-async-tools-agents-work-while-slow-jobs-run-developers-enforce-timeouts.htm
-  - >-
-    https://opentools.ai/news/claude-async-tools-managed-agents-permission-policies-pause-guide
-  - 'https://techbytes.app/posts/keep-agents-working-while-they-wait-for-tools/'
+sources: ["https://docs.anthropic.com/en/release-notes/api","https://claude.com/resources/articles/async-tools","https://platform.claude.com/docs/en/managed-agents/async-tools","https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"]
 editorialLane: updates
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -95,7 +38,6 @@ coverCredit:
     San Angelo, Texas, United States
   changes: Resized and converted to WebP
 ---
-
 > **TL;DR** — 2026년 12월 9일, Anthropic이 Messages API에 Async Tools를 GA(정식 출시)했다. Claude가 느린 툴 호출 결과를 기다리는 동안 멈추지 않고 다른 작업을 계속할 수 있게 된다. 기존 통합 코드의 툴 응답 방식이 바뀌므로 전환 전에 반드시 코드 검토가 필요하다.
 
 ---
@@ -197,54 +139,14 @@ coverCredit:
 
 ---
 
+## 먼저 끝난 작업이 최신 요청은 아니다
+
+사용자가 서울 날씨를 묻고 곧바로 부산으로 정정했다고 하자. 부산 조회가 먼저 끝나고 서울 결과가 뒤늦게 오면 완료 순서대로 덮어쓰는 화면에는 서울이 남는다.
+
+도구 호출 ID와 사용자 요청의 수정 번호를 함께 보관한다. 서울 결과는 해당 호출의 완료로 기록하되 현재 카드에는 부산 결과만 표시한다. 로그에는 두 작업이 모두 성공했어도 최종 화면이 틀릴 수 있다는 점이 핵심이다.
+
 ## 정리
 
 Async Tools는 에이전트 툴 호출 아키텍처를 블로킹에서 비블로킹으로 바꾸는 프로토콜 변경이다. 단순히 성능을 올리는 튜닝이 아니라, 애플리케이션이 중간 상태(`status: "running"`)를 명시적으로 관리해야 하는 방식으로 인터페이스 자체가 달라진다. 느린 외부 작업과 Claude를 함께 엮는 에이전트를 운영 중이라면 [공식 문서](https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools)에서 제약 목록을 먼저 확인하고 마이그레이션 계획을 세우는 것이 순서다.
-
-
-## 참고 자료
-- [참고 자료 1](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 2](https://momenticmarketing.com/ai-updates)
-- [참고 자료 3](https://headlinesbriefing.substack.com/p/developer-and-ai-thursday-december-5cb)
-- [참고 자료 4](https://www.thehansindia.com/tech/upcoming-ai-updates-in-december-2026-google-openai-and-more-1147442)
-- [참고 자료 5](https://releasebot.io/updates/anthropic/claude-developer-platform)
-- [참고 자료 6](https://worldattention.com/stories/december-2026-major-technology-firms-ai-product-launches-5612fadadf)
-- [참고 자료 7](https://iadecider.com/ai-news/2026/12)
-- [참고 자료 8](https://www.boutlet.io/posts/cmxacivff01u610o1gbsbnsra)
-- [참고 자료 9](https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-november-28-december-4-2026)
-- [참고 자료 10](https://developers.openai.com/api/docs/changelog)
-- [참고 자료 11](https://en.wikipedia.org/wiki/GPT-5.5)
-- [참고 자료 12](https://en.wikipedia.org/wiki/GPT-5.2)
-- [참고 자료 13](https://en.wikipedia.org/wiki/OpenAI_o3)
-- [참고 자료 14](https://en.wikipedia.org/wiki/Claude_(language_model))
-- [참고 자료 15](https://en.wikipedia.org/wiki/OpenAI_o1)
-- [참고 자료 16](https://github.com/sahuagin/mu/issues/831)
-- [참고 자료 17](https://docs.anthropic.com/en/release-notes/api)
-- [참고 자료 18](https://hidekazu-konishi.com/entry/who_holds_a_running_tool_call_on_claude.html)
-- [참고 자료 19](https://releasebot.io/updates/anthropic)
-- [참고 자료 20](https://releasebot.io/updates/anthropic/claude)
-- [참고 자료 21](https://cellcog.ai/blog/claude-async-tools/)
-- [참고 자료 22](https://claude.com/resources/articles/async-tools)
-- [참고 자료 23](https://x.com/ClaudeDevs/status/2130763921577726006)
-- [참고 자료 24](https://ihacloud.co/blog/ai-model-news-10-december-2026)
-- [참고 자료 25](https://developers.openai.com/api/docs/deprecations)
-- [참고 자료 26](https://dev.to/prajwalsaggurthi/openai-shuts-down-gpt-5-and-o3-on-11-december-what-breaks-and-the-tts-1-gpt-4o-and-whisper-1-11eo)
-- [참고 자료 27](https://dev.to/ovulab/gpt-5-shuts-down-tomorrow-your-bill-jumps-4x-unless-you-switch-now-536n)
-- [참고 자료 28](https://tecadmin.net/openai-gpt-5-o3-shutdown-december-2026/)
-- [참고 자료 29](https://dev.to/paullovelace/openai-shuts-down-gpt-5-and-o3-in-the-api-today-the-migration-map-and-price-changes-2cdf)
-- [참고 자료 30](https://en.wikipedia.org/wiki/GPT-4o)
-- [참고 자료 31](https://bearly.ai/guides/ai-model-deprecations)
-- [참고 자료 32](https://en.wikipedia.org/wiki/GPT-4.5)
-- [참고 자료 33](https://www.edgefirm.io/news/openai-gpt-5-o3-api-shutdown-december-2026)
-- [참고 자료 34](https://dev.to/jimclydegm/anthropics-claude-async-tools-a-developer-guide-3nb8)
-- [참고 자료 35](https://platform.claude.com/docs/en/managed-agents/async-tools)
-- [참고 자료 36](https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools)
-- [참고 자료 37](https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/)
-- [참고 자료 38](https://ashutoshai.com/ai-compass/2026/12/09/anthropic-claude-async-tools-messages-api/)
-- [참고 자료 39](https://news.sulat.com/2026/12/10/claude-async-tools/)
-- [참고 자료 40](https://i10x.ai/news/claude-async-tools-wait-tool-running-results-timeouts-approvals)
-- [참고 자료 41](https://www.techtimes.com/articles/332495/20261211/anthropic-launches-claude-async-tools-agents-work-while-slow-jobs-run-developers-enforce-timeouts.htm)
-- [참고 자료 42](https://opentools.ai/news/claude-async-tools-managed-agents-permission-policies-pause-guide)
-- [참고 자료 43](https://techbytes.app/posts/keep-agents-working-while-they-wait-for-tools/)
 
 커버 이미지: [Jonathan Cutrer from San Angelo, Texas, United States](https://commons.wikimedia.org/w/index.php?curid=84529171) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

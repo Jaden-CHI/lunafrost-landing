@@ -17,59 +17,7 @@ description: >-
 cover: /images/posts/daily-2026-11-17/commons-192966211.webp
 published: true
 automated: true
-sources:
-  - >-
-    https://medium.com/@ayeshha2398/5-ai-video-tools-that-turned-my-gpu-into-a-private-video-studio-in-2026-9258bf8377ab
-  - 'https://en.wikipedia.org/wiki/LTX_Studio'
-  - 'https://en.wikipedia.org/wiki/Leonardo.ai'
-  - 'https://en.wikipedia.org/wiki/LTX_(text-to-video_model)'
-  - 'https://en.wikipedia.org/wiki/LTX-2'
-  - 'https://www.youtube.com/watch?v=mTLVWgLa_S4'
-  - 'https://www.youtube.com/watch?v=SVbhqQ9X9Do'
-  - 'https://ltx.io/model/capabilities/audio-generation'
-  - >-
-    https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Its-Finally-Here-The-First-TRUE-Open-Source-AI-Video-and-Audio-Generator
-  - 'https://www.youtube.com/watch?v=eEkbIvwfXw0'
-  - 'https://en.wikipedia.org/wiki/AI_browser'
-  - 'https://www.youtube.com/watch?v=juJhhmrtJTY'
-  - 'https://en.wikipedia.org/wiki/BrowserStack'
-  - 'https://www.youtube.com/shorts/V58GblANav8'
-  - 'https://www.youtube.com/watch?v=tRTDrzWu95U'
-  - 'https://www.youtube.com/watch?v=k9X7kaheMxo'
-  - 'https://www.youtube.com/@Browserbots'
-  - 'https://en.wikipedia.org/wiki/ChatGPT'
-  - 'https://en.wikipedia.org/wiki/Cursor_(code_editor)'
-  - >-
-    https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Ovi-Generate-Videos-With-Audio-Like-VEO-3-or-SORA-2-Run-Locally-Open-Source-for-Free
-  - 'https://en.wikipedia.org/wiki/Kling_AI'
-  - 'https://www.youtube.com/watch?v=6SNgxL6mKnQ'
-  - 'https://www.youtube.com/watch?v=NZ0OtgBMing'
-  - 'https://www.youtube.com/watch?v=jCWPqTDgplk'
-  - 'https://www.youtube.com/watch?v=LzPbjWZjPVA'
-  - 'https://www.youtube.com/watch?v=1jDEZGjvXbk'
-  - 'https://www.youtube.com/watch?v=PfdnYe2690E'
-  - 'https://www.youtube.com/watch?v=BJIKdZGJA5s'
-  - 'https://www.youtube.com/watch?v=syrQHW6pnto'
-  - 'https://www.youtube.com/watch?v=1mbr32JXMYU'
-  - 'https://www.youtube.com/watch?v=Yof1n5Qvtu0'
-  - 'https://www.youtube.com/watch?v=N6dAAXULoDQ'
-  - 'https://gigazine.net/gsc_news/en/20251023-character-ai-ovi/'
-  - 'https://vidofy.ai/en/models/ovi'
-  - 'https://ovi-ai.org/'
-  - 'https://en.wikipedia.org/wiki/Text-to-video_model'
-  - 'https://en.wikipedia.org/wiki/Civitai'
-  - 'https://magiclight.ai/academy/ovi-ai-review/'
-  - 'https://hatchworks.com/blog/ai-agents/n8n-guide/'
-  - 'https://automationatlas.io/tools/n8n/'
-  - 'https://en.wikipedia.org/wiki/N8n'
-  - 'https://github.com/n8n-io/n8n'
-  - 'https://docs.n8n.io/advanced-ai/'
-  - 'https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit'
-  - 'https://ecn-apps.com/pages/articles/n8n-workflow-automation-guide-2026.html'
-  - >-
-    https://community.n8n.io/t/introducing-the-ai-assistant-the-workflow-building-agent-inside-n8n/302667?tl=en
-  - >-
-    https://aiunpacker.com/blog/complete-guide-to-ai-workflow-automation-with-n8n
+sources: ["https://en.wikipedia.org/wiki/N8n","https://github.com/n8n-io/n8n","https://n8n.io/integrations","https://docs.n8n.io/advanced-ai/","https://n8n.io/pricing","https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit"]
 editorialLane: youtube
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -174,6 +122,12 @@ RAG 챗봇과 LLM 중심 워크플로에 특화된 Dify와 달리, n8n은 **앱 
 
 ---
 
+## 같은 문의가 두 번 들어오는 경우의 분기
+
+문의 번호 417을 저장한 직후 알림 전송이 실패했다고 하자. 전체 흐름을 다시 돌리면 고객 카드가 두 장 생긴다. 문의 번호로 원래 카드를 찾고 저장 상태와 알림 상태를 따로 읽는다.
+
+카드가 있고 알림만 미완료라면 알림 단계부터 재개한다. 반면 새 답글이 같은 문의 번호로 들어오는 서비스라면 답글 ID까지 포함해야 정상 후속 메시지를 중복으로 버리지 않는다.
+
 ## 시작 전 확인할 사항
 
 - **버전 요건**: AI 기능은 셀프호스트 n8n **v1.19.4 이상**에서 사용 가능합니다 ([공식 문서](https://docs.n8n.io/advanced-ai/)).
@@ -184,55 +138,5 @@ RAG 챗봇과 LLM 중심 워크플로에 특화된 Dify와 달리, n8n은 **앱 
 ---
 
 n8n은 클라우드 SaaS에 데이터를 올리기 꺼려지는 팀, 또는 Zapier 비용을 줄이면서 AI 자동화를 직접 통제하고 싶은 개발자에게 실질적인 대안입니다. fair-code 모델 덕분에 소스를 직접 수정하거나 커스텀 노드를 추가하는 것도 가능합니다. AI Starter Kit의 Docker Compose 한 번 실행으로 로컬 환경을 빠르게 띄워 볼 수 있으니, 셀프호스트 AI 파이프라인을 검토 중이라면 출발점으로 삼아볼 만합니다.
-
-
-## 참고 자료
-- [참고 자료 1](https://medium.com/@ayeshha2398/5-ai-video-tools-that-turned-my-gpu-into-a-private-video-studio-in-2026-9258bf8377ab)
-- [참고 자료 2](https://en.wikipedia.org/wiki/LTX_Studio)
-- [참고 자료 3](https://en.wikipedia.org/wiki/Leonardo.ai)
-- [참고 자료 4](https://en.wikipedia.org/wiki/LTX_(text-to-video_model))
-- [참고 자료 5](https://en.wikipedia.org/wiki/LTX-2)
-- [참고 자료 6](https://www.youtube.com/watch?v=mTLVWgLa_S4)
-- [참고 자료 7](https://www.youtube.com/watch?v=SVbhqQ9X9Do)
-- [참고 자료 8](https://ltx.io/model/capabilities/audio-generation)
-- [참고 자료 9](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Its-Finally-Here-The-First-TRUE-Open-Source-AI-Video-and-Audio-Generator)
-- [참고 자료 10](https://www.youtube.com/watch?v=eEkbIvwfXw0)
-- [참고 자료 11](https://en.wikipedia.org/wiki/AI_browser)
-- [참고 자료 12](https://www.youtube.com/watch?v=juJhhmrtJTY)
-- [참고 자료 13](https://en.wikipedia.org/wiki/BrowserStack)
-- [참고 자료 14](https://www.youtube.com/shorts/V58GblANav8)
-- [참고 자료 15](https://www.youtube.com/watch?v=tRTDrzWu95U)
-- [참고 자료 16](https://www.youtube.com/watch?v=k9X7kaheMxo)
-- [참고 자료 17](https://www.youtube.com/@Browserbots)
-- [참고 자료 18](https://en.wikipedia.org/wiki/ChatGPT)
-- [참고 자료 19](https://en.wikipedia.org/wiki/Cursor_(code_editor))
-- [참고 자료 20](https://github.com/FurkanGozukara/Stable-Diffusion/wiki/Ovi-Generate-Videos-With-Audio-Like-VEO-3-or-SORA-2-Run-Locally-Open-Source-for-Free)
-- [참고 자료 21](https://en.wikipedia.org/wiki/Kling_AI)
-- [참고 자료 22](https://www.youtube.com/watch?v=6SNgxL6mKnQ)
-- [참고 자료 23](https://www.youtube.com/watch?v=NZ0OtgBMing)
-- [참고 자료 24](https://www.youtube.com/watch?v=jCWPqTDgplk)
-- [참고 자료 25](https://www.youtube.com/watch?v=LzPbjWZjPVA)
-- [참고 자료 26](https://www.youtube.com/watch?v=1jDEZGjvXbk)
-- [참고 자료 27](https://www.youtube.com/watch?v=PfdnYe2690E)
-- [참고 자료 28](https://www.youtube.com/watch?v=BJIKdZGJA5s)
-- [참고 자료 29](https://www.youtube.com/watch?v=syrQHW6pnto)
-- [참고 자료 30](https://www.youtube.com/watch?v=1mbr32JXMYU)
-- [참고 자료 31](https://www.youtube.com/watch?v=Yof1n5Qvtu0)
-- [참고 자료 32](https://www.youtube.com/watch?v=N6dAAXULoDQ)
-- [참고 자료 33](https://gigazine.net/gsc_news/en/20251023-character-ai-ovi/)
-- [참고 자료 34](https://vidofy.ai/en/models/ovi)
-- [참고 자료 35](https://ovi-ai.org/)
-- [참고 자료 36](https://en.wikipedia.org/wiki/Text-to-video_model)
-- [참고 자료 37](https://en.wikipedia.org/wiki/Civitai)
-- [참고 자료 38](https://magiclight.ai/academy/ovi-ai-review/)
-- [참고 자료 39](https://hatchworks.com/blog/ai-agents/n8n-guide/)
-- [참고 자료 40](https://automationatlas.io/tools/n8n/)
-- [참고 자료 41](https://en.wikipedia.org/wiki/N8n)
-- [참고 자료 42](https://github.com/n8n-io/n8n)
-- [참고 자료 43](https://docs.n8n.io/advanced-ai/)
-- [참고 자료 44](https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit)
-- [참고 자료 45](https://ecn-apps.com/pages/articles/n8n-workflow-automation-guide-2026.html)
-- [참고 자료 46](https://community.n8n.io/t/introducing-the-ai-assistant-the-workflow-building-agent-inside-n8n/302667?tl=en)
-- [참고 자료 47](https://aiunpacker.com/blog/complete-guide-to-ai-workflow-automation-with-n8n)
 
 커버 이미지: [Wolne Wybory / Florian Thery](https://commons.wikimedia.org/w/index.php?curid=192966211) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

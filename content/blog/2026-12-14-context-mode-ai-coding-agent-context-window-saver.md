@@ -11,70 +11,11 @@ tags:
   - SQLite
   - 개발 도구
   - 로컬 플러그인
-description: >-
-  mksglu/context-mode는 AI 코딩 에이전트의 대용량 툴 출력을 로컬 SQLite에 저장해 컨텍스트 창 소비를 줄이는 무료 로컬
-  플러그인입니다. Claude Code, Codex, Gemini CLI 등 11개 에이전트를 지원합니다.
+description: "context-mode가 긴 도구 출력을 로컬에 보관하고 필요한 내용을 찾는 방식과 압축 과정에서 첫 오류를 놓치지 않는지 평가하는 방법입니다."
 cover: /images/posts/daily-2026-12-14/commons-84529164.webp
 published: true
 automated: true
-sources:
-  - 'https://gitstock.org/trending/2026-12-14'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-13'
-  - 'https://en.wikipedia.org/wiki/TLDR_Pages'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-12'
-  - 'https://gittrend.io/'
-  - 'https://startupcorners.com/digest/devtools-digest-2026-12-14'
-  - 'https://trendoday.com/github/trending/daily/2026/12/13'
-  - 'https://trendoday.com/github'
-  - 'https://orangebot.ai/github-trending-today'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1298'
-  - 'https://github.com/Zijian-Ni/awesome-ai-agents-2026'
-  - 'https://github.com/HuggerHustle/ai-radar/issues/431'
-  - 'https://github.com/kouweizhu/agents-radar/issues/1266'
-  - 'https://github.com/duanyytop/agents-radar/issues/4679'
-  - 'https://github.com/topics/ai-browser'
-  - 'https://github.com/topics/ai-browser-agent'
-  - 'https://en.wikipedia.org/wiki/CrewAI'
-  - 'https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent)'
-  - 'https://github.com/VectifyAI/PageIndex/blob/main/README.md'
-  - 'https://github.com/VectifyAI/PageIndex'
-  - 'https://github.com/vectifyai'
-  - >-
-    https://github.com/VectifyAI/PageIndex/blob/main/cookbook/pageindex_RAG_simple.ipynb
-  - >-
-    https://github.com/VectifyAI/PageIndex/blob/main/cookbook/vision_RAG_pageindex.ipynb
-  - 'https://raw.githubusercontent.com/VectifyAI/PageIndex/main/README.md'
-  - 'https://vampireachao.github.io/2026/01/25/PageIndex/'
-  - 'https://knightli.com/en/2026/05/20/vectifyai-pageindex-vectorless-rag/'
-  - 'https://algorisys.substack.com/p/vectorless-rag-pageindex-learn-from'
-  - 'https://github.com/mksglu/context-mode?tab=readme-ov-file'
-  - 'https://github.com/mksglu/context-mode'
-  - 'https://github.com/mksglu/context-mode/blob/main/README.md'
-  - 'https://github.com/mksglu/context-mode/tree/main/.github'
-  - 'https://github.com/mksglu/context-mode/blob/main/package.json'
-  - 'https://github.com/mksglu/context-mode/blob/v2.2.0/docs/how-it-works.md'
-  - 'https://github.com/mksglu/context-mode/blob/main/docs/platform-support.md'
-  - 'https://browseawesome.com/repos/mksglu/context-mode/'
-  - 'https://agentskill.work/en/skills/mksglu/context-mode'
-  - 'https://ai.miraheze.org/wiki/Magnitude'
-  - 'https://ai-tldr.dev/releases/magnitudedev-magnitude/'
-  - 'https://ai-tldr.dev/tools/magnitude/'
-  - 'https://www.everydev.ai/tools/magnitude'
-  - 'https://www.reviewramble.com/github-repos/magnitude'
-  - 'https://repowise.dev/repo/magnitudedev/magnitude'
-  - 'https://noor4tech.com/en/blog/magnitude-local-inference-engine-guide'
-  - 'https://en.wikipedia.org/wiki/Llama.cpp'
-  - 'https://grasppy.com/radar/repo/magnitudedev/magnitude/'
-  - 'https://www.star-history.com/mksglu/context-mode/'
-  - 'https://github.com/mksglu/context-mode/tree/main'
-  - 'https://glama.ai/mcp/servers/mksglu/context-mode'
-  - 'https://www.gstars.dev/repo/mksglu/context-mode'
-  - 'https://zentor.ai/blog/is-context-mode-open-source'
-  - 'https://trendoday.com/github/repo/mksglu/context-mode'
-  - 'https://www.brainwaves.com.br/skillfinder/skill/skill-mksglu-context-mode'
-  - 'https://mcptoplist.com/server/glama%2Fmksglu%2Fcontext-mode'
-  - 'https://grasppy.com/radar/repo/mksglu/context-mode/'
-  - 'https://blockchain.news/news/mksglu-context-mode-github-trending'
+sources: ["https://github.com/mksglu/context-mode","https://github.com/mksglu/context-mode/blob/v2.2.0/docs/how-it-works.md","https://zentor.ai/blog/is-context-mode-open-source"]
 editorialLane: github
 coverAlt: AI와 기술 관련 공유 자료 이미지 (제품 화면 아님)
 coverCredit:
@@ -96,7 +37,7 @@ coverCredit:
     San Angelo, Texas, United States
   changes: Resized and converted to WebP
 ---
-> **TL;DR** `context-mode`는 AI 코딩 에이전트가 파일 읽기·명령 실행·웹 페이지 가져오기로 쌓아 올리는 대용량 툴 출력을 에이전트 컨텍스트 창 밖의 로컬 SQLite에 저장하는 플러그인입니다. Claude Code, Codex, Gemini CLI 등 11개 에이전트를 지원하며, 무료·텔레메트리 없음·로컬 실행이 핵심입니다.
+> **TL;DR** `context-mode`는 AI 코딩 에이전트가 파일 읽기·명령 실행·웹 페이지 가져오기로 쌓아 올리는 대용량 툴 출력을 에이전트 컨텍스트 창 밖의 로컬 SQLite에 저장하는 플러그인입니다. Claude Code, Codex, Gemini CLI 등과 연동하는 도구로,, 무료·텔레메트리 없음·로컬 실행이 핵심입니다.
 
 ---
 
@@ -131,9 +72,7 @@ AI 코딩 에이전트는 작업을 수행하면서 끊임없이 컨텍스트 �
 
 ## 지원 에이전트와 설치
 
-[`docs/platform-support.md`](https://github.com/mksglu/context-mode/blob/main/docs/platform-support.md)와 [`package.json`](https://github.com/mksglu/context-mode/blob/main/package.json) 키워드 기준으로 현재 버전(`2.2.1`)이 지원하는 에이전트 목록입니다.
-
-`claude-code`, `codex`, `gemini-cli`, `qwen-code`, `copilot-cli`, `vscode`, `opencode`, `pi`, `kiro`, `zcode`, `omp` — 총 11개
+지원 목록은 [프로젝트의 최신 안내](https://github.com/mksglu/context-mode)에서 사용 중인 에이전트와 버전을 기준으로 확인합니다. 패키지 검색 키워드만으로는 개별 기능의 지원 여부를 판단할 수 없습니다.
 
 설치 경로는 에이전트마다 다릅니다. README에 명시된 예시는 아래와 같습니다.
 
@@ -181,62 +120,10 @@ ELv2는 OSI 기준 "오픈소스"가 아닌 **소스 어베일러블(source-avai
 
 AI 코딩 에이전트를 오래 써본 개발자라면 컨텍스트 창이 예상보다 빠르게 소진된다는 점을 경험했을 것입니다. context-mode는 그 문제를 에이전트 외부, 로컬 SQLite 레이어에서 흡수하려는 접근입니다. 로컬 실행과 무료라는 조건이 맞는다면 현재 쓰고 있는 에이전트가 지원 목록에 있는지 먼저 확인해 보는 것이 출발점입니다.
 
+## 압축한 로그가 첫 실패를 남겼는지 보는 방법
 
-## 참고 자료
-- [참고 자료 1](https://gitstock.org/trending/2026-12-14)
-- [참고 자료 2](https://startupcorners.com/digest/devtools-digest-2026-12-13)
-- [참고 자료 3](https://en.wikipedia.org/wiki/TLDR_Pages)
-- [참고 자료 4](https://startupcorners.com/digest/devtools-digest-2026-12-12)
-- [참고 자료 5](https://gittrend.io/)
-- [참고 자료 6](https://startupcorners.com/digest/devtools-digest-2026-12-14)
-- [참고 자료 7](https://trendoday.com/github/trending/daily/2026/12/13)
-- [참고 자료 8](https://trendoday.com/github)
-- [참고 자료 9](https://orangebot.ai/github-trending-today)
-- [참고 자료 10](https://github.com/kouweizhu/agents-radar/issues/1298)
-- [참고 자료 11](https://github.com/Zijian-Ni/awesome-ai-agents-2026)
-- [참고 자료 12](https://github.com/HuggerHustle/ai-radar/issues/431)
-- [참고 자료 13](https://github.com/kouweizhu/agents-radar/issues/1266)
-- [참고 자료 14](https://github.com/duanyytop/agents-radar/issues/4679)
-- [참고 자료 15](https://github.com/topics/ai-browser)
-- [참고 자료 16](https://github.com/topics/ai-browser-agent)
-- [참고 자료 17](https://en.wikipedia.org/wiki/CrewAI)
-- [참고 자료 18](https://en.wikipedia.org/wiki/OpenAI_Codex_(AI_agent))
-- [참고 자료 19](https://github.com/VectifyAI/PageIndex/blob/main/README.md)
-- [참고 자료 20](https://github.com/VectifyAI/PageIndex)
-- [참고 자료 21](https://github.com/vectifyai)
-- [참고 자료 22](https://github.com/VectifyAI/PageIndex/blob/main/cookbook/pageindex_RAG_simple.ipynb)
-- [참고 자료 23](https://github.com/VectifyAI/PageIndex/blob/main/cookbook/vision_RAG_pageindex.ipynb)
-- [참고 자료 24](https://raw.githubusercontent.com/VectifyAI/PageIndex/main/README.md)
-- [참고 자료 25](https://vampireachao.github.io/2026/01/25/PageIndex/)
-- [참고 자료 26](https://knightli.com/en/2026/05/20/vectifyai-pageindex-vectorless-rag/)
-- [참고 자료 27](https://algorisys.substack.com/p/vectorless-rag-pageindex-learn-from)
-- [참고 자료 28](https://github.com/mksglu/context-mode?tab=readme-ov-file)
-- [참고 자료 29](https://github.com/mksglu/context-mode)
-- [참고 자료 30](https://github.com/mksglu/context-mode/blob/main/README.md)
-- [참고 자료 31](https://github.com/mksglu/context-mode/tree/main/.github)
-- [참고 자료 32](https://github.com/mksglu/context-mode/blob/main/package.json)
-- [참고 자료 33](https://github.com/mksglu/context-mode/blob/v2.2.0/docs/how-it-works.md)
-- [참고 자료 34](https://github.com/mksglu/context-mode/blob/main/docs/platform-support.md)
-- [참고 자료 35](https://browseawesome.com/repos/mksglu/context-mode/)
-- [참고 자료 36](https://agentskill.work/en/skills/mksglu/context-mode)
-- [참고 자료 37](https://ai.miraheze.org/wiki/Magnitude)
-- [참고 자료 38](https://ai-tldr.dev/releases/magnitudedev-magnitude/)
-- [참고 자료 39](https://ai-tldr.dev/tools/magnitude/)
-- [참고 자료 40](https://www.everydev.ai/tools/magnitude)
-- [참고 자료 41](https://www.reviewramble.com/github-repos/magnitude)
-- [참고 자료 42](https://repowise.dev/repo/magnitudedev/magnitude)
-- [참고 자료 43](https://noor4tech.com/en/blog/magnitude-local-inference-engine-guide)
-- [참고 자료 44](https://en.wikipedia.org/wiki/Llama.cpp)
-- [참고 자료 45](https://grasppy.com/radar/repo/magnitudedev/magnitude/)
-- [참고 자료 46](https://www.star-history.com/mksglu/context-mode/)
-- [참고 자료 47](https://github.com/mksglu/context-mode/tree/main)
-- [참고 자료 48](https://glama.ai/mcp/servers/mksglu/context-mode)
-- [참고 자료 49](https://www.gstars.dev/repo/mksglu/context-mode)
-- [참고 자료 50](https://zentor.ai/blog/is-context-mode-open-source)
-- [참고 자료 51](https://trendoday.com/github/repo/mksglu/context-mode)
-- [참고 자료 52](https://www.brainwaves.com.br/skillfinder/skill/skill-mksglu-context-mode)
-- [참고 자료 53](https://mcptoplist.com/server/glama%2Fmksglu%2Fcontext-mode)
-- [참고 자료 54](https://grasppy.com/radar/repo/mksglu/context-mode/)
-- [참고 자료 55](https://blockchain.news/news/mksglu-context-mode-github-trending)
+테스트 로그 첫머리에 원인 한 줄, 중간에 같은 경고 100줄, 마지막에 종료 코드 한 줄을 둔다. 압축 전후에 ‘실패한 파일과 첫 오류가 무엇인가’를 같은 문장으로 묻는다.
+
+종료 코드만 답하면 크기를 아무리 줄였어도 디버깅에는 부족하다. 원문에서 첫 오류 주변을 다시 찾는 횟수와 그때 추가로 읽은 분량까지 합산한다. 자주 되돌아가는 로그는 오류 앞뒤만 먼저 남기는 방식과 비교한다.
 
 커버 이미지: [Jonathan Cutrer from San Angelo, Texas, United States](https://commons.wikimedia.org/w/index.php?curid=84529164) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.
