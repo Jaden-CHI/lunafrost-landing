@@ -49,11 +49,11 @@ export default function ToolsPage() {
                 />
               </h2>
               <p className="mt-2 max-w-2xl text-base leading-[1.75]" style={{ color: "var(--text-muted)" }}>
-                HWP·HWPX 문서를 열고 수정해 사본으로 저장하세요. AI 편집으로 공문체와 맞춤법을 검토하고 개인정보로 보이는 번호와 이메일을 가릴 수 있습니다.
-                문서와 교정 내용은 브라우저 안에서 처리합니다.
+                메모로 공문·보고서·회의록 초안을 만들고 공문체와 맞춤법을 검토하세요. HWP·HWPX 파일을 열고 사본으로 저장할 수 있습니다.
+                AI 초안과 문서 편집은 브라우저 안에서 처리합니다.
               </p>
               <p className="mt-3 text-sm" style={{ color: "var(--text-muted)" }}>
-                데스크톱 Chrome·Edge 권장 · 복잡한 서식은 저장본 확인 필요
+                데스크톱 Chrome·Edge 권장 · AI 초안 생성 시 WebGPU 및 최초 약 1GB 다운로드 필요
               </p>
             </div>
             <span className="shrink-0 text-sm font-medium" style={{ color: "var(--tertiary)" }}>
