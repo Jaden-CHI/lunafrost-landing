@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
           개인정보처리방침
         </h1>
         <p className="text-sm mb-12" style={{ color: "var(--text-muted)" }}>
-          최종 수정일: 2026년 9월 7일
+          최종 수정일: 2026년 12월 16일
         </p>
 
         <div className="space-y-10" style={{ color: "var(--text-muted)" }}>
@@ -51,7 +51,8 @@ export default function PrivacyPolicyPage() {
               </div>
               <div>
                 <p className="font-medium mb-1" style={{ color: "var(--text)" }}>웹사이트</p>
-                <p>분석 및 Google AdSense 광고 제공을 위해 사용자명, 이메일, IP 주소, 쿠키를 수집합니다.</p>
+                <p>웹사이트 제공과 보안, 이용 통계 및 성능 분석을 위해 IP 주소, 방문 경로, 기기·브라우저 정보, 쿠키 식별자가 처리될 수 있습니다. 방문자에게 광고 목적으로 이름이나 이메일 입력을 요구하지 않습니다.</p>
+                <p>관리자 전용 기능은 GitHub 로그인으로 접근 권한을 확인합니다. 계정명, 표시 이름, 프로필 이미지 주소와 만료 시각을 서명된 세션 쿠키에 최대 12시간 보관합니다.</p>
               </div>
               <div>
                 <p className="font-medium mb-1" style={{ color: "var(--text)" }}>AlwaysPDF Tools</p>
@@ -98,7 +99,7 @@ export default function PrivacyPolicyPage() {
               제4조 (개인정보의 제3자 제공)
             </h2>
             <p className="leading-relaxed">
-              동의 없이 외부에 개인정보를 공유하지 않습니다. 다만 Google Analytics 및 Google AdSense 서비스 운영을 위해 Google이 일부 데이터를 처리할 수 있습니다.
+              웹사이트 호스팅, 방문 통계 및 성능 측정에 Vercel(Analytics, Speed Insights)을 사용합니다. Google은 분석에 동의한 경우 GA4를 통해, 광고가 제공되는 경우 아래 제6조에 따라 정보를 처리할 수 있습니다.
               AlwaysPDF Tools의 Pro 변환 파일은 회사가 운영하는 변환 API에서만 처리되며 광고, 추적, 판매, 재판매 또는 별도 분석 목적으로 사용하지 않습니다.
             </p>
           </section>
@@ -119,10 +120,17 @@ export default function PrivacyPolicyPage() {
 
           <section>
             <h2 className="font-[family-name:var(--font-inter)] text-2xl font-bold mb-4" style={{ color: "var(--tertiary)" }}>
-              제6조 (쿠키 사용)
+              제6조 (쿠키와 광고 설정)
             </h2>
             <p className="leading-relaxed">
-              웹사이트는 서비스 개선 및 맞춤 광고 제공을 위해 쿠키를 사용합니다. 브라우저 설정을 통해 쿠키 수집을 거부할 수 있으며, 이 경우 일부 서비스 이용이 제한될 수 있습니다.
+              Google AdSense 광고가 게재되는 경우 Google과 제3자 광고 공급업체는 쿠키를 사용하여 이 사이트 및 다른 사이트의 이전 방문 기록을 바탕으로 광고를 제공할 수 있습니다.
+              자세한 내용은 <a className="underline" href="https://policies.google.com/technologies/partner-sites?hl=ko">Google 파트너 사이트 정보 처리 안내</a>에서 확인할 수 있습니다.
+            </p>
+            <p className="mt-3 leading-relaxed">
+              <a className="underline" href="https://myadcenter.google.com/">Google 내 광고 센터</a>에서 개인 맞춤 광고를 끌 수 있으며,
+              참여하는 제3자 공급업체의 맞춤 광고는 <a className="underline" href="https://optout.aboutads.info/">AdChoices</a>에서 거부할 수 있습니다.
+              맞춤 광고를 꺼도 일반 광고는 표시될 수 있습니다. 브라우저에서 쿠키를 차단하거나 삭제하면 로그인 등 일부 기능이 제한될 수 있습니다.
+              이 사이트의 ‘분석 설정’은 GA4 방문 통계에만 적용되며 광고 동의나 거부를 대신하지 않습니다.
             </p>
           </section>
 

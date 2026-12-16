@@ -10,15 +10,12 @@ const nextConfig: NextConfig = {
     ],
   },
   compress: true,
+  outputFileTracingIncludes: { "/stream-converter/**": ["./private-stream/**/*"] },
   async rewrites() {
     return [
       {
         source: "/tools/moageul",
         destination: "/tools/moageul/index.html",
-      },
-      {
-        source: "/stream-converter",
-        destination: "/stream-converter/index.html",
       },
     ];
   },

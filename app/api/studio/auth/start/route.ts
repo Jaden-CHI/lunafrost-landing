@@ -13,7 +13,8 @@ export async function GET(request: NextRequest) {
   }
 
   const { clientId } = getStudioConfig();
-  const state = randomBytes(24).toString("base64url");
+  const prefix = request.nextUrl.searchParams.get("returnTo") === "converter" ? "converter." : "";
+  const state = prefix + randomBytes(24).toString("base64url");
   const verifier = randomBytes(48).toString("base64url");
   const challenge = createHash("sha256").update(verifier).digest("base64url");
   const callbackUrl = new URL("/api/studio/auth/callback", request.nextUrl.origin);

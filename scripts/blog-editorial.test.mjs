@@ -23,3 +23,13 @@ test('Discovery links cannot replace verification sources', () => {
   assert.throws(() => validateDiscovery('youtube', ['https://www.youtube.com/watch?v=a', 'https://youtu.be/b']));
   assert.doesNotThrow(() => validateDiscovery('youtube', [...primary, 'https://www.youtube.com/watch?v=a']));
 });
+
+test('All lanes require honest verification scope and practical editorial value', () => {
+  for (const topic of ['', 'Custom']) {
+    const { prompt } = editorialBrief('2026-11-21', [], topic);
+    assert.match(prompt, /제품을 설치하거나 실행하지 않습니다/);
+    assert.match(prompt, /도입할 조건과 피할 조건/);
+    assert.match(prompt, /실제 관측 결과를 명확히 구분/);
+    assert.match(prompt, /검색 결과 전체를 나열하지/);
+  }
+});

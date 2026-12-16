@@ -52,7 +52,7 @@ async function research(existing, editorial) {
     return u.protocol === 'https:' && !u.username && !u.password;
   });
   validateDiscovery(editorial.lane, sources);
-  return { lane: editorial.lane, notes: blocks.filter(b => b.type === 'text').map(b => b.text).join('\n'), sources };
+  return { lane: editorial.lane, writingRequirements: editorial.prompt, notes: blocks.filter(b => b.type === 'text').map(b => b.text).join('\n'), sources };
 }
 
 async function main() {
@@ -71,7 +71,8 @@ async function main() {
   fs.writeFileSync('recovery/writer-response.json', JSON.stringify(response, null, 2));
   const post = extractArticle(response);
   if (!categories.includes(post.category) || typeof post.content !== 'string') throw new Error('Invalid generated metadata');
-  const content = `${post.content}\n\n## 참고 자료\n${evidence.sources.map((url, i) => `- [참고 자료 ${i + 1}](${url})`).join('\n')}\n`;
+  // Discovery URLs remain in metadata for auditing, not as unfiltered reader references.
+  const content = `> 문서 조사 기반 글입니다. 제품 설치·실행 결과가 아니며, 예제와 검증 절차는 별도 확인이 필요합니다. 조사일: ${today}.\n\n${post.content}\n`;
   const metadata = { title: post.title, slug: post.slug, date, category: post.category, tags: post.tags, description: post.description, cover: '', published: process.env.PUBLISH_ON_MERGE === 'true', automated: process.env.AUTO_PUBLISH === 'true', sources: evidence.sources };
   metadata.editorialLane = editorial.lane;
   if (date < today) metadata.recoveredAt = new Date().toISOString();

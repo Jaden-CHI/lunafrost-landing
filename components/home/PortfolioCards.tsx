@@ -33,17 +33,6 @@ const projects = [
     icon: '/alwayspdf-icon.png',
   },
   {
-    id: 3,
-    featured: false,
-    title: 'Stream Converter',
-    category: 'TOOL · MEDIA CONVERTER',
-    description: '유튜브 링크를 입력하면 MP3/MP4로 바로 변환할 수 있는 셀프 호스팅 미디어 변환기입니다.',
-    tech: ['Vite', 'TypeScript', 'yt-dlp'],
-    status: 'shipped' as Status,
-    href: '/stream-converter',
-    isAI: false,
-  },
-  {
     id: 4,
     featured: false,
     title: 'AI 콘텐츠 스튜디오',

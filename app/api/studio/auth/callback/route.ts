@@ -71,6 +71,7 @@ export async function GET(request: NextRequest) {
     return NextResponse.redirect(destination);
   }
 
+  if (state.startsWith("converter.")) destination.pathname = "/stream-converter";
   const response = NextResponse.redirect(destination);
   response.cookies.set(
     STUDIO_SESSION_COOKIE,
