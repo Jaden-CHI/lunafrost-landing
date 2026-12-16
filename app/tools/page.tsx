@@ -49,8 +49,8 @@ export default function ToolsPage() {
                 />
               </h2>
               <p className="mt-2 max-w-2xl text-base leading-[1.75]" style={{ color: "var(--text-muted)" }}>
-                설치 없이 HWP·HWPX 문서를 열고, 수정하고, 사본으로 저장하세요.
-                문서는 서버에 업로드하지 않고 브라우저에서 처리합니다.
+                HWP·HWPX 문서를 열고 수정해 사본으로 저장하세요. AI 편집으로 공문체와 맞춤법을 검토하고 개인정보로 보이는 번호와 이메일을 가릴 수 있습니다.
+                문서와 교정 내용은 브라우저 안에서 처리합니다.
               </p>
               <p className="mt-3 text-sm" style={{ color: "var(--text-muted)" }}>
                 데스크톱 Chrome·Edge 권장 · 복잡한 서식은 저장본 확인 필요

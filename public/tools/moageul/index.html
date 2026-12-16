@@ -16,8 +16,8 @@
   <title>모아글 · HWP·HWPX 웹 편집기</title>
 <meta name="description" content="설치 없이 HWP·HWPX 파일을 열고 수정·저장하세요. 문서는 브라우저에서 처리됩니다." />
 <link rel="canonical" href="https://moonyth.app/tools/moageul" />
-  <script type="module" crossorigin src="/tools/moageul/assets/index-C0PFsHQg.js"></script>
-  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-CFJCYcK8.css">
+  <script type="module" crossorigin src="/tools/moageul/assets/index-5MXHpEv_.js"></script>
+  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-7SV-Sx5m.css">
 </head>
 <body>
   <div id="studio-root">
@@ -456,6 +456,7 @@
       <div id="moa-dock" role="group" aria-label="작업 도구">
         <button id="moa-nav" aria-label="문서 탐색" aria-controls="side-panel-host" aria-expanded="false" disabled><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM9 4v16M5.5 8h1m-1 4h1m-1 4h1M12 8h6m-6 4h4"/></svg>탐색</button>
         <button id="moa-props" aria-label="속성" aria-controls="side-panel-host" aria-expanded="false" disabled><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="18" r="2"/></svg>속성</button>
+        <button id="moa-writing-open" aria-label="AI 편집" aria-haspopup="dialog" title="공문체·맞춤법·다듬기·개인정보 검토" disabled><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h15M4 15l1-4 8-8 3 3-8 8-4 1Zm7-10 3 3m4 1 1.3 3.4L22 14l-2.7 1.2L18 18l-1.2-2.8L14 14l2.8-1.6Z"/></svg>AI 편집</button>
         <button id="moa-command-open" aria-label="명령 찾기" aria-haspopup="dialog" disabled><svg class="moa-tool" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3Z"/></svg>명령</button>
       </div>
       <button type="button" id="icon-toolbar-prev" class="tb-scroll-nav" aria-controls="icon-toolbar-viewport" aria-label="이전 도구 그룹" title="이전 도구 그룹" hidden aria-disabled="true" aria-hidden="true" tabindex="-1" data-i18n-aria-label="ui.iconToolbarPrev.ariaLabel" data-i18n-title="ui.iconToolbarPrev.tooltip">
@@ -816,6 +817,23 @@
       </section>
     </div>
   </template>
+  <dialog id="moa-writing" class="moa-dialog" aria-labelledby="mw-title">
+    <header><h2 id="mw-title">AI 문장 검토</h2><button id="mw-close" aria-label="검토 닫기">×</button></header>
+    <div id="mw-scope"></div>
+    <div id="mw-alert" role="alert" hidden></div>
+    <div id="mw-review">
+      <section id="mw-read" aria-label="적용 미리보기">
+        <div class="mw-caption">적용 미리보기</div>
+        <div id="mw-preview" dir="auto"></div>
+      </section>
+      <div id="mw-sensitive" hidden></div>
+      <div id="mw-tools"><div id="mw-count" role="status"></div><button id="mw-toggle">교정 선택 해제</button></div>
+      <div id="mw-options"></div>
+    </div>
+    <footer><div id="mw-local">기기 내 문맥 분류와 교정 규칙을 사용합니다. 문장을 외부로 보내지 않습니다.</div>
+      <button id="mw-apply" class="moa-primary">선택 적용</button>
+    </footer>
+  </dialog>
   <dialog id="moa-commands" class="moa-dialog" aria-label="명령 찾기">
     <div class="mc-top"><h2>명령 찾기</h2><button type="button" aria-label="명령 찾기 닫기">×</button></div>
     <input id="mc-input" type="search" placeholder="예) 폭 맞춤, 책갈피, 표" aria-label="명령이나 단축키 검색" role="combobox" aria-controls="mc-list" aria-expanded="true" aria-autocomplete="list" autocomplete="off">
@@ -870,6 +888,8 @@
   </dialog>
   <dialog id="moa-help-dialog" class="moa-dialog" aria-labelledby="moa-help-title">
 <h2 id="moa-help-title">모아글 사용 안내</h2>
+<p>‘AI 편집’은 선택한 글이나 현재 문단을 검토합니다. 본문 또는 일반 표 셀에서 제안을 골라 적용하고 실행 취소로 한 번에 되돌릴 수 있습니다. 예문으로 학습한 문맥 분류와 교정 규칙을 사용하므로 의미와 숫자는 직접 확인하세요.</p>
+<p>개인정보 검사는 검토 범위의 번호·이메일 형식 일부만 찾습니다. 화면에서 가린 값도 선택해 적용하기 전에는 원문에 남습니다. 저장 사본의 메타데이터·그림·변경 이력 등은 별도로 확인하세요.</p>
 <p>‘파일 열기’를 누르거나 HWP·HWPX 문서를 편집 영역에 끌어놓으세요. 편집한 문서는 ‘사본 저장’에서 형식을 선택해 내려받을 수 있습니다. 원본은 그대로 유지됩니다.</p>
 <p>문서는 이 브라우저에서 처리됩니다. 복구용 임시본은 이 브라우저의 저장 공간에 남을 수 있으며, 다운로드한 파일을 대신하지 않습니다.</p>
 <p>Ctrl 또는 ⌘와 /를 눌러 명령을 검색하세요. 방향키로 고른 뒤 Enter로 실행합니다. Ctrl+Alt 또는 ⌘+⌥와 숫자 1·2·3·4를 누르면 각각 문서 탐색, 속성, 폭 맞춤, 쪽 맞춤을 실행합니다.</p>
