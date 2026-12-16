@@ -29,6 +29,7 @@ const GA4_PUBLIC_PATHS = [
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://moonyth.app"),
+  other: { "google-adsense-account": "ca-pub-1411000418173786" },
   title: {
     default: "lunafrost | AI · Dev · App · Contents",
     template: "%s | lunafrost",
