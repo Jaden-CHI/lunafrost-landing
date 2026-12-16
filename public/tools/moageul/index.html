@@ -16,8 +16,8 @@
   <title>모아글 · HWP·HWPX 웹 편집기</title>
 <meta name="description" content="설치 없이 HWP·HWPX 파일을 열고 수정·저장하세요. 문서는 브라우저에서 처리됩니다." />
 <link rel="canonical" href="https://moonyth.app/tools/moageul" />
-  <script type="module" crossorigin src="/tools/moageul/assets/index-CimAznlr.js"></script>
-  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-B_dQdUFg.css">
+  <script type="module" crossorigin src="/tools/moageul/assets/index-BOZ5qohh.js"></script>
+  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-BpDvxIyX.css">
 </head>
 <body>
   <div id="studio-root">
@@ -824,16 +824,22 @@
       <button data-draft="report" aria-pressed="false">보고서</button>
       <button data-draft="minutes" aria-pressed="false">회의록</button>
     </div>
+    <div id="md-origin" hidden></div>
     <div class="md-columns">
       <div id="md-brief">
         <label>문서 제목<input id="md-title" maxlength="90" autocomplete="off" autofocus></label>
         <div class="md-row"><label for="md-notes">작성 메모</label><button id="md-example">예시 채우기</button></div>
         <textarea id="md-notes" rows="7" maxlength="1600" spellcheck="false" autocomplete="off"></textarea>
         <div id="md-length"></div>
+        <details id="md-evidence" hidden>
+          <summary>수신 공문에서 가져온 원문</summary>
+          <div id="md-excerpts"></div>
+        </details>
         <details id="md-meta">
           <summary>문서 정보 <small>선택 사항</small></summary>
           <div class="md-pair"><label>기관·부서<input id="md-office" maxlength="60" autocomplete="off"></label><label>작성일<input id="md-date" maxlength="32" autocomplete="off" placeholder="예시 2026. 12. 16."></label></div>
           <div class="md-pair" id="md-letter"><label>수신 기관<input id="md-recipient" maxlength="60" autocomplete="off"></label><label>발신 명의<input id="md-issuer" maxlength="50" autocomplete="off"></label></div>
+          <label id="md-attachment-row" hidden>붙임 목록 · 직접 입력한 문구만 표시<input id="md-attachment" maxlength="180" autocomplete="off" placeholder="예시  참가 신청서 1부"></label>
           <label>작성자·담당자<input id="md-author" maxlength="40" autocomplete="off"></label>
         </details>
         <div id="md-privacy">제목과 메모만 기기에서 처리합니다. 열려 있는 문서는 읽지 않습니다.</div>
@@ -881,8 +887,9 @@
       <div id="ma-list"></div>
       <button id="ma-more" hidden>더 보기</button>
       <footer>
-        <small>원문에서 찾은 후보입니다. 놓친 정보가 있을 수 있으니 해당 쪽을 확인하세요.</small>
+        <small>원문 후보를 확인하세요. <br>첫 AI 실행 시 약 1GB 다운로드</small>
         <button id="ma-copy">결과 복사</button>
+        <button id="ma-reply" class="moa-primary">AI 회신 초안</button>
       </footer>
     </div>
   </dialog>
