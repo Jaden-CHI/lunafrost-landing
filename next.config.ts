@@ -10,9 +10,15 @@ const nextConfig: NextConfig = {
     ],
   },
   compress: true,
+  // 모아글 PWA는 /tools/moageul/ 범위에서 동작하므로 끝 슬래시 자동 이동을 끄고, 모아글 외 경로는 아래 redirects로 이전처럼 정리합니다.
+  skipTrailingSlashRedirect: true,
   outputFileTracingIncludes: { "/stream-converter/**": ["./private-stream/**/*"] },
   async rewrites() {
     return [
+      {
+        source: "/tools/moageul/",
+        destination: "/tools/moageul/index.html",
+      },
       {
         source: "/tools/moageul",
         destination: "/tools/moageul/index.html",
@@ -28,6 +34,16 @@ const nextConfig: NextConfig = {
         { key: "Referrer-Policy", value: "no-referrer" },
       ],
     }, {
+      source: "/tools/moageul/sw.js",
+      headers: [
+        { key: "Cache-Control", value: "no-cache" },
+      ],
+    }, {
+      source: "/tools/moageul/manifest.webmanifest",
+      headers: [
+        { key: "Content-Type", value: "application/manifest+json" },
+      ],
+    }, {
       source: "/tools/moageul/assets/draft-worker-:hash.js",
       headers: [
         { key: "Content-Security-Policy", value: "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://huggingface.co https://*.hf.co; object-src 'none'; base-uri 'none'" },
@@ -35,7 +51,10 @@ const nextConfig: NextConfig = {
     }];
   },
   async redirects() {
-    return [];
+    return [
+      // skipTrailingSlashRedirect로 꺼진 끝 슬래시 정리를 모아글 외 경로에 되살립니다.
+      { source: "/:path((?!tools/moageul/$).+)/", destination: "/:path", permanent: true },
+    ];
   },
 };
 

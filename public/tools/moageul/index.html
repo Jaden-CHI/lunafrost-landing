@@ -12,12 +12,14 @@
   <!-- 언어팩: 번들 전에 <html lang> 을 고른 로케일로 — 영어 사용자의 첫 페인트 깜빡임 방지 -->
   <script src="/tools/moageul/locale-init.js"></script>
   <link rel="icon" type="image/svg+xml" href="/tools/moageul/moageul.svg" />
+  <link rel="manifest" href="/tools/moageul/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/tools/moageul/icons/apple-touch-icon-180.png" />
 
   <title>모아글 · HWP·HWPX 웹 편집기</title>
 <meta name="description" content="설치 없이 HWP·HWPX 파일을 열고 수정·저장하세요. 문서는 브라우저에서 처리됩니다." />
 <link rel="canonical" href="https://moonyth.app/tools/moageul" />
-  <script type="module" crossorigin src="/tools/moageul/assets/index-BOZ5qohh.js"></script>
-  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-BpDvxIyX.css">
+  <script type="module" crossorigin src="/tools/moageul/assets/index-vRkRs64o.js"></script>
+  <link rel="stylesheet" crossorigin href="/tools/moageul/assets/index-ChEnpm--.css">
 </head>
 <body>
   <div id="studio-root">
@@ -35,6 +37,7 @@
         <button data-moa-command="file:open" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19V5h7l2 2h9v4M2 19l3-8h17l-3 8Z"/></svg>파일 열기</button>
         <button data-moa-command="file:print" title="인쇄 미리보기 및 PDF 저장" aria-label="인쇄 미리보기 및 PDF 저장" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></svg><span>인쇄</span></button>
         <button data-moa-command="file:save" class="moa-primary" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>사본 저장</button>
+        <button id="moa-install" hidden title="모아글을 앱으로 설치하면 인터넷 없이도 열리고, .hwp·.hwpx 파일을 바로 열 수 있습니다."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M5 16v3h14v-3"/><path d="M8 21h8"/></svg>앱 설치</button>
         <button id="moa-help" aria-label="사용 안내" title="사용 안내"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M9.3 9a2.7 2.7 0 1 1 4.3 2.2c-1 .7-1.6 1-1.6 2.4M12 17v.1"/></svg></button>
       </div>
     </div>
@@ -971,6 +974,7 @@
 <p>‘AI 편집’은 선택한 글이나 현재 문단을 검토합니다. 본문 또는 일반 표 셀에서 제안을 골라 적용하고 실행 취소로 한 번에 되돌릴 수 있습니다. 예문으로 학습한 문맥 분류와 교정 규칙을 사용하므로 의미와 숫자는 직접 확인하세요.</p>
 <p>개인정보 검사는 검토 범위의 번호·이메일 형식 일부만 찾습니다. 화면에서 가린 값도 선택해 적용하기 전에는 원문에 남습니다. 저장 사본의 메타데이터·그림·변경 이력 등은 별도로 확인하세요.</p>
 <p>‘파일 열기’를 누르거나 HWP·HWPX 문서를 편집 영역에 끌어놓으세요. 편집한 문서는 ‘사본 저장’에서 형식을 선택해 내려받을 수 있습니다. 원본은 그대로 유지됩니다.</p>
+<p>Chrome·Edge에서 ‘앱 설치’(또는 주소창의 설치 아이콘)를 누르면 모아글이 별도 창의 앱이 됩니다. 한 번 열어 둔 뒤에는 인터넷 없이도 열리고, 설치한 앱으로 .hwp·.hwpx 파일을 바로 열 수 있습니다. 처음 쓰는 글꼴과 AI 모델은 인터넷이 있을 때 한 번 받아야 합니다.</p>
 <p>문서는 이 브라우저에서 처리됩니다. 복구용 임시본은 이 브라우저의 저장 공간에 남을 수 있으며, 다운로드한 파일을 대신하지 않습니다.</p>
 <p>Ctrl 또는 ⌘와 /를 눌러 명령을 검색하세요. 방향키로 고른 뒤 Enter로 실행합니다. Ctrl+Alt 또는 ⌘+⌥와 숫자 1·2·3·4를 누르면 각각 문서 탐색, 속성, 폭 맞춤, 쪽 맞춤을 실행합니다.</p>
 <p>‘탐색 → 누름틀’에서 입력할 칸을 선택하세요. 빈칸만 모아 볼 수 있고 이미 입력한 칸은 내용이 선택됩니다. 일반 표의 빈 셀은 목록에서 제외됩니다.</p>
@@ -981,7 +985,7 @@
 <p>인쇄를 누르면 미리보기가 열립니다. 인쇄 창에서 PDF로 저장할 수 있습니다. 문서의 용지 크기를 적용하고 배율을 100%로 맞춰 주세요.</p>
 <p>단축키: Ctrl/Cmd + O 열기 · Ctrl/Cmd + S 저장 · Ctrl/Cmd + Z 실행 취소</p>
 <div id="moa-attribution"><p>본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.</p><a href="/tools/moageul/notices.html" target="_blank" rel="noopener">출처 · 오픈소스 및 글꼴 라이선스 ↗</a></div>
-<small>모아글 0.1.0 · rhwp 0.9.2 기반 · MIT<br>Chrome / Edge 데스크톱 권장</small>
+<small>모아글 0.2.0 · rhwp 0.9.2 기반 · MIT<br>Chrome / Edge 데스크톱 권장</small>
 <div class="moa-dialog-actions"><button id="moa-help-close" class="moa-primary">확인</button></div></dialog>
 </body>
 </html>

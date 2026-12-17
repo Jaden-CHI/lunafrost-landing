@@ -29,7 +29,7 @@ export default function ToolsPage() {
         </div>
 
         <a
-          href="/tools/moageul"
+          href="/tools/moageul/"
           className="group mb-6 block rounded-[24px] border p-6 no-underline transition duration-300 hover:-translate-y-1 sm:p-8"
           style={{ borderColor: "var(--border)", background: "var(--surface)" }}
         >
