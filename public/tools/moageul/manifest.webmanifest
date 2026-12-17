@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "모아글 — HWP·HWPX 공문 편집기",
+  "name": "모아글 — HWP·HWPX 편집기",
   "short_name": "모아글",
-  "description": "받은 공문을 열고 회신 초안까지. HWP·HWPX 문서를 브라우저 안에서 열고 고치고 저장합니다. 문서는 내 컴퓨터 밖으로 나가지 않습니다.",
+  "description": "한글이 없어도 HWP 문서를. HWP·HWPX 문서를 브라우저 안에서 열고 고치고 새로 만들어 저장합니다. 문서는 내 컴퓨터 밖으로 나가지 않습니다.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",

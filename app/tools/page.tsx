@@ -49,8 +49,8 @@ export default function ToolsPage() {
                 />
               </h2>
               <p className="mt-2 max-w-2xl text-base leading-[1.75]" style={{ color: "var(--text-muted)" }}>
-                받은 공문을 요약하고 요청 사항에 맞춰 회신 초안을 만드세요. 공문·보고서·회의록을 작성하고 HWP·HWPX로 저장할 수 있습니다.
-                문서 분석과 AI 작업은 브라우저 안에서 처리합니다.
+                한글이 없어도 HWP 문서를 열고, 고치고, 새로 만들어 저장하세요. 서식·요약·AI 초안까지 브라우저 안에서.
+                문서는 내 컴퓨터 밖으로 나가지 않습니다.
               </p>
               <p className="mt-3 text-sm" style={{ color: "var(--text-muted)" }}>
                 데스크톱 Chrome·Edge 권장 · AI 초안·회신·요약 생성 시 WebGPU 및 최초 약 1GB 다운로드 필요

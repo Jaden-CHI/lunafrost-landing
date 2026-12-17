@@ -9,7 +9,7 @@
 //   optional AI/renderer files are cached the first time they are used.
 // - A new version waits until every 모아글 tab is closed, so an open tab never mixes
 //   files from two builds.
-const VERSION = "4cd52847257d2689";
+const VERSION = "db8075b21e6b41f8";
 const PRECACHE = ["./","LICENSE.txt","THIRD_PARTY_LICENSES.txt","assets/canvaskit-renderer-RPpAmIUp.js","assets/form-action-worker-trWv7n8J.js","assets/import-worker-BZR7ZdME.js","assets/index-ChEnpm--.css","assets/index-vRkRs64o.js","assets/rhwp_bg-CZ9412tA.wasm","favicon.ico","icons/apple-touch-icon-180.png","icons/moageul-192.png","icons/moageul-512.png","icons/moageul-maskable-512.png","images/icon_small_ko.svg","images/icon_small_ko_dark.svg","locale-init.js","manifest.webmanifest","moageul-editorial.png","moageul.svg","notices.html","print.html","rhwp.js","theme-init.js"];
 const SHELL = `moageul-shell-${VERSION}`;
 const RUNTIME = `moageul-runtime-${VERSION}`;
