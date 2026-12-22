@@ -27,7 +27,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  draft:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -37,6 +37,7 @@ jobs:
     permissions:
       contents: write
       issues: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,14 +58,14 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/check-writer-provider.mjs
-      - name: Secure cover and generate structured article
+      - name: Generate editorial draft
         if: steps.daily.outputs.skip != 'true' && inputs.dry_run != true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           BLOG_TOPIC: ${{ inputs.topic }}
           BLOG_CATEGORY: ${{ inputs.category }}
           PUBLISH_ON_MERGE: 'true'
-          AUTO_PUBLISH: 'true'
+          BLOG_DRAFT: 'true'
         run: node scripts/publish-dates.mjs
       - name: Validate content
         if: steps.daily.outputs.skip != 'true' || inputs.dry_run == true
@@ -72,17 +73,29 @@ jobs:
       - name: Verify production build
         if: steps.daily.outputs.skip != 'true' || inputs.dry_run == true
         run: npm run build
-      - name: Publish validated article
+      - name: Open review PR (never merge)
         if: steps.daily.outputs.skip != 'true' && inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'lunafrost-bot'
           git config user.email 'bot@moonyth.app'
           git add content/blog/ public/images/posts/
-          git commit -m 'Publish daily researched blog post'
-          git pull --rebase origin main
-          npm run test:blog
-          git push origin HEAD:main
-          echo 'Article committed to main. Vercel deployment must succeed before it is live: https://moonyth.app/blog' >> "$GITHUB_STEP_SUMMARY"
+          branch="blog/draft-$GITHUB_RUN_ID"
+          title="블로그 초안 · $(git diff --cached --name-only -- content/blog | head -1 | cut -c14-23)"
+          cover="커버 출처와 중복 여부를 확인하세요."
+          if git diff --cached -U0 -- content/blog | grep "^+cover: ''"; then cover="커버 보완 필요: 이미지 공급처에서 적합한 사진을 찾지 못했습니다."; fi
+          git commit -m "$title"
+          git push origin "HEAD:refs/heads/$branch"
+          echo "Draft branch: $branch" >> "$GITHUB_STEP_SUMMARY"
+          gh pr create --base main --head "$branch" --title "$title" --body "$cover
+
+          병합하면 글이 공개됩니다. 수정은 이 브랜치에서 하고, 보류할 글은 병합하지 마세요.
+
+          - [ ] 원문과 날짜, 수치, 라이선스, 링크 대조
+          - [ ] 실행 예제 검증 또는 조사 자료로 명시
+          - [ ] 기존 글과 차별점 및 독자에게 필요한 판단 근거 확인
+          - [ ] 커버와 실제 공개일 확인" >> "$GITHUB_STEP_SUMMARY"
       - name: Skipped publication
         if: steps.daily.outputs.skip == 'true' || inputs.dry_run == true
         run: echo 'No new article published (daily slot already used or dry run requested).' >> "$GITHUB_STEP_SUMMARY"
@@ -101,11 +114,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          title='Automatic blog publication failed'
+          title='Blog draft generation failed'
           url="https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           issue=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
           if [ -n "$issue" ]; then
-            gh issue comment "$issue" --body "Publication failed: $url. Inspect logs and the blog-recovery artifact before retrying."
+            gh issue comment "$issue" --body "Draft failed: $url. Inspect logs and the blog-recovery artifact before retrying."
           else
-            gh issue create --title "$title" --body "Publication failed: $url. Inspect logs and the blog-recovery artifact before retrying."
+            gh issue create --title "$title" --body "Draft failed: $url. Inspect logs and the blog-recovery artifact before retrying."
           fi
