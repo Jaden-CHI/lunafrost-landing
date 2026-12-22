@@ -89,6 +89,12 @@ jobs:
           test "$(git diff --cached --name-only -- content/blog | wc -l)" -eq 1
           git commit -m 'Publish approved field note'
           git push origin HEAD:main
+      - name: Confirm article, listing and images on moonyth.app
+        id: live
+        if: github.event_name == 'schedule' && steps.series.outputs.mode == 'release'
+        run: |
+          file=$(git diff --name-only HEAD^ HEAD -- content/blog)
+          node scripts/verify-live-post.mjs "$file"
       - name: Open review PR (never merge)
         if: steps.series.outputs.mode == 'draft' && steps.daily.outputs.skip != 'true' && inputs.dry_run != true
         env:
@@ -129,12 +135,16 @@ jobs:
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
+          MODE: ${{ steps.series.outputs.mode }}
+          LIVE: ${{ steps.live.outcome }}
         run: |
           title='Blog draft generation failed'
+          if [ "$MODE" = release ]; then title='Scheduled blog publication failed'; fi
+          if [ "$LIVE" = failure ]; then title='Blog pushed but live page not verified'; fi
           url="https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           issue=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
           if [ -n "$issue" ]; then
-            gh issue comment "$issue" --body "Draft failed: $url. Inspect logs and the blog-recovery artifact before retrying."
+            gh issue comment "$issue" --body "$title: $url. Inspect the run and deployment before retrying."
           else
-            gh issue create --title "$title" --body "Draft failed: $url. Inspect logs and the blog-recovery artifact before retrying."
+            gh issue create --title "$title" --body "$title: $url. Inspect the run and deployment before retrying."
           fi
