@@ -3,6 +3,10 @@ export interface BlogPost {
   title: string;
   slug: string;
   date: string;
+  updated?: string;
+  related?: string;
+  recoveredAt?: string;
+  automated?: boolean;
   category: string;
   tags: string[];
   description: string;

@@ -1,5 +1,5 @@
 ---
-title: 'Claude Opus 5.5 완전 가이드: 비용 40% 절감·Fast Mode 실전 활용'
+title: "Claude Opus 응답 속도에 추가 비용을 낼 기준"
 slug: claude-opus-5-5-guide-agentic-coding-fast-mode
 date: '2026-10-25'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - Fast Mode
   - SDK
   - AI API
-description: >-
-  2026년 9월 GA된 Claude Opus 5.5의 가격 구조, Adaptive Thinking, Fast Mode, SDK 2.0
-  breaking change까지 공식 문서 기반으로 정리합니다.
+description: "화면에서 기다리는 4초와 밤새 실행하는 작업의 4초는 가치가 다르다."
 cover: /images/posts/daily-2026-10-25/commons-41076785.webp
 published: true
 automated: true
@@ -39,8 +37,12 @@ coverCredit:
     href="https://www.flickr.com/people/55434453@N00">Scott Young</a> from
     Edinburgh, Scotland
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: claude-haiku-5-5-guide-low-cost-api
 ---
-> **TL;DR** — Claude Opus 5.5는 2026년 9월 22일 GA된 에이전틱 코딩 특화 모델입니다. Opus 5 대비 입출력 토큰 비용이 각각 20% 저렴하고, 출력 속도는 30% 이상 빠릅니다. Adaptive Thinking이 항상 켜져 있어 `thinking` 파라미터 방식이 사라졌고, 10월에는 SDK 전 언어 메이저 버전 업과 Google Cloud Fast Mode 지원이 추가됐습니다.
+대화형 요청은 사용자가 답을 읽기 시작할 때까지, 일괄 처리는 다음 날 마감까지 끝난 건수로 평가한다. 속도 옵션의 추가 비용을 두 업무에 일괄 적용하지 않는 이유다.
+
+Claude Opus 5.5는 2026년 9월 22일 GA된 에이전틱 코딩 특화 모델입니다. Opus 5 대비 입출력 토큰 비용이 각각 20% 저렴하고, 출력 속도는 30% 이상 빠릅니다. Adaptive Thinking이 항상 켜져 있어 `thinking` 파라미터 방식이 사라졌고, 10월에는 SDK 전 언어 메이저 버전 업과 Google Cloud Fast Mode 지원이 추가됐습니다.
 
 ---
 

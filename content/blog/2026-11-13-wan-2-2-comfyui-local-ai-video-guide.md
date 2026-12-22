@@ -1,5 +1,5 @@
 ---
-title: 'Wan 2.2 × ComfyUI: 노코드 로컬 AI 영상 생성 가이드'
+title: "Wan과 ComfyUI에서 영상 흔들림 원인 나누기"
 slug: wan-2-2-comfyui-local-ai-video-guide
 date: '2026-11-13'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 오픈소스
   - MoE
   - 텍스트-투-비디오
-description: >-
-  Alibaba Tongyi Lab의 오픈소스 MoE 영상 모델 Wan 2.2를 ComfyUI 노코드 워크플로로 로컬 실행하는 방법을 공식
-  문서 기반으로 정리합니다.
+description: "같은 입력 사진으로 카메라 고정과 이동 두 조건을 만든다."
 cover: /images/posts/daily-2026-11-13/commons-195948357.webp
 published: true
 automated: true
@@ -38,10 +36,14 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Shixart1985"
     title="User:Shixart1985">Shixart1985</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: ltx-2-5-local-multishot-video-audio-guide
 ---
+배경 간판의 글자가 고정 조건에서도 변하면 이동 속도부터 줄일 이유가 약하다. 반대로 이동 조건에서만 변하면 컷을 짧게 나눠 같은 구간을 비교해 볼 수 있다.
+
 > 2026-11-13 누락분을 2026-11-14에 보완 발행한 글입니다.
 
-> **TL;DR** Wan 2.2는 Alibaba Tongyi Lab이 Apache 2.0으로 공개한 MoE 기반 영상 생성 모델입니다. ComfyUI는 텍스트-투-비디오·이미지-투-비디오 등 5종의 내장 워크플로 템플릿을 제공해, 코드 없이 로컬에서 영상을 생성할 수 있습니다. 최소 12GB VRAM이 필요하며, 24GB를 권장합니다.
+Wan 2.2는 Alibaba Tongyi Lab이 Apache 2.0으로 공개한 MoE 기반 영상 생성 모델입니다. ComfyUI는 텍스트-투-비디오·이미지-투-비디오 등 5종의 내장 워크플로 템플릿을 제공해, 코드 없이 로컬에서 영상을 생성할 수 있습니다. 최소 12GB VRAM이 필요하며, 24GB를 권장합니다.
 
 ---
 

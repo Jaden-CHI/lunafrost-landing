@@ -1,5 +1,5 @@
 ---
-title: 'Claude Platform이 Google Cloud에 상륙: Anthropic Managed 완전 가이드'
+title: "Google Cloud에서 Claude 비용을 대조하는 순서"
 slug: claude-platform-google-cloud-anthropic-managed
 date: '2026-10-26'
 category: AI Tools
@@ -12,10 +12,7 @@ tags:
   - SDK
   - Managed Agents
   - Fast Mode
-description: >-
-  2026년 10월 22일 GA된 Claude Models on Google Cloud (Anthropic managed)의 핵심 기능,
-  Anthropic managed vs Google managed 비교, Fast Mode 가격, SDK 변경사항까지 개발자 관점에서
-  정리합니다.
+description: "월말 직전 요청은 로그의 현지 날짜와 청구서의 집계 날짜가 다를 수 있다."
 cover: /images/posts/daily-2026-10-26/commons-144950666.webp
 published: true
 automated: true
@@ -38,8 +35,12 @@ coverCredit:
     <a rel="mw:WikiLink" href="https://commons.wikimedia.org/wiki/User:Mk2010"
     title="User:Mk2010">Mk2010</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: amazon-ergo-open-weight-coding-model-guide
 ---
-> **TL;DR** — 2026년 10월 22일, Anthropic이 Google Cloud 위에서 Claude Platform 전체 기능을 제공하는 **Anthropic managed** 옵션을 GA(Generally Available)로 출시했습니다. GCP IAM·청구·약정을 그대로 쓰면서 Claude의 모든 베타 기능에 당일(day-zero) 접근할 수 있습니다. 단, MIT 라이선스로 쓰던 SDK가 Apache 2.0으로 바뀌었으니 사내 오픈소스 정책을 확인하세요.
+우선 하루 안에 끝난 작은 프로젝트를 골라 같은 시간대로 맞춘 뒤 사용량과 할인 전 금액을 비교한다. 차이가 남으면 재시도와 무료 사용분을 별도 행으로 분리한다.
+
+2026년 10월 22일, Anthropic이 Google Cloud 위에서 Claude Platform 전체 기능을 제공하는 **Anthropic managed** 옵션을 GA(Generally Available)로 출시했습니다. GCP IAM·청구·약정을 그대로 쓰면서 Claude의 모든 베타 기능에 당일(day-zero) 접근할 수 있습니다. 단, MIT 라이선스로 쓰던 SDK가 Apache 2.0으로 바뀌었으니 사내 오픈소스 정책을 확인하세요.
 
 ---
 

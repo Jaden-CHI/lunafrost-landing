@@ -1,5 +1,5 @@
 ---
-title: n8n 셀프호스트로 AI 에이전트 워크플로 자동화하기
+title: "n8n에서 재전송된 문의를 새 요청과 구분하기"
 slug: n8n-selfhosted-ai-agent-workflow-automation
 date: '2026-11-17'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 노코드
   - Ollama
   - fair-code
-description: >-
-  Zapier 대신 셀프호스트로 AI 에이전트와 워크플로를 직접 운용할 수 있는 fair-code 플랫폼 n8n의 핵심 기능,
-  Self-hosted AI Starter Kit, 라이선스 구조를 공식 문서 기반으로 정리했습니다.
+description: "문의 번호가 같아도 본문을 수정한 경우에는 처리할 가치가 있다."
 cover: /images/posts/daily-2026-11-17/commons-192966211.webp
 published: true
 automated: true
@@ -37,8 +35,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Wolne_Wybory" title="User:Wolne
     Wybory">Wolne Wybory</a> / Florian Thery
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: openai-agents-api-guide-2026
 ---
-> **TL;DR** n8n은 비주얼 캔버스와 커스텀 코드를 함께 쓸 수 있는 fair-code 워크플로 자동화 플랫폼입니다. Zapier·Make와 달리 소스 코드가 공개되어 있고 셀프호스트가 가능하며, Ollama 등과 연동한 로컬 AI 에이전트 구축을 공식 지원합니다. 단, AI Starter Kit는 테스트 전용이므로 프로덕션 투입 전 보안 강화가 필요합니다.
+문의 번호와 수정 버전을 묶어 키로 쓰고 같은 버전의 재전송만 건너뛰자. 시험 순서는 첫 등록, 같은 요청 재전송, 수정 등록이다. 결과는 문의 한 건과 변경 이력 두 건이어야 한다.
+
+n8n은 비주얼 캔버스와 커스텀 코드를 함께 쓸 수 있는 fair-code 워크플로 자동화 플랫폼입니다. Zapier·Make와 달리 소스 코드가 공개되어 있고 셀프호스트가 가능하며, Ollama 등과 연동한 로컬 AI 에이전트 구축을 공식 지원합니다. 단, AI Starter Kit는 테스트 전용이므로 프로덕션 투입 전 보안 강화가 필요합니다.
 
 ---
 

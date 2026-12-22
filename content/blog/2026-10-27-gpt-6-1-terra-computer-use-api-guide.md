@@ -1,5 +1,5 @@
 ---
-title: 'GPT-6.1 Terra 완전 가이드: Computer Use API 실전 활용'
+title: "GPT 화면 조작이 성공했는지 저장 결과로 확인하기"
 slug: gpt-6-1-terra-computer-use-api-guide
 date: '2026-10-27'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - Vercel AI SDK
   - GitHub Copilot
   - LLM API
-description: >-
-  GPT-6.1 Terra의 가격 구조, 컨텍스트 윈도우, Computer Use 및 Tool Calling 실전 코드까지 — 공식 출처
-  기반으로 정리한 개발자 가이드.
+description: "견적서를 내려받는 예제에서 성공 조건을 다운로드 버튼 클릭으로 두면 이전 달 파일도 통과한다."
 cover: /images/posts/daily-2026-10-27/commons-40028752.webp
 published: true
 automated: true
@@ -38,8 +36,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.flickr.com/people/44113611@N00">c-g.</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: vercel-labs-agent-desktop-accessibility-tree-cli
 ---
-> **TL;DR** GPT-6.1 Terra(`gpt-6.1-terra`)는 2026년 10월 26일 출시된 OpenAI의 고효율 에이전트 모델이다. 입력 $1/M 토큰으로 GPT-5.6 Terra 대비 **50% 저렴**하고, Terminal-Bench 4.0에서 **50.3%** 태스크 해결률을 기록했다. Computer Use, 시각 추론, Tool Calling을 Responses API로 모두 지원한다.
+비어 있는 폴더에서 시작해 새 파일의 거래처, 기준 월, 총액을 읽어 기대값과 맞춰야 한다. 파일명이 같더라도 내용이 다르면 별건으로 분류한다.
+
+GPT-6.1 Terra(`gpt-6.1-terra`)는 2026년 10월 26일 출시된 OpenAI의 고효율 에이전트 모델이다. 입력 $1/M 토큰으로 GPT-5.6 Terra 대비 **50% 저렴**하고, Terminal-Bench 4.0에서 **50.3%** 태스크 해결률을 기록했다. Computer Use, 시각 추론, Tool Calling을 Responses API로 모두 지원한다.
 
 ---
 

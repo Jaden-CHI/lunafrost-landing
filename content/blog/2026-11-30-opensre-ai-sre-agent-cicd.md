@@ -1,5 +1,5 @@
 ---
-title: 'OpenSRE: CI 실패를 직접 고치는 오픈소스 AI SRE 에이전트'
+title: "OpenSRE가 고친 CI를 다시 실패시켜 보는 이유"
 slug: opensre-ai-sre-agent-cicd
 date: '2026-11-30'
 category: AI Tools
@@ -13,9 +13,7 @@ tags:
   - Python
   - 오픈소스
   - 인시던트관리
-description: >-
-  CI/CD 실패를 감지하고 근본 원인을 추적해 수정 PR까지 제출하는 오픈소스 AI SRE 에이전트 OpenSRE를 소개합니다.
-  LangGraph 기반 Python 프로젝트로 알파 단계에서 빠르게 주목받고 있습니다.
+description: "테스트를 건너뛰어 초록색이 된 경우를 걸러내려면 원래 실패한 입력을 별도 회귀 테스트로 보관한다."
 cover: /images/posts/daily-2026-11-30/commons-150801116.webp
 published: true
 automated: true
@@ -41,8 +39,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Ogidya"
     title="User:Ogidya">Ogidya</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: agent-autoloop-cli-background-loop
 ---
-> **TL;DR** [`Tracer-Cloud/opensre`](https://github.com/Tracer-Cloud/opensre)는 실패한 CI 체크를 읽고, 로그·지표·트레이스를 바탕으로 근본 원인을 추적한 뒤, 증거 링크와 함께 수정 사항을 대화 형식으로 제시하는 오픈소스 AI SRE 에이전트입니다. Python·LangGraph 기반, Apache-2.0 라이선스, 현재 공개 알파 상태입니다.
+수정 전 커밋에서 실패하고 수정 후에 통과하는지 대조한 뒤 전체 실행 건수도 비교한다. 건수가 줄었다면 빠진 테스트부터 검토한다.
+
+[`Tracer-Cloud/opensre`](https://github.com/Tracer-Cloud/opensre)는 실패한 CI 체크를 읽고, 로그·지표·트레이스를 바탕으로 근본 원인을 추적한 뒤, 증거 링크와 함께 수정 사항을 대화 형식으로 제시하는 오픈소스 AI SRE 에이전트입니다. Python·LangGraph 기반, Apache-2.0 라이선스, 현재 공개 알파 상태입니다.
 
 ---
 

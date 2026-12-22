@@ -1,5 +1,5 @@
 ---
-title: 'Amuse v4: 이미지·영상·음악·음성을 로컬 Windows 앱 하나로'
+title: "Amuse에서 노트북으로 감당할 수 있는 작업량 찾기"
 slug: amuse-tensorstack-local-ai-studio-windows
 date: '2026-12-11'
 category: AI Tools
@@ -17,9 +17,7 @@ tags:
   - Wan2.2
   - ACE-Step
   - 노코드
-description: >-
-  TensorStack의 오픈소스 로컬 AI 스튜디오 Amuse v4를 소개합니다. 이미지·영상·음악·음성·LLM을 하나의 Windows
-  데스크톱 앱에서 처리하며, 클라우드 없이 완전히 로컬로 동작합니다.
+description: "한 장을 만든 직후 같은 설정으로 열 장을 연속 생성해 보는 계획이다."
 cover: /images/posts/daily-2026-12-11/commons-80487858.webp
 published: true
 automated: true
@@ -44,8 +42,12 @@ coverCredit:
     href="https://www.flickr.com/people/28156071@N00">Don DeBold</a> from San
     Jose, CA, USA
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: swarmui-local-image-video-generation-webui-guide
 ---
-> **TL;DR** — [Amuse](https://www.amuse-ai.com/)는 TensorStack이 만든 오픈소스 Windows 데스크톱 앱으로, 이미지·영상·음악·음성·LLM을 하나의 UI에서 로컬 실행한다. 클라우드 계정·구독 없이 Apache 2.0 라이선스로 무료 사용 가능하며, 최신 릴리스는 v4.0.0(2026-11-27, amuse-ai.com 기준)이다.
+첫 장과 마지막 장의 저장 시간 차이, 다른 앱이 응답하지 않은 구간, 남은 디스크 공간을 기록한다. 가끔 표지 한 장을 만드는 사람과 매일 여러 시안을 뽑는 사람의 선택이 달라진다.
+
+[Amuse](https://www.amuse-ai.com/)는 TensorStack이 만든 오픈소스 Windows 데스크톱 앱으로, 이미지·영상·음악·음성·LLM을 하나의 UI에서 로컬 실행한다. 클라우드 계정·구독 없이 Apache 2.0 라이선스로 무료 사용 가능하며, 최신 릴리스는 v4.0.0(2026-11-27, amuse-ai.com 기준)이다.
 
 ---
 

@@ -61,3 +61,19 @@ test('Published automated posts occupy at most one slot per day', () => {
     dates.add(data.date);
   }
 });
+
+test('Related posts and article links point to public slugs', () => {
+  const posts = fs.readdirSync('content/blog').filter(f => f.endsWith('.md'))
+    .map(f => matter.read(path.join('content/blog', f))).filter(p => p.data.published === true);
+  const slugs = new Set(posts.map(p => p.data.slug));
+  assert.equal(slugs.size, posts.length, 'Public slugs must be unique');
+  for (const { data, content } of posts) {
+    if (data.related) {
+      assert.notEqual(data.related, data.slug);
+      assert.ok(slugs.has(data.related), `${data.slug}: unknown related article ${data.related}`);
+    }
+    for (const [, target] of content.matchAll(/\]\((?:https:\/\/moonyth\.app)?\/blog\/([a-z0-9-]+)/g)) {
+      assert.ok(slugs.has(target), `${data.slug}: invalid link to ${target}`);
+    }
+  }
+});

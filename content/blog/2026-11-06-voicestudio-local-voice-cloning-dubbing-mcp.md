@@ -1,5 +1,5 @@
 ---
-title: 'VoiceStudio: 로컬 음성 클로닝·더빙·MCP 에이전트 완전 가이드'
+title: "VoiceStudio로 더빙할 때 재녹음 구간을 나누는 기준"
 slug: voicestudio-local-voice-cloning-dubbing-mcp
 date: '2026-11-06'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - TTS
   - 영상더빙
   - 오픈소스
-description: >-
-  설치형 오픈소스 음성 스튜디오 VoiceStudio로 로컬에서 음성 클로닝, 영상 더빙, MCP 에이전트 연동까지 한 번에 처리하는 방법을
-  공식 자료 기반으로 정리했습니다.
+description: "사용 허락을 받은 녹음에서 8초짜리 대사를 10초로 바꿔 보자."
 cover: /images/posts/daily-2026-11-06/commons-105412871.webp
 published: true
 automated: true
@@ -38,8 +36,12 @@ coverCredit:
     href="https://www.flickr.com/people/8399025@N07">Marcin Wichary</a> from San
     Francisco, Calif.
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: kokoro-tts-82m-open-source-local-tts-guide
 ---
-> **TL;DR** — VoiceStudio는 음성 클로닝·영상 더빙·오디오북 배치 생성·MCP 서버를 하나의 로컬 데스크톱 앱에 묶은 오픈소스 프로젝트다. 클라우드 API 없이 모든 처리가 기기 안에서 끝나고, Claude Code·Cursor 같은 AI 코딩 에이전트와 MCP로 바로 연결된다. 2026-11-02 기준 GitHub 스타 98,291개([andrew.ooo 관측](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/))를 기록 중이다.
+끝을 맞추기 위해 전체 오디오를 당기면 다음 화자의 입 모양까지 어긋난다. 대사 앞뒤에 쓸 수 있는 무음이 얼마나 있는지 확인하고 부족한 구간만 번역문을 줄인다.
+
+VoiceStudio는 음성 클로닝·영상 더빙·오디오북 배치 생성·MCP 서버를 하나의 로컬 데스크톱 앱에 묶은 오픈소스 프로젝트다. 클라우드 API 없이 모든 처리가 기기 안에서 끝나고, Claude Code·Cursor 같은 AI 코딩 에이전트와 MCP로 바로 연결된다. 2026-11-02 기준 GitHub 스타 98,291개([andrew.ooo 관측](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/))를 기록 중이다.
 
 ---
 

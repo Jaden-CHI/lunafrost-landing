@@ -1,5 +1,5 @@
 ---
-title: 'OpenAI Decisions API 완전 정복: 분류·라우팅을 10배 빠르게'
+title: "OpenAI Decisions 분류 기준을 오판 비용으로 정하기"
 slug: openai-decisions-api-guide
 date: '2026-10-11'
 category: App Dev
@@ -10,9 +10,7 @@ tags:
   - 분류
   - 라우팅
   - API
-description: >-
-  OpenAI가 퍼블릭 베타로 출시한 Decisions API의 작동 방식, 세 가지 답변 타입, 가격 구조, 그리고 고객 문의 라우팅·이미지
-  품질 검수 실전 예제까지 공식 문서 기반으로 정리했습니다.
+description: "문의 100건 중 결제 취소 한 건을 놓치는 비용이 일반 문의 열 건을 사람이 읽는 비용보다 크다고 가정하자."
 cover: /images/posts/openai-decisions-api-guide/ai-agi-pattern.webp
 published: true
 automated: true
@@ -24,9 +22,12 @@ coverCredit:
   license: Unsplash License
   licenseUrl: 'https://unsplash.com/license'
   alt: 범용 인공지능을 시각화한 입체 패턴
+updated: "2026-12-22"
+related: openai-decisions-api-ga-guide
 ---
-## TL;DR
+두 분류기의 정답률이 같아도 취소 누락이 적은 쪽을 고를 이유가 생긴다. 정답표에 잘못 보낸 부서와 복구 시간도 적어야 이런 차이를 볼 수 있다.
 
+## 핵심 내용
 - OpenAI가 2026년 10월 6일 `POST /v1/decisions` 엔드포인트를 **퍼블릭 베타**로 공개했다.
 - Responses API 경유 GPT-6 Luna보다 **최대 10배 빠른** 실시간 의사결정에 특화되어 있다.
 - 답변 유형은 **predicate / choice / score** 세 가지이며, 텍스트와 이미지 모두 입력 가능하다.

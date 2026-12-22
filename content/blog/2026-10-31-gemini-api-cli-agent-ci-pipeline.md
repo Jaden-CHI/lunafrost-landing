@@ -1,5 +1,5 @@
 ---
-title: Gemini API CLI로 AI 에이전트·CI 파이프라인 자동화하기
+title: "Gemini CLI를 CI에 연결할 때 빈 리뷰 판별하기"
 slug: gemini-api-cli-agent-ci-pipeline
 date: '2026-10-31'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - AI 에이전트
   - 자동화
   - Interactions API
-description: >-
-  Google이 출시한 제로 의존성 CLI 도구 `gemini-api`로 SDK 코드 없이 셸과 CI 파이프라인에서 Gemini를 바로
-  호출하는 방법을 공식 문서 기준으로 정리합니다.
+description: "검토할 파일이 없는 경우와 검토기가 본문을 만들지 못한 경우를 다른 상태로 기록한다."
 cover: /images/posts/daily-2026-10-31/commons-149216205.webp
 published: true
 automated: true
@@ -37,8 +35,12 @@ coverCredit:
     Authors of the preprint study: Yingbo Li, Yucong Duan, Anamaria-Beatrice
     Spulber, Haoyang Che, Zakaria Maamar, Zhao Li, Chen Yang, Yu lei
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: alibaba-open-code-review-ai-cli
 ---
-> **TL;DR** — Google이 2026년 10월 27일 공식 베타 출시한 `gemini-api` CLI는 SDK 코드 한 줄 없이 셸에서 Gemini를 호출할 수 있는 **무상태(stateless) · 제로 의존성** 도구입니다. AI 코딩 에이전트, 스크립트, CI 파이프라인에 바로 끼워 넣을 수 있고, 새로운 표준 엔드포인트인 Interactions API 위에서 동작합니다.
+예컨대 대상 파일 3개, 읽은 파일 0개, 지적 0건이면 무결점이 아니라 미검토다. 검사 결과에 실제로 읽은 경로를 남겨 두면 제외 규칙이 너무 넓은지도 보인다.
+
+Google이 2026년 10월 27일 공식 베타 출시한 `gemini-api` CLI는 SDK 코드 한 줄 없이 셸에서 Gemini를 호출할 수 있는 **무상태(stateless) · 제로 의존성** 도구입니다. AI 코딩 에이전트, 스크립트, CI 파이프라인에 바로 끼워 넣을 수 있고, 새로운 표준 엔드포인트인 Interactions API 위에서 동작합니다.
 
 ---
 

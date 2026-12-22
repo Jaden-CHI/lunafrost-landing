@@ -1,5 +1,5 @@
 ---
-title: Pipecat로 음성 AI 에이전트 파이프라인 직접 만들기
+title: "Pipecat에서 사용자가 말을 끊을 때 버릴 오디오"
 slug: pipecat-voice-ai-agent-pipeline-guide
 date: '2026-11-25'
 category: AI Tools
@@ -13,9 +13,7 @@ tags:
   - 오픈소스
   - Python
   - 에이전트
-description: >-
-  Pipecat 1.0으로 STT → LLM → TTS 실시간 음성 대화 에이전트를 구축하는 실전 가이드. 설치부터 완전 로컬 구성까지 검증된
-  1차 자료만 담았습니다.
+description: "답변을 세 조각으로 나누고 첫 조각을 들려준 직후 사용자가 “취소”라고 말하는 시험을 만든다."
 cover: /images/posts/daily-2026-11-25/commons-84529165.webp
 published: true
 automated: true
@@ -40,8 +38,12 @@ coverCredit:
     href="https://www.flickr.com/people/47121680@N00">Jonathan Cutrer</a> from
     San Angelo, Texas, United States
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: gpt-live-1-1-korean-voice-ai-app-guide
 ---
-> **TL;DR** — Pipecat은 STT → VAD → LLM → TTS를 단일 파이프라인으로 오케스트레이션하는 오픈소스 Python 프레임워크입니다. 2026년 4월 v1.0 GA 이후 안정화되었으며, 클라우드 API 조합과 완전 로컬 구성을 모두 지원합니다. 프레임워크 자체는 무료(BSD-2)이고, 비용은 선택한 서비스 프로바이더에서만 발생합니다.
+새 응답 생성이 멈춰도 이미 대기열에 들어간 두 조각은 남을 수 있다. 취소 신호 뒤 실제 스피커에서 마지막으로 들린 단어를 기록해야 체감 지연을 알 수 있다.
+
+Pipecat은 STT → VAD → LLM → TTS를 단일 파이프라인으로 오케스트레이션하는 오픈소스 Python 프레임워크입니다. 2026년 4월 v1.0 GA 이후 안정화되었으며, 클라우드 API 조합과 완전 로컬 구성을 모두 지원합니다. 프레임워크 자체는 무료(BSD-2)이고, 비용은 선택한 서비스 프로바이더에서만 발생합니다.
 
 ---
 

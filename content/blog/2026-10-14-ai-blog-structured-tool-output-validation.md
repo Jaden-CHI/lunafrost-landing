@@ -1,5 +1,5 @@
 ---
-title: AI 글쓰기 자동화에서 JSON 파싱 오류 줄이기
+title: "AI 글쓰기 응답이 JSON이어도 거부해야 하는 경우"
 slug: ai-blog-structured-tool-output-validation
 date: '2026-10-14'
 category: App Dev
@@ -8,7 +8,7 @@ tags:
   - JSON
   - 자동화
   - 검증
-description: 코드와 표가 포함된 AI 초안을 안정적으로 저장하기 위해 구조화된 도구 응답과 콘텐츠 검증을 분리하는 방법을 설명합니다.
+description: "이 블로그의 extractArticle에 제목만 담은 같은 write_blog 입력을 넣고 종료 사유만 바꿨다."
 published: true
 automated: true
 recoveredAt: '2026-10-19T04:50:29.958Z'
@@ -35,9 +35,35 @@ coverCredit:
     Wang, Tianming, Zhu Chen, Quanliang Shang, Cong Ma, Xiangyu Chen, and Enhua
     Xiao
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: markdown-blog-draft-publication-guard
 ---
-## TL;DR
+Node.js 22.17.0에서 tool_use는 제목을 반환했지만 max_tokens와 end_turn은 모두 Incomplete structured article 오류가 났다. 첫 결과도 발행 가능한 글은 아니다. 본문과 날짜 검사는 다음 단계의 몫이다.
 
+## 종료 사유만 바꿔 보는 재현 코드
+
+저장소 루트에서 Node.js로 실행하는 예다. API를 호출하거나 글을 저장하지 않는다.
+
+~~~js
+// node --input-type=module 로 실행
+import { extractArticle } from "./scripts/blog-output.mjs";
+const content = [{ type: "tool_use", name: "write_blog", input: { title: "연습" } }];
+for (const stop_reason of ["tool_use", "max_tokens", "end_turn"]) {
+  try {
+    console.log(stop_reason, extractArticle({ stop_reason, content }));
+  } catch (error) {
+    console.log(stop_reason, error.message);
+  }
+}
+~~~
+
+| 종료 사유 | 관측한 출력 |
+| --- | --- |
+| tool_use | { title: '연습' } |
+| max_tokens | Incomplete structured article |
+| end_turn | Incomplete structured article |
+
+## 핵심 내용
 - JSON으로 답하라는 요청만으로는 운영 코드가 기대하는 형식을 항상 얻을 수 없습니다.
 - 도구 입력 스키마를 사용하면 본문을 일반 텍스트에서 다시 추출하는 과정을 줄일 수 있습니다.
 - 응답 형식 검증과 글 내용의 사실 검증은 별개의 작업입니다.

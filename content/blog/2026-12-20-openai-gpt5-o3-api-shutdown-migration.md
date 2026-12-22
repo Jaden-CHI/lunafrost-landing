@@ -1,5 +1,5 @@
 ---
-title: 'GPT-5·o3 API 종료: 지금 코드를 고쳐야 하는 이유'
+title: "GPT-5·o3 API 전환 전 실제 호출 경로를 찾는 법"
 slug: openai-gpt5-o3-api-shutdown-migration
 date: '2026-12-20'
 category: AI Tools
@@ -13,9 +13,7 @@ tags:
   - Chat Completions
   - AI 에이전트
   - 개발 도구
-description: >-
-  2026년 12월 11일부로 GPT-5·o3 계열 모델 ID가 OpenAI API에서 차단됐습니다. 자동 리다이렉트 없음, Pro 변형은
-  API 구조 변경, Assistants API도 별도 종료. 개발자가 지금 해야 할 체크리스트를 정리합니다.
+description: "모델 이름을 일괄 치환하기 전에 어떤 작업이 아직 그 이름을 보내는지 확인하자."
 cover: /images/posts/daily-2026-12-20/commons-41977834.webp
 published: true
 automated: true
@@ -100,134 +98,39 @@ coverCredit:
     href="https://www.flickr.com/people/97468729@N00">germanium</a> from
     Eichwalde, Germany
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: gemini-25-api-auto-routing-december-2026
 ---
-> 문서 조사 기반 글입니다. 제품 설치·실행 결과가 아니며, 예제와 검증 절차는 별도 확인이 필요합니다. 조사일: 2026-12-20.
+설정 파일에 적힌 기본값과 실제로 실행되는 야간 배치의 값이 다를 수 있다. 이 글은 특정 모델의 종료를 단정하지 않고 교체 대상을 찾고 검증하는 절차를 다룬다.
 
-> **확인일**: 2026-12-20 KST  
-> **조사 범위**: OpenAI 공식 Model Release Notes, API Changelog, applescoop.org·tecadmin.net·digitalapplied.com 이차 분석 문서. 이 파이프라인은 코드를 직접 실행하지 않으며, 아래 체크리스트는 문서 조사 기반 제안이지 실측 결과가 아닙니다.
+## 먼저 종료 대상과 내 요청을 대조한다
 
----
+[OpenAI API 지원 종료 목록](https://developers.openai.com/api/docs/deprecations/)에서 공지된 모델 식별자, 적용 날짜, 대체 경로를 직접 대조한다. 제품 화면에서 보이는 이름과 API 요청의 모델 이름은 구분해야 한다. 목록에 일치하는 항목이 없다면 종료를 전제로 변경하지 않는다.
 
-## TL;DR
+이 글의 이전 버전에서는 이차 자료의 대체 모델과 비용을 바탕으로 전환을 권했다. 실제 계정에서 요청과 비용을 재현하지 못해 해당 표와 실행 예시를 제거했다.
 
-2026년 12월 11일부로 `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3`, `o3-pro`와 각각의 날짜 고정 스냅샷이 OpenAI API에서 차단됐다. 자동 리다이렉트는 없다. 해당 ID를 그대로 쓰는 코드는 지금 에러를 반환하고 있으며, Pro 변형은 모델 ID 교체만으론 안 되고 API 경로(Responses API + `reasoning.mode`)까지 바꿔야 한다.
+## 배치와 대화창이 같은 설정을 쓴다는 가정부터 확인하기
 
----
+저장소의 추적 파일에서 후보를 찾는 예다. 출력은 파일 경로로 한정한다.
 
-## 무슨 일이 일어났나
+~~~sh
+git grep -ilE 'gpt-5|(^|[^[:alnum:]])o3([^[:alnum:]]|$)'
+~~~
 
-[OpenAI Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes)에 따르면, OpenAI는 2026년 6월 11일에 이 여섯 모델 계열의 종료를 먼저 공지했고, 약 175일 뒤인 12월 11일을 종료일로 지정했다. [API Changelog](https://developers.openai.com/api/docs/changelog)에서도 같은 날짜로 기록되어 있다.
+검색 결과에는 과거 문서와 테스트 데이터도 섞인다. 반대로 배포 환경에서만 설정한 값은 나오지 않는다. 실제 요청을 보내기 직전에 작업 이름과 모델 식별자, 호출 경로를 기록하되 키나 사용자 본문은 남기지 않는다.
 
-종료된 모델 ID로 요청을 보내면 더 이상 응답을 받지 못한다. 날짜 없는 별칭(`gpt-5`)도 날짜 고정 스냅샷(`gpt-5-2025-08-07`)도 동일하게 차단된다.
+| 가상의 호출 위치 | 점검할 동작 | 통과 기준 |
+| --- | --- | --- |
+| 고객 대화창 | 답변 도중 취소 | 취소 후 추가 메시지가 표시되지 않음 |
+| 야간 요약 | 빈 원문이 섞인 세 건 | 빈 입력만 건너뛰고 두 건 저장 |
+| 주문 분류 | 같은 요청 재전송 | 주문 상태 변경은 한 번만 발생 |
 
----
+## 전환 결과를 비교할 때
 
-## 기존 기능과의 세 가지 차이
+우선 외부에 영향을 주지 않는 복사본으로 새 경로를 시험한다. 원래 처리하던 입력을 고정하고 오류 건수와 재시도 횟수, 저장된 결과를 대조한다. 도구 호출을 동반한다면 실제 발송과 결제 대신 호출 인자만 기록한다.
 
-### 1. 자동 리다이렉트 없음
+예를 들어 요청 비용이 1,000원에서 900원으로 줄어도 정상 처리 건수가 100건에서 75건으로 떨어지면 성공 한 건당 10원에서 12원으로 올라간다. 이 숫자는 계산 예시이며 제품 단가가 아니다.
 
-이전에 일부 모델 종료에서 OpenAI가 구버전 ID를 신버전으로 자동 라우팅한 사례가 있었다. 이번엔 다르다. [applescoop.org 분석](https://applescoop.org/story/openai-retires-gpt-5-o3-api-snapshots-december-11-what-changes)에 따르면, GPT-5·o3 계열은 대체 없이 요청 자체를 거부한다. 모델 ID를 직접 교체하지 않으면 프로덕션 오류가 발생한다.
-
-### 2. 종료 대상과 권장 대체 모델
-
-[tecadmin.net 마이그레이션 가이드](https://tecadmin.net/openai-gpt-5-o3-shutdown-december-2026/)가 OpenAI deprecations 페이지를 기반으로 정리한 대체 모델은 아래와 같다.
-
-| 종료된 ID | 권장 대체 |
-|---|---|
-| `gpt-5`, `gpt-5-2025-08-07` | `gpt-6.2-sol` |
-| `gpt-5-mini`, `gpt-5-mini-2025-08-07` | `gpt-6.1-terra` |
-| `gpt-5-nano`, `gpt-5-nano-2025-08-07` | `gpt-6-luna` |
-| `gpt-5-pro`, `gpt-5-pro-2025-10-06` | `gpt-6.2-sol` + `reasoning.mode: pro` |
-| `o3`, `o3-2025-04-16` | `gpt-6.2-sol` |
-| `o3-pro`, `o3-pro-2025-10-06` | `gpt-6.2-sol` + `reasoning.mode: pro` |
-
-### 3. Pro 변형은 API 경로 자체가 바뀐다
-
-`gpt-5-pro`와 `o3-pro`의 대체는 단순 ID 교체가 아니다. OpenAI는 `gpt-6.2-sol`을 쓰되 Responses API 요청에서 `reasoning.mode`를 `pro`로 설정하라고 지정한다. Chat Completions 경로만 유지하는 기존 코드는 동작 방식을 추가로 확인해야 한다.
-
-```python
-# 종료된 방식 (Chat Completions + o3-pro)
-client.chat.completions.create(
-    model="o3-pro",
-    messages=[{"role": "user", "content": "..."}]
-)
-
-# 대체 방식 (Responses API + reasoning.mode)
-# ⚠️ 아래는 공식 문서 구조를 기반으로 한 예시이며,
-# 실제 파라미터 이름과 SDK 버전은 OpenAI 공식 문서에서 직접 확인할 것
-client.responses.create(
-    model="gpt-6.2-sol",
-    reasoning={"mode": "pro"},
-    input=[{"role": "user", "content": "..."}]
-)
-```
-
----
-
-## 비용 변화 (이차 출처 기준, 직접 확인 필요)
-
-[digitalapplied.com](https://www.digitalapplied.com/blog/gpt-5-o3-api-shutdown-december-11-migration)이 정리한 입력 토큰 단가 비교:
-
-- `gpt-5` → `gpt-6.2-sol`: 입력 $1.25 → $2 per M tokens (약 1.6배)
-- `gpt-5-mini` → `gpt-6.1-terra`: 입력 $0.25 → $1 per M tokens (약 4배)
-
-> ⚠️ 이 수치는 이차 정리 문서를 인용한 것이다. 실 청구 단가는 [OpenAI Pricing 페이지](https://openai.com/api/pricing)에서 직접 확인해야 한다. 특히 `gpt-5-mini`→`gpt-6.1-terra` 전환 시 비용 구조 변화가 크므로 사용량 기반으로 별도 측정을 권장한다.
-
----
-
-## Assistants API: 별개의 종료 주의
-
-[OpenAI API Changelog](https://developers.openai.com/api/docs/changelog)에 따르면 Assistants API 종료일은 2026년 8월 26일로, 이번 모델 ID 종료와 별개다. Assistants threads·runs 위에 구축된 코드가 있다면 이미 별도 마이그레이션(Responses API + Conversations API)이 완료됐어야 하며, 아직 이전하지 않았다면 모델 ID 교체보다 이쪽이 더 시급하다.
-
----
-
-## 실용 체크리스트
-
-이 파이프라인은 코드를 직접 실행하지 않는다. 아래는 문서 조사 기반 **제안** 절차이며 실측 결과가 아니다.
-
-### 도입할 조건
-
-- 프로덕션 코드에 `gpt-5*`, `o3*`, `o3-pro*` 중 하나라도 하드코딩된 경우
-- 함수 호출(function calling)을 Chat Completions 경로로만 쓰고 Responses API를 적용하지 않은 경우
-
-### 피할 조건 (추가 검증 필요)
-
-- Pro 모드(`reasoning.mode: pro`) + Responses API를 샌드박스에서 먼저 측정하지 않고 바로 프로덕션에 적용하는 것
-- Assistants API를 아직 쓰고 있다면 이번 종료와 별개의 마이그레이션을 먼저 완료해야 함
-
-### 아직 실행하지 않은 검증 절차 / 합격 기준
-
-1. 모델 ID 전수 검색  
-   ```bash
-   grep -r "gpt-5\|o3" . --include="*.py" --include="*.ts" --include="*.env"
-   ```  
-   → 0건이어야 통과
-
-2. `shutdown_date` 필드 CI 연동  
-   [OpenAI API Changelog](https://developers.openai.com/api/docs/changelog)에 따르면 모델 엔드포인트에 선택적 `shutdown_date` 필드가 제공된다. 이를 CI 체크에 넣으면 차기 종료 모델을 사전에 감지할 수 있다. (실제 구현 방식은 별도 측정 필요)
-
-3. 대체 모델 품질 비교  
-   같은 프롬프트·같은 temperature로 응답 품질 A/B 비교. 평가 기준을 교체 전에 사전 정의할 것.
-
-4. Pro 경로 비용·지연 측정  
-   `gpt-5-pro`·`o3-pro`를 Responses API의 `reasoning.mode: pro`로 대체할 때 p95 응답 시간과 비용을 별도 측정. 공식 문서에 성능 보증 수치가 없으므로 직접 측정 전까지 확인 불가.
-
----
-
-## 불확실한 점
-
-- Pro 모드 전환 시 실제 지연(latency)과 비용이 `o3-pro` 대비 얼마나 달라지는지는 공식 발표에 수치가 없다.
-- 대체 모델의 사용량이 기존 플랜 한도 안에서 어떻게 메터링되는지 공식 발표로 명확히 설명된 부분을 아직 확인하지 못했다.
-
----
-
-## 출처
-
-- [OpenAI Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes) — 종료일·대체 모델 1차 출처
-- [OpenAI API Changelog](https://developers.openai.com/api/docs/changelog) — 날짜·shutdown_date 필드 1차 출처
-- [applescoop.org — OpenAI retires GPT-5 and o3 in its API](https://applescoop.org/story/openai-retires-gpt-5-o3-api-snapshots-december-11-what-changes) — 자동 리다이렉트 없음 분석
-- [tecadmin.net — GPT-5 & o3 Shutdown Migration Guide](https://tecadmin.net/openai-gpt-5-o3-shutdown-december-2026/) — 대체 모델 ID 목록
-- [digitalapplied.com — GPT-5 and o3 Leave OpenAI's API on Dec 11](https://www.digitalapplied.com/blog/gpt-5-o3-api-shutdown-december-11-migration) — 입력 단가 비교 (이차 출처)
-
+이미 종료된 경로는 복구 수단으로 쓸 수 없다. 새 경로가 검증을 통과하지 못하면 해당 작업을 대기열에 남기고 검증한 대안만 사용한다. 복구 뒤에는 대기 중이던 요청이 두 번 처리되지 않았는지 주문 번호 단위로 확인한다.
 
 커버 이미지: [germanium from Eichwalde, Germany](https://commons.wikimedia.org/w/index.php?curid=41977834) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 자료 이미지이며 제품 화면은 아닙니다. 크기 조정 및 WebP 변환.

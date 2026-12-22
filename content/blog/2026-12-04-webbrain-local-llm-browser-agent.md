@@ -1,5 +1,5 @@
 ---
-title: 'WebBrain: 로컬 LLM으로 브라우저를 조종하는 오픈소스 AI 사이드패널 에이전트'
+title: "WebBrain에서 브라우저 문맥 공유 범위 확인하기"
 slug: webbrain-local-llm-browser-agent
 date: '2026-12-04'
 category: AI Tools
@@ -15,10 +15,7 @@ tags:
   - llama.cpp
   - Chrome
   - Firefox
-description: >-
-  Chrome·Firefox 사이드패널에 AI 에이전트를 붙이고, Ollama·llama.cpp 같은 로컬 LLM으로 완전히 실행하는 오픈소스
-  확장 프로그램 WebBrain을 소개합니다. MCP 서버를 통해 Claude Code·Cursor가 이미 로그인된 브라우저 세션을 직접
-  조작할 수 있습니다.
+description: "공개 예제 탭 두 개에 서로 다른 연습용 문구를 넣고 한 탭만 요약한다."
 cover: /images/posts/daily-2026-12-04/commons-84529166.webp
 published: true
 automated: true
@@ -43,8 +40,12 @@ coverCredit:
     href="https://www.flickr.com/people/47121680@N00">Jonathan Cutrer</a> from
     San Angelo, Texas, United States
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: browser-use-ai-agent-browser-automation
 ---
-> **TL;DR** — WebBrain은 Chrome·Firefox 사이드패널에 붙는 오픈소스 AI 브라우저 에이전트다. Ollama·llama.cpp 등 로컬 LLM을 선택하면 페이지 데이터가 기기 밖으로 나가지 않는다. MCP 서버를 등록하면 Claude Code·Cursor·Codex가 이미 로그인된 실제 브라우저 세션에 작업을 위임할 수 있다. 2026년 11월 20일 Mozilla Add-ons 블로그에 소개됐으며, 2026-11-21 기준 GitHub 스타 약 1,740개([출처: explainx.ai](https://explainx.ai/blog/mozilla-webbrain-local-first-browser-agent-spotlight-november-2026))를 기록했다.
+다른 탭의 문구가 나오면 선택 범위를 재검토한다. 나오지 않았다고 외부 전송이 없다는 뜻은 아니다. 로컬 처리 여부는 연결된 서비스와 통신 기록을 별도로 확인해야 한다.
+
+WebBrain은 Chrome·Firefox 사이드패널에 붙는 오픈소스 AI 브라우저 에이전트다. Ollama·llama.cpp 등 로컬 LLM을 선택하면 페이지 데이터가 기기 밖으로 나가지 않는다. MCP 서버를 등록하면 Claude Code·Cursor·Codex가 이미 로그인된 실제 브라우저 세션에 작업을 위임할 수 있다. 2026년 11월 20일 Mozilla Add-ons 블로그에 소개됐으며, 2026-11-21 기준 GitHub 스타 약 1,740개([출처: explainx.ai](https://explainx.ai/blog/mozilla-webbrain-local-first-browser-agent-spotlight-november-2026))를 기록했다.
 
 ---
 

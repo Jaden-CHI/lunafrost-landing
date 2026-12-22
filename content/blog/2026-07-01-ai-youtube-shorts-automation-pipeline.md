@@ -1,13 +1,17 @@
 ---
-title: "AI 쇼츠 자동화 설계: 기획부터 예약 업로드까지"
+title: "쇼츠 예약 전에 수정할 수 있는 마지막 지점"
 slug: "ai-youtube-shorts-automation-pipeline"
 date: "2026-07-01"
 category: "Content"
 tags: ["유튜브쇼츠", "AI자동화", "콘텐츠파이프라인"]
-description: "45초 쇼츠 한 편을 예로 대본·음성·자막을 연결하고 재작업과 중복 업로드를 줄이는 방법을 정리합니다."
+description: "가격 정정이 자막에만 반영되는 사고를 막으려면 원고의 가격을 한 번 바꾸고 영상 세 곳을 확인한다."
 cover: "/images/posts/ai-youtube-shorts-automation-pipeline/cover.webp"
 published: true
+updated: "2026-12-22"
+related: autoclip-local-ai-shorts-clipping-mcp
 ---
+화면 자막, 음성, 설명란 중 하나라도 전 가격을 담고 있으면 예약을 보류한다. 원고 번호와 출력 파일 이름을 함께 남기면 다시 렌더링할 범위를 좁힐 수 있다.
+
 쇼츠 한 편을 예약한 뒤 가격 표기가 틀렸다는 걸 발견하면 어디부터 다시 만들어야 할까? 도구를 고르기보다 먼저, 하나의 수정이 어디까지 영향을 미치는지 정하는 편이 좋다. 아래는 45초짜리 제품 소개를 가정한 설계 예시다. 특정 채널의 실측 성과는 아니다.
 
 ## 1. 기획과 사실 확인을 나누기

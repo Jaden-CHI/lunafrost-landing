@@ -8,7 +8,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   alternates: { canonical: "https://moonyth.app/blog" },
   title: "Blog",
-  description: "AI 트렌드, 앱 개발, 콘텐츠 전략에 대한 인사이트",
+  description: "앱과 웹 도구 개발, 블로그 운영 기록과 AI 도구 도입 검토",
 };
 
 export const revalidate = 3600;
@@ -46,7 +46,12 @@ export default async function BlogPage({
             Blog
           </h1>
           <p style={{ color: "var(--text-muted)" }}>
-            AI 트렌드, 앱 개발, 콘텐츠 전략을 탐구합니다
+            앱 개발과 자동화에서 만난 문제, 도구를 고르는 기준을 기록합니다.
+          </p>
+          <p className="mt-4 text-sm leading-7">
+            운영 기록부터 읽기: <Link className="underline" href="/blog/scheduled-blog-failure-recovery-checklist">발행 실패 복구</Link>
+            {" · "}<Link className="underline" href="/blog/blog-open-images-license-and-deduplication">이미지 중복 검사</Link>
+            {" · "}<Link className="underline" href="/blog/markdown-blog-draft-publication-guard">초안 보호</Link>
           </p>
         </div>
 

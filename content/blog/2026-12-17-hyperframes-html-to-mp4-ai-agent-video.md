@@ -1,5 +1,5 @@
 ---
-title: 'HyperFrames: HTML을 쓰면 MP4가 나오는 AI 에이전트용 오픈소스 영상 편집기'
+title: "HyperFrames에서 HTML과 출력 영상이 달라지는 구간"
 slug: hyperframes-html-to-mp4-ai-agent-video
 date: '2026-12-17'
 category: AI Tools
@@ -14,9 +14,7 @@ tags:
   - Claude Code
   - Remotion
   - TypeScript
-description: >-
-  HeyGen이 Apache 2.0으로 공개한 HyperFrames는 HTML·CSS·미디어 컴포지션을 결정론적 MP4로 변환하는 오픈소스
-  프레임워크다. Claude Code·Codex 같은 AI 코딩 에이전트와 스킬 형태로 연결해 영상 제작을 자동화할 수 있다.
+description: "한글 제목이 두 줄로 꺾이는 장면에 배경 음악 시작과 자막 등장을 맞춘다."
 cover: /images/posts/daily-2026-12-17/commons-60366330.webp
 published: true
 automated: true
@@ -89,8 +87,10 @@ coverCredit:
     href="https://www.flickr.com/people/58292105@N06">Memorial Student Center
     Texas A&amp;M University</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: ltx-2-5-local-multishot-video-audio-guide
 ---
-> 문서 조사 기반 글입니다. 제품 설치·실행 결과가 아니며, 예제와 검증 절차는 별도 확인이 필요합니다. 조사일: 2026-12-17.
+브라우저와 출력 영상에서 첫 글자가 보이는 프레임, 줄 수, 맨 끝 글자를 비교한다. 전체 길이가 같아도 글꼴 로딩이 늦으면 첫 장면만 다르게 보일 수 있다.
 
 > **문서 조사 범위**: `heygen-com/hyperframes` GitHub README, HyperFrames 공식 사이트(hyperframes.heygen.com) · **조사일**: 2026-12-17
 

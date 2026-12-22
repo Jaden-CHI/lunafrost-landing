@@ -1,5 +1,5 @@
 ---
-title: 'browser-use: AI 에이전트가 브라우저를 직접 조작하는 오픈소스 프레임워크'
+title: "browser-use가 필요한 작업과 단순 조회 구분하기"
 slug: browser-use-ai-agent-browser-automation
 date: '2026-11-12'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - Python
   - LLM
   - CDP
-description: >-
-  MIT 라이선스 Python 라이브러리 browser-use는 LLM 에이전트가 브라우저를 직접 클릭·타이핑·탐색하며 태스크를 완수하는 실행
-  레이어입니다. 31개 브라우저 액션, 모든 LLM 호환, 클라우드 옵션까지 — 개발자와 크리에이터를 위한 핵심 정리.
+description: "목록에 가격이 이미 적혀 있는 상품과 옵션을 고른 뒤 가격이 나오는 상품을 분리한다."
 cover: /images/posts/daily-2026-11-12/commons-64390166.webp
 published: true
 automated: true
@@ -39,10 +37,14 @@ coverCredit:
     href="//commons.wikimedia.org/w/index.php?title=User:Therringshaw&amp;action=edit&amp;redlink=1"
     class="new" title="User:Therringshaw (page does not exist)">Therringshaw</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: webbrain-local-llm-browser-agent
 ---
+두 종류에 모두 같은 조작 절차를 적용하면 첫 번째 그룹에서 불필요한 클릭이 늘어난다. 가격과 선택한 옵션 이름을 같은 시점에 기록해야 비교도 가능하다.
+
 > 2026-11-12 누락분을 2026-11-14에 보완 발행한 글입니다.
 
-> **TL;DR** `browser-use/browser-use`는 LLM이 웹 브라우저를 직접 제어해 태스크를 완수하는 MIT 라이선스 Python 라이브러리입니다. 31개 브라우저 액션, 모든 함수 호출 지원 LLM과 호환, 로컬 모델(Ollama)도 지원합니다. 데이터 추출 파이프라인인 Crawl4AI와 달리, 에이전트가 브라우저 세션을 자율 제어하는 **실행 레이어**에 해당합니다.
+`browser-use/browser-use`는 LLM이 웹 브라우저를 직접 제어해 태스크를 완수하는 MIT 라이선스 Python 라이브러리입니다. 31개 브라우저 액션, 모든 함수 호출 지원 LLM과 호환, 로컬 모델(Ollama)도 지원합니다. 데이터 추출 파이프라인인 Crawl4AI와 달리, 에이전트가 브라우저 세션을 자율 제어하는 **실행 레이어**에 해당합니다.
 
 ---
 

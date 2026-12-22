@@ -1,5 +1,5 @@
 ---
-title: Claude 동적 워크플로로 수백 에이전트 병렬 실행하기
+title: "Claude 병렬 작업에서 상충하는 수정안 합치기"
 slug: claude-managed-agents-dynamic-workflows
 date: '2026-10-23'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - 멀티에이전트
   - AI 자동화
   - Claude Code
-description: >-
-  2026년 10월 베타 출시된 Claude Managed Agents의 Dynamic Workflows를 활용해 수십~수백 개 에이전트를
-  백그라운드에서 병렬 실행하는 방법을 공식 문서 기반으로 정리합니다.
+description: "두 작업에 각각 배송비 숫자와 무료배송 기준을 고치게 하면 파일 충돌이 없어도 정책이 모순될 수 있다."
 cover: /images/posts/daily-2026-10-23/commons-84921981.webp
 published: true
 automated: true
@@ -37,8 +35,12 @@ coverCredit:
     class="new" title="User:Crosstron (page does not exist)">Krzysztof
     Gojowy</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: emdash-classic-parallel-ai-agents-git-worktree
 ---
-> **TL;DR** — Claude Managed Agents의 Dynamic Workflows(동적 워크플로)는 2026년 10월 9일 베타 출시된 기능으로, 에이전트가 직접 워크플로 스크립트를 작성하고 서버가 이를 백그라운드에서 실행한다. 단일 컨텍스트 윈도우를 넘는 대규모 작업(계약서 수백 건 검토, 코드베이스 전수 감사 등)에 최적화되어 있으며, 기본 16개 에이전트를 동시에 돌리고 최대 1,000개까지 한 런에서 실행할 수 있다.
+변경 전후 금액이 달라지는 경계 바로 아래와 정확히 경계인 장바구니를 각각 계산해 보자. 결과가 맞을 때만 두 수정안을 함께 반영한다.
+
+Claude Managed Agents의 Dynamic Workflows(동적 워크플로)는 2026년 10월 9일 베타 출시된 기능으로, 에이전트가 직접 워크플로 스크립트를 작성하고 서버가 이를 백그라운드에서 실행한다. 단일 컨텍스트 윈도우를 넘는 대규모 작업(계약서 수백 건 검토, 코드베이스 전수 감사 등)에 최적화되어 있으며, 기본 16개 에이전트를 동시에 돌리고 최대 1,000개까지 한 런에서 실행할 수 있다.
 
 ---
 

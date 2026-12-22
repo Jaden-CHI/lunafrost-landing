@@ -1,5 +1,5 @@
 ---
-title: 'CLI-Anything: GUI 앱을 AI 에이전트용 CLI로 자동 변환하기'
+title: "CLI-Anything으로 화면 작업을 명령으로 옮길 때 빠지는 설정"
 slug: cli-anything-gui-to-cli-for-ai-agents
 date: '2026-11-21'
 category: AI Tools
@@ -14,10 +14,7 @@ tags:
   - CLI생성
   - 업무자동화
   - HKUDS
-description: >-
-  홍콩대 HKUDS 연구팀의 오픈소스 프로젝트 CLI-Anything은 Blender, LibreOffice, GIMP 같은 데스크탑 GUI
-  앱을 AI 에이전트가 직접 조작할 수 있는 CLI로 자동 변환합니다. Apache 2.0 라이선스, Python 3.10+, Claude
-  Code·Cursor 연동을 지원합니다.
+description: "프레젠테이션을 PDF로 내보내는 예에서는 화면이 기억하던 용지 방향과 글꼴을 먼저 적는다."
 cover: /images/posts/daily-2026-11-21/commons-84805375.webp
 published: true
 automated: true
@@ -44,8 +41,12 @@ coverCredit:
     </p>
     Liam Huang / clipped and posted on flickr
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: presenterm-markdown-terminal-slide-tool
 ---
-> **TL;DR** — [CLI-Anything](https://github.com/HKUDS/CLI-Anything)은 Blender·LibreOffice·GIMP 같은 데스크탑 앱을 AI 에이전트가 직접 호출할 수 있는 터미널 명령어로 자동 변환하는 오픈소스 도구입니다. 스크린샷·클릭 없이 구조화된 JSON 출력으로 에이전트가 소프트웨어를 제어할 수 있으며, Apache 2.0으로 무료입니다.
+새 사용자 환경에서 명령을 실행해 페이지 수와 마지막 줄이 일치하는지 본다. 기존 컴퓨터에서만 맞는 결과라면 명령에 빠진 기본값이 있을 가능성이 높다.
+
+[CLI-Anything](https://github.com/HKUDS/CLI-Anything)은 Blender·LibreOffice·GIMP 같은 데스크탑 앱을 AI 에이전트가 직접 호출할 수 있는 터미널 명령어로 자동 변환하는 오픈소스 도구입니다. 스크린샷·클릭 없이 구조화된 JSON 출력으로 에이전트가 소프트웨어를 제어할 수 있으며, Apache 2.0으로 무료입니다.
 
 ---
 

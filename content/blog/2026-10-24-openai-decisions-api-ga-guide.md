@@ -1,5 +1,5 @@
 ---
-title: 'OpenAI Decisions API GA 완전 가이드: 실시간 분류·라우팅'
+title: "OpenAI Decisions 전환 전 기존 분류와 대조하는 법"
 slug: openai-decisions-api-ga-guide
 date: '2026-10-24'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 라우팅
   - AI Tools
   - App Dev
-description: >-
-  2026년 10월 22일 정식 출시된 OpenAI Decisions API의 작동 원리, GA 신규 기능(프롬프트 캐싱·이미지 질문 단위
-  지원·400문항), 확정 가격표, SDK 설정법을 개발자 관점에서 정리합니다.
+description: "기존 분류가 환불로 처리한 20건 중 새 분류가 18건만 환불로 보냈다면 빠진 두 건부터 원문을 읽는다."
 cover: /images/posts/daily-2026-10-24/commons-10382423.webp
 published: true
 automated: true
@@ -36,8 +34,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Polluks"
     title="User:Polluks">Polluks</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: openai-decisions-api-guide
 ---
-> **TL;DR** — OpenAI Decisions API가 2026년 10월 22일 GA(정식 출시)됐다. `POST /v1/decisions` 하나로 텍스트·이미지·구조화 데이터를 **확률(probability) / 선택(choice) / 점수(score)** 세 가지 타입으로 즉시 반환한다. Responses API 대비 최대 10배 빠른 응답, 요청당 최대 400개 질문, 캐시 히트 시 입력 비용 90% 절감이 핵심이다.
+반대 방향으로 새로 들어온 두 건이 있어 총합이 같을 수도 있다. 전환 보고서에는 부서별 합계와 함께 이동한 문의의 식별자를 남긴다.
+
+OpenAI Decisions API가 2026년 10월 22일 GA(정식 출시)됐다. `POST /v1/decisions` 하나로 텍스트·이미지·구조화 데이터를 **확률(probability) / 선택(choice) / 점수(score)** 세 가지 타입으로 즉시 반환한다. Responses API 대비 최대 10배 빠른 응답, 요청당 최대 400개 질문, 캐시 히트 시 입력 비용 90% 절감이 핵심이다.
 
 ---
 
@@ -183,7 +185,7 @@ pip install openai>=3.26.0
 
 이전 버전과 새 버전에 동일한 상담 내역을 보내고, 자동 통과에서 검토로 옮겨 간 건과 그 반대 방향의 건을 나눠 보자. 각각 8건씩 이동하면 검토 건수 총합은 같아도 실제 처리 방식은 16건에서 달라진다.
 
-[분류 오류 비용](/blog/openai-decisions-api-guide-2026)을 계산한 뒤라면 위험한 방향으로 바뀐 사례부터 읽는다. 전환 전에는 새 판정을 기록만 하고 실제 배정은 기존 규칙에 맡기면 고객에게 영향을 주지 않고 비교할 수 있다.
+[분류 오류 비용](/blog/openai-decisions-api-guide)을 계산한 뒤라면 위험한 방향으로 바뀐 사례부터 읽는다. 전환 전에는 새 판정을 기록만 하고 실제 배정은 기존 규칙에 맡기면 고객에게 영향을 주지 않고 비교할 수 있다.
 
 ## 주의할 점
 

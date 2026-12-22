@@ -1,5 +1,5 @@
 ---
-title: OpenAI 12시간 프롬프트 캐싱 완전 가이드
+title: "OpenAI 프롬프트 캐시가 이득인 반복 간격 계산하기"
 slug: openai-12h-prompt-caching-guide
 date: '2026-10-21'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - 비용 최적화
   - 멀티에이전트
   - LLM
-description: >-
-  2026년 10월 OpenAI가 Responses API에 추가한 12시간 프롬프트 캐싱 옵션의 가격 구조, API 파라미터, 실전 예제,
-  그리고 주의사항을 공식 문서 기반으로 정리합니다.
+description: "첫 요청에 12원, 재사용에 2원, 캐시 없는 요청에 4원이 든다는 가상의 가격표를 써 보자."
 cover: /images/posts/daily-2026-10-21/commons-127063240.webp
 published: true
 automated: true
@@ -35,8 +33,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.flickr.com/people/97024820@N00">Dave Ruske</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: claude-haiku-5-5-multiagent-cost-optimization
 ---
-> **TL;DR** — OpenAI가 2026년 10월 20일 Responses API에 **12시간 TTL 프롬프트 캐싱** 옵션을 추가했다. 쓰기 단가는 일반 입력의 2.5배로 30분 TTL(1.25배)보다 비싸지만, 읽기 단가는 동일하게 0.1배다. 하루에 여러 번 같은 시스템 프롬프트·툴 정의를 재사용하는 에이전트 파이프라인이라면 쓰기 1회 → 읽기 N회 구조로 전환해 실질 비용을 크게 낮출 수 있다.
+다섯 번이면 양쪽 모두 20원이고 여섯 번째부터 차이가 난다. 그 전에 입력이 바뀌어 새로 기록되면 손익 계산도 처음부터 다시 시작한다.
+
+OpenAI가 2026년 10월 20일 Responses API에 **12시간 TTL 프롬프트 캐싱** 옵션을 추가했다. 쓰기 단가는 일반 입력의 2.5배로 30분 TTL(1.25배)보다 비싸지만, 읽기 단가는 동일하게 0.1배다. 하루에 여러 번 같은 시스템 프롬프트·툴 정의를 재사용하는 에이전트 파이프라인이라면 쓰기 1회 → 읽기 N회 구조로 전환해 실질 비용을 크게 낮출 수 있다.
 
 ---
 

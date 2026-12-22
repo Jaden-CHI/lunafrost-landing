@@ -1,5 +1,5 @@
 ---
-title: 'Vercel AI SDK 7 완전 분석: WorkflowAgent와 HarnessAgent 실전 가이드'
+title: "Vercel AI SDK에서 중단된 작업을 재개하는 기준"
 slug: vercel-ai-sdk-7-workflowagent-harnessagent-guide
 date: '2026-10-09'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - HarnessAgent
   - TypeScript
   - 에이전트
-description: >-
-  2026년 6월 출시된 Vercel AI SDK 7의 핵심 변화인 WorkflowAgent, HarnessAgent, Top-level
-  Reasoning을 공식 문서 기반으로 분석합니다. ESM 전용·Node.js 22 요구사항과 마이그레이션 포인트까지 정리했습니다.
+description: "보고서 파일을 저장한 직후 알림 전송만 실패했다면 앞 단계의 모델 호출까지 다시 할 필요가 없다."
 cover: /images/posts/vercel-ai-sdk-7-workflowagent-harnessagent-guide/ai-accountability.webp
 published: true
 automated: true
@@ -25,9 +23,12 @@ coverCredit:
   license: Unsplash License
   licenseUrl: 'https://unsplash.com/license'
   alt: AI 시스템의 책임성을 표현한 개념 일러스트
+updated: "2026-12-22"
+related: claude-async-tools-messages-api
 ---
-## TL;DR
+저장된 파일의 버전과 수신자별 전송 결과를 분리해 두자. 같은 파일을 다시 만들었는지, 알림만 다시 보냈는지가 두 설계를 가르는 관찰 지점이다.
 
+## 핵심 내용
 - Vercel AI SDK 7이 2026년 6월 25일 출시됐다. 주간 다운로드 1,600만 회를 넘긴 메이저 릴리스다.
 - **WorkflowAgent**: 서버리스 타임아웃과 프로세스 재시작을 견디는 내구성 있는 에이전트 루프.
 - **HarnessAgent**: Cursor, Claude Code, Codex 등 외부 에이전트를 단일 인터페이스로 교체 가능.

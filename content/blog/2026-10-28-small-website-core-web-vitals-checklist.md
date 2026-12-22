@@ -1,5 +1,5 @@
 ---
-title: 작은 웹사이트의 Core Web Vitals 점검 순서
+title: "작은 웹사이트의 첫 화면 성능을 비교하는 순서"
 slug: small-website-core-web-vitals-checklist
 date: '2026-10-28'
 category: App Dev
@@ -7,9 +7,7 @@ tags:
   - Web Performance
   - Core Web Vitals
   - Frontend
-description: >-
-  작은 웹사이트에서 성능 개선을 시작할 때 확인할 LCP, INP, CLS와 점검 순서를 정리합니다. 대표 페이지 선정부터 모바일 측정,
-  이미지와 스크립트 수정, 배포 전후 기록까지 한 번에 한 가지 문제를 해결하는 실무 체크리스트입니다.
+description: "이 사이트의 글 상세 화면은 제목과 대표 사진을 함께 보여 준다."
 published: true
 automated: true
 recoveredAt: '2026-10-31T11:49:29.562Z'
@@ -32,7 +30,11 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Ashley_Pomeroy"
     title="User:Ashley Pomeroy">Ashley Pomeroy</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: signup-form-labels-and-error-feedback
 ---
+사진 용량만 줄인 버전과 제목 줄바꿈만 바꾼 버전을 따로 만들고 같은 화면 폭에서 가장 큰 요소가 무엇인지 기록하자. 측정 대상 자체가 바뀌면 숫자의 차이를 이미지 압축 효과로만 볼 수 없다.
+
 ## 성능 점수보다 먼저 볼 것은 사용자 동작
 
 개인 블로그나 작은 서비스도 첫 화면이 늦게 나오거나 버튼 반응이 느리면 사용하기 불편하다. 그렇다고 모든 페이지를 한꺼번에 최적화할 필요는 없다. 방문자가 가장 자주 여는 화면 하나와 가장 중요한 동작 하나부터 정하는 편이 작업 범위를 잡기 쉽다.

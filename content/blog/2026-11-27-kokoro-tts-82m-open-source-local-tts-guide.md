@@ -1,5 +1,5 @@
 ---
-title: 'Kokoro TTS: 82M 파라미터 오픈소스 로컬 음성 합성 가이드'
+title: "Kokoro TTS 긴 원고에서 수정할 문장만 다시 찾기"
 slug: kokoro-tts-82m-open-source-local-tts-guide
 date: '2026-11-27'
 category: Content
@@ -15,9 +15,7 @@ tags:
   - 다국어
   - CLI
   - HuggingFace
-description: >-
-  Apache 2.0 라이선스, 82M 파라미터, pip 한 줄 설치. Kokoro TTS의 아키텍처·다국어 보이스·CLI 활용법을 공식 출처
-  기반으로 정리합니다.
+description: "문장을 순번으로만 저장하면 첫 문단에 안내 한 줄을 넣는 순간 뒤쪽 파일명이 모두 밀린다."
 cover: /images/posts/daily-2026-11-27/commons-68961927.webp
 published: true
 automated: true
@@ -41,8 +39,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Darklanlan"
     title="User:Darklanlan">Darklanlan</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: voicestudio-local-voice-cloning-dubbing-mcp
 ---
-> **TL;DR** — Kokoro TTS는 82M 파라미터짜리 초경량 오픈소스 TTS 모델입니다. `pip install kokoro` 한 줄로 설치하고, Apache 2.0 라이선스 덕분에 상업 프로젝트에도 제약 없이 쓸 수 있습니다. v1.0 기준 8개 언어·54개 보이스를 지원하며, CLI 도구를 쓰면 EPUB·PDF·TXT 파일도 바로 읽어 음성 파일로 뽑아낼 수 있습니다.
+장면 번호와 고정 문장 ID를 묶고 읽는 속도나 화자가 바뀔 때만 버전을 올린다. 새 문장을 끼운 뒤 기존 음성 파일을 얼마나 재사용할 수 있는지 세어 보자.
+
+Kokoro TTS는 82M 파라미터짜리 초경량 오픈소스 TTS 모델입니다. `pip install kokoro` 한 줄로 설치하고, Apache 2.0 라이선스 덕분에 상업 프로젝트에도 제약 없이 쓸 수 있습니다. v1.0 기준 8개 언어·54개 보이스를 지원하며, CLI 도구를 쓰면 EPUB·PDF·TXT 파일도 바로 읽어 음성 파일로 뽑아낼 수 있습니다.
 
 ---
 

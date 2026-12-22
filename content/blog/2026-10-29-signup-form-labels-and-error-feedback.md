@@ -1,5 +1,5 @@
 ---
-title: '가입 폼 사용성: 라벨과 오류 메시지부터 고치기'
+title: "가입 폼에서 오류 뒤에도 입력을 이어가게 만드는 법"
 slug: signup-form-labels-and-error-feedback
 date: '2026-10-29'
 category: App Dev
@@ -7,9 +7,7 @@ tags:
   - Accessibility
   - UX
   - Web Forms
-description: >-
-  가입 폼을 개선할 때 새 디자인보다 먼저 점검할 라벨, 오류 메시지, 입력값 보존과 키보드 이동을 정리합니다. 이메일 입력 예시와 직접
-  실행할 수 있는 검수 시나리오로 작은 서비스에서도 적용할 수 있는 폼 사용성 기준을 제안합니다.
+description: "이메일을 틀리고 약관에 체크한 채 전송해 본다."
 published: true
 automated: true
 recoveredAt: '2026-10-31T11:50:20.639Z'
@@ -33,7 +31,11 @@ coverCredit:
     href="//commons.wikimedia.org/w/index.php?title=User:Tom_Schr%C3%B6dinger&amp;action=edit&amp;redlink=1"
     class="new" title="User:Tom Schrödinger (page does not exist)">Tom Hall</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: small-website-core-web-vitals-checklist
 ---
+오류를 고칠 때 약관을 다시 선택해야 하거나 키보드 초점이 화면 맨 위로 돌아갔다면 실패다. 다음 시험에서는 주소를 바로잡은 뒤 이전 오류 안내가 더 이상 읽히지 않는지도 확인한다.
+
 ## 입력 폼의 품질은 실패했을 때 드러난다
 
 정상적인 이메일을 넣고 제출하는 테스트만으로는 가입 폼을 충분히 검수할 수 없다. 주소를 잘못 입력하거나 서버 응답이 늦을 때, 사용자가 무엇을 고쳐야 하는지 알 수 있어야 한다. 디자인을 다시 만들기 전에 라벨과 오류 처리부터 확인하는 이유다.

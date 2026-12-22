@@ -1,5 +1,5 @@
 ---
-title: 'OpenAI Agents API 완전 정복: 실전 구축 가이드'
+title: "OpenAI 에이전트의 주문 재시도와 중복 처리"
 slug: openai-agents-api-guide-2026
 date: '2026-10-07'
 category: AI Tools
@@ -10,7 +10,7 @@ tags:
   - MCP
   - 멀티에이전트
   - AI개발
-description: 'OpenAI Agents API 퍼블릭 베타의 핵심 기능, API 키 설정부터 세션 모니터링까지 공식 문서 기반으로 정리했습니다.'
+description: "주문 요청 직후 연결이 끊기는 상황을 테스트할 때는 대화 로그 대신 주문 장부를 기준으로 삼자."
 cover: /images/posts/openai-agents-api-guide-2026/ai-neural-inputs.webp
 published: true
 automated: true
@@ -23,9 +23,12 @@ coverCredit:
   license: Unsplash License
   licenseUrl: 'https://unsplash.com/license'
   alt: 신경망의 입력과 출력을 표현한 다채로운 입체 구조
+updated: "2026-12-22"
+related: n8n-selfhosted-ai-agent-workflow-automation
 ---
-## TL;DR
+같은 요청을 두 번 전달한 뒤 장부에 주문 한 건과 같은 접수 번호가 남는지 본다. 결과를 조회할 수 없으면 새 주문을 만들지 말고 확인 대기로 넘긴다.
 
+## 핵심 내용
 - OpenAI Agents API가 2026년 9월 10일 퍼블릭 베타로 공개됐다.
 - Codex 하네스 기반으로 멀티 에이전트 오케스트레이션, MCP 서버 연동, 컨텍스트 자동 압축을 지원한다.
 - 별도 추가 요금 없이 토큰·도구 사용량만 과금되며, **2026년 10월 5일부터 청구가 시작**된다.

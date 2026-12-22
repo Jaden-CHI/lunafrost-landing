@@ -1,5 +1,5 @@
 ---
-title: 'Google Connected Apps Platform: MCP로 Gemini·Search에 앱 노출하기'
+title: "Gemini 연결 앱에서 조회와 실행 권한 분리하기"
 slug: google-connected-apps-platform-mcp-gemini-search
 date: '2026-11-01'
 category: App Dev
@@ -11,9 +11,7 @@ tags:
   - Connected Apps
   - AI Agent
   - Android
-description: >-
-  2026년 10월 28일 출시된 Google Connected Apps Platform을 통해 개발자가 MCP 서버·Android
-  AppFunctions로 Gemini 앱과 Google Search AI Mode에 앱을 직접 배포하는 방법을 정리합니다.
+description: "“다음 주 화요일 빈 시간 알려 줘”라는 요청을 두 번 보낸 뒤 달력에 일정이 추가되지 않았는지 확인한다."
 cover: /images/posts/daily-2026-11-01/commons-129773144.webp
 published: true
 automated: true
@@ -37,8 +35,12 @@ coverCredit:
   verifiedAt: '2026-11-01T04:19:42.950Z'
   originalArtist: Our World in Data
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: n8n-selfhosted-ai-agent-workflow-automation
 ---
-> **TL;DR** Google이 2026년 10월 28일 Connected Apps Platform을 공개했습니다. 기존에는 Google과 개별 파트너십을 맺어야만 Gemini·Search에 앱을 노출할 수 있었지만, 이제는 누구나 공개 절차로 등록할 수 있습니다. 진입 경로는 **원격 MCP 서버**와 **Android AppFunctions** 두 가지이며, 현재 미국 개발자 대상 베타로 운영 중입니다.
+이어 “두 번째 시간으로 잡아 줘”라고 했을 때 후보가 그사이 바뀌었다면 시간을 다시 묻도록 한다. 순번만 저장하면 잘못된 사람에게 초대가 갈 수 있다.
+
+Google이 2026년 10월 28일 Connected Apps Platform을 공개했습니다. 기존에는 Google과 개별 파트너십을 맺어야만 Gemini·Search에 앱을 노출할 수 있었지만, 이제는 누구나 공개 절차로 등록할 수 있습니다. 진입 경로는 **원격 MCP 서버**와 **Android AppFunctions** 두 가지이며, 현재 미국 개발자 대상 베타로 운영 중입니다.
 
 ---
 

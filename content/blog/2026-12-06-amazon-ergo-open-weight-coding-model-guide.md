@@ -1,5 +1,5 @@
 ---
-title: "Amazon Ergo 1.0: Bedrock과 자체 호스팅 비용 비교법"
+title: "Amazon Ergo 호스팅 비용을 통과한 수정 건수로 비교하기"
 slug: amazon-ergo-open-weight-coding-model-guide
 date: '2026-12-06'
 category: AI Tools
@@ -13,7 +13,7 @@ tags:
   - MoE
   - 자체호스팅
   - HuggingFace
-description: "코딩 모델을 외부 API로 호출할지 직접 운영할지 판단하기 위해 토큰 비용, 작업 성공률, 유휴 시간을 함께 계산합니다."
+description: "한 달에 30만 원으로 수정 100건을 제안해 60건을 채택했다면 건당 5천 원이다."
 cover: /images/posts/daily-2026-12-06/commons-177510703.webp
 published: true
 automated: true
@@ -35,7 +35,11 @@ coverCredit:
   verifiedAt: '2026-12-06T05:46:26.203Z'
   originalArtist: 155LA3
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: claude-platform-google-cloud-anthropic-managed
 ---
+40만 원으로 100건을 채택하는 환경은 월 지출이 커도 건당 4천 원이다. 이 가상 비교에서 채택 조건은 두 환경 모두 같은 테스트와 사람의 리뷰를 통과하는 것이다.
+
 Amazon Ergo 1.0으로 코딩 작업을 처리할 때 첫 질문은 ‘가중치를 받을 수 있는가’보다 ‘한 달에 몇 건을 검토까지 끝내는가’에 가깝다. 같은 모델이라도 업무 시간에만 짧게 사용하는 팀과 야간에도 대량 작업을 돌리는 팀은 서버를 쓰는 시간이 다르다.
 
 ## 전체 파라미터와 활성 파라미터 구분하기

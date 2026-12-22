@@ -1,5 +1,5 @@
 ---
-title: Crawl4AI로 웹 페이지를 LLM 먹이로 만들기
+title: "Crawl4AI에서 본문 추출 누락을 잡는 기준"
 slug: crawl4ai-llm-ready-web-scraping-guide
 date: '2026-11-11'
 category: AI Tools
@@ -12,9 +12,7 @@ tags:
   - LLM
   - Python
   - 셀프호스트
-description: >-
-  페이지당 요금 없이 웹을 LLM-ready 마크다운으로 변환하는 오픈소스 크롤러 Crawl4AI의 설치부터 Ollama 연동 로컬 RAG
-  파이프라인까지 실전 가이드.
+description: "이 블로그처럼 메뉴와 푸터가 긴 페이지는 글자 수만으로 추출 성공을 판단하기 어렵다."
 cover: /images/posts/daily-2026-11-11/commons-138494876.webp
 published: true
 automated: true
@@ -37,10 +35,14 @@ coverCredit:
   verifiedAt: '2026-11-14T01:58:13.432Z'
   originalArtist: Robin Fensom
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: lightpanda-headless-browser-ai-agents
 ---
+원문에서 제목, 중간 표의 마지막 셀, 본문 끝의 사진 출처를 하나씩 골라 결과에 남았는지 확인한다. 메뉴를 두 번 가져와도 이 세 값을 대신할 수는 없다.
+
 > 2026-11-11 누락분을 2026-11-14에 보완 발행한 글입니다.
 
-> **TL;DR** Crawl4AI는 Playwright 기반 오픈소스 Python 크롤러로, 광고·네비게이션·쿠키 배너를 걷어내고 웹 페이지를 LLM-ready 마크다운 또는 구조화 JSON으로 변환합니다. Apache 2.0 라이선스, 페이지당 요금 없음. Ollama와 연결하면 추출 비용도 $0입니다. Docker API 셀프호스트 사용자는 보안 취약점 패치가 집중된 최신 버전으로 즉시 업그레이드하세요.
+Crawl4AI는 Playwright 기반 오픈소스 Python 크롤러로, 광고·네비게이션·쿠키 배너를 걷어내고 웹 페이지를 LLM-ready 마크다운 또는 구조화 JSON으로 변환합니다. Apache 2.0 라이선스, 페이지당 요금 없음. Ollama와 연결하면 추출 비용도 $0입니다. Docker API 셀프호스트 사용자는 보안 취약점 패치가 집중된 최신 버전으로 즉시 업그레이드하세요.
 
 ---
 

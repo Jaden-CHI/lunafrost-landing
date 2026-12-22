@@ -1,5 +1,5 @@
 ---
-title: 'Pinokio: 설치 지옥 없이 로컬 AI를 원클릭으로'
+title: "Pinokio에서 설치 실패 뒤 남은 파일 확인하기"
 slug: pinokio-local-ai-one-click-browser
 date: '2026-11-10'
 category: Tech Trends
@@ -14,9 +14,7 @@ tags:
   - 음성클로닝
   - 영상생성
   - 노코드
-description: >-
-  터미널·conda·pip 없이 ComfyUI, Ollama, AudioCraft 등 200개 이상의 오픈소스 AI 도구를 원클릭으로 로컬
-  실행하는 Pinokio의 구조와 활용법을 공식 자료 기반으로 정리합니다.
+description: "다운로드가 끝난 뒤 앱이 열리지 않을 때는 설치 폴더, 모델 저장 위치, 실행 로그의 마지막 성공 단계를 나란히 적는다."
 cover: /images/posts/daily-2026-11-10/commons-97529987.webp
 published: true
 automated: true
@@ -42,7 +40,11 @@ coverCredit:
     href="https://www.flickr.com/people/85278812@N00">Robbie Sproule</a> from
     Montreal, Canada
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: localai-openai-compatible-local-ai-server-guide
 ---
+이미 받은 대용량 모델을 다시 내려받는 일과 실행 환경을 다시 만드는 일을 분리하면 디스크 여유가 적을 때 특히 도움이 된다.
+
 > 2026-11-10 누락분을 2026-11-14에 보완 발행한 글입니다.
 
 **TL;DR** — Pinokio는 `git clone`, `conda`, `pip`, CUDA 환경 설정 없이 AI 앱을 원클릭으로 로컬 설치·실행하는 "AI 브라우저"입니다. MIT 라이선스·무료이며, ComfyUI·Ollama·AudioCraft·Wan2.1 등 200개 이상의 오픈소스 앱을 지원합니다. 단, 런타임 바이너리 자체는 오픈소스가 아님을 인지하고 사용해야 합니다.

@@ -1,5 +1,5 @@
 ---
-title: '블로그 공유 이미지, 출처와 중복을 함께 관리하는 법'
+title: "블로그 커버 74장의 중복과 출처를 따로 확인하는 법"
 slug: blog-open-images-license-and-deduplication
 date: '2026-10-12'
 category: Content
@@ -8,7 +8,7 @@ tags:
   - 블로그
   - 저작권
   - 자동화
-description: '공유 이미지를 블로그에 넣을 때 검색 결과부터 원본 라이선스 확인, 출처 기록, 중복 검증까지 연결하는 운영 방법을 정리합니다.'
+description: "12월 22일 공개 글 74편에서 추출한 커버 경로는 모두 달랐다."
 published: true
 automated: true
 recoveredAt: '2026-10-19T04:50:24.113Z'
@@ -31,9 +31,12 @@ coverCredit:
     <a rel="nofollow" class="external free"
     href="https://www.vpnsrus.com/">https://www.vpnsrus.com/</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: scheduled-blog-failure-recovery-checklist
 ---
-## TL;DR
+저장소의 npm run test:blog 검사에서도 로컬 커버의 동일 파일 해시가 중복되지 않았다. 단, 같은 사진을 다르게 자르거나 다시 압축하면 값이 달라진다. 마지막 검토에서는 사진 원문 주소와 구도를 함께 비교해야 한다.
 
+## 핵심 내용
 - 검색 결과에 나온 이미지를 곧바로 게시하지 말고 원본 페이지의 사용 조건을 확인합니다.
 - 이미지 주소뿐 아니라 원본 ID와 파일 해시를 기록하면 반복 사용을 줄일 수 있습니다.
 - 이미지가 준비되지 않았을 때는 글 작성부터 반복하기보다 이미지 단계에서 먼저 중단하는 편이 효율적입니다.

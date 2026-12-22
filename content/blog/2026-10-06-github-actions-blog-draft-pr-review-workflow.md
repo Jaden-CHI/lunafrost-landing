@@ -1,5 +1,5 @@
 ---
-title: GitHub Actions로 블로그 초안 PR 자동 검토 워크플로 만들기
+title: "GitHub Actions에서 초안 검토와 공개를 나누는 법"
 slug: github-actions-blog-draft-pr-review-workflow
 date: '2026-10-06'
 category: Content
@@ -10,9 +10,7 @@ tags:
   - 블로그 자동화
   - Draft PR
   - CI/CD
-description: >-
-  Draft PR과 Claude Code GitHub Actions를 조합해 블로그 초안을 코드처럼 리뷰하는 자동화 워크플로 구축 방법을
-  설명합니다.
+description: "이 블로그는 12월 22일 예약 작업의 마지막 명령을 바꿨다."
 cover: /images/posts/github-actions-blog-draft-pr-review-workflow/cover.webp
 published: true
 sources: ["https://github.blog/changelog/2025-05-01-draft-pull-requests-are-now-available-in-all-repositories/","https://code.claude.com/docs/en/github-actions","https://github.blog/changelog/2025-11-07-actions-pull_request_target-and-environment-branch-protections-changes/","https://github.blog/changelog/2026-06-11-github-agentic-workflows-is-now-in-public-preview/"]
@@ -24,9 +22,12 @@ coverCredit:
   license: Unsplash License
   licenseUrl: 'https://unsplash.com/license'
   alt: 여러 모니터와 태블릿이 있는 개발 작업환경 사진
+updated: "2026-12-22"
+related: markdown-blog-draft-publication-guard
 ---
-## TL;DR
+예전에는 검사에 통과하면 main으로 바로 보냈지만 지금은 blog/draft-실행번호 브랜치에 커밋하고 일반 PR을 연다. 아래의 Draft PR 자동 리뷰 예시와 달리 공개를 결정하는 동작은 사람이 하는 병합이다.
 
+## 핵심 내용
 - 아래처럼 초안 제외 조건을 설정하면 **Draft PR**의 자동 리뷰를 건너뛰고, `Ready for review` 전환 시점에 워크플로가 트리거된다.
 - **Claude Code GitHub Actions**를 연동하면 PR에 AI 인라인 코멘트가 자동으로 달린다.
 - 트리거는 `pull_request_target` 대신 `pull_request`를 쓰는 것이 보안상 권장된다.
@@ -135,6 +136,6 @@ with:
 
 편집자가 초안의 틀린 요금을 지적하고 작성자가 금액만 고쳤다고 하자. 리뷰 시작 시점의 변경분만 검사하면 검색 결과에 노출되는 설명에는 옛 금액이 남을 수 있다. 본문과 설명, 표에 같은 값이 쓰였는지를 마지막 커밋에서 다시 대조한다.
 
-이 블로그는 일일 자동 발행과 수동 검토를 구분한다. 아래 초안 PR 방식은 선택 가능한 편집 절차다. 승인을 필수로 둘 때는 ‘검토 시작’ 이벤트를 ‘게시 승인’과 같은 신호로 쓰지 않는다.
+승인을 필수로 둘 때는 ‘검토 시작’ 이벤트를 ‘게시 승인’과 같은 신호로 쓰지 않는다.
 
 커버 이미지: [Jakub Zerdzicki](https://unsplash.com/photos/developer-working-on-multiple-screens-in-a-dark-office-v9iowyOH7QQ) · [Unsplash License](https://unsplash.com/license). 본문 이해를 돕기 위한 자료 이미지입니다.

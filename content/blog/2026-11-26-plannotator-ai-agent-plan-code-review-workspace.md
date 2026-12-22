@@ -1,5 +1,5 @@
 ---
-title: 'Plannotator: AI 에이전트 계획을 로컬에서 어노테이션하기'
+title: "Plannotator의 검토 의견을 테스트 조건으로 바꾸기"
 slug: plannotator-ai-agent-plan-code-review-workspace
 date: '2026-11-26'
 category: AI Tools
@@ -13,9 +13,7 @@ tags:
   - Claude Code
   - 개발도구
   - 에이전트워크플로
-description: >-
-  Claude Code, Codex, Copilot CLI 등 AI 코딩 에이전트가 세운 계획과 diff를 로컬 브라우저에서
-  어노테이션·승인·거부하고 피드백을 한 번에 돌려보낼 수 있는 Human-in-the-loop 리뷰 도구 Plannotator를 소개합니다.
+description: "“모바일에서 보기 좋게”라는 의견 대신 “폭 360픽셀에서 긴 파일명을 넣어도 저장 버튼이 보인다”라고 남긴다."
 cover: /images/posts/daily-2026-11-26/commons-109291350.webp
 published: true
 automated: true
@@ -39,9 +37,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Mbrickn"
     title="User:Mbrickn">Mbrickn</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: opencode-terminal-ai-coding-agent-guide
 ---
-## TL;DR
+수정 뒤에는 같은 파일명으로 다시 확인한다. 의견이 사라졌다는 사실보다 이전에 실패한 조건을 통과했는지가 계획 검토의 종료 기준이다.
 
+## 핵심 내용
 AI 코딩 에이전트가 계획을 제안하거나 diff를 만들 때, 개발자가 로컬 브라우저에서 마크업·어노테이션·승인·거부를 에이전트에게 한 번에 되돌려줄 수 있는 중간 검토 레이어가 없다는 문제를 **Plannotator**가 해결합니다. Claude Code의 `ExitPlanMode`를 훅으로 가로채 계획 리뷰 UI를 자동으로 열고, git diff나 GitHub PR·GitLab MR도 같은 창에서 코드 리뷰할 수 있습니다. TypeScript로 작성된 MIT/Apache-2.0 오픈소스이며, 사용 텔레메트리를 수집하지 않습니다.
 
 ---

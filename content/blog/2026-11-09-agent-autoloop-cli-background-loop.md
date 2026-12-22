@@ -1,5 +1,5 @@
 ---
-title: 'agent-autoloop: CLI 에이전트를 백그라운드 루프로'
+title: "agent-autoloop을 멈춰야 하는 반복 신호"
 slug: agent-autoloop-cli-background-loop
 date: '2026-11-09'
 category: AI Tools
@@ -11,7 +11,7 @@ tags:
   - 오픈소스
   - 자동화
   - TypeScript
-description: "agent-autoloop의 백그라운드 실행 구조와 반복 작업이 진전 없이 계속될 때 멈출 조건을 예제로 살펴봅니다."
+description: "세 번의 시도에서 수정 파일은 매번 달라도 첫 실패 테스트와 오류 위치가 같다면 진전이 없는 것으로 보자."
 cover: /images/posts/daily-2026-11-09/commons-84890862.webp
 published: true
 automated: true
@@ -37,7 +37,11 @@ coverCredit:
     href="//commons.wikimedia.org/w/index.php?title=User:GabaPy&amp;action=edit&amp;redlink=1"
     class="new" title="User:GabaPy (page does not exist)">Gabriela P.</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: opensre-ai-sre-agent-cicd
 ---
+마지막 성공 커밋과 세 번의 차이만 묶어 사람이 읽도록 넘긴다. 같은 실패를 다시 모델에 보내는 것보다 원인을 찾을 단서가 늘어난다.
+
 > 2026-11-09 누락분을 2026-11-14에 보완 발행한 글입니다.
 
 > **소급 작성 고지**: 발행 예정일은 2026-11-09이나 실제 조사일은 2026-11-14 KST입니다. v1.7.0 이후 릴리스는 이 글에서 다루지 않습니다.

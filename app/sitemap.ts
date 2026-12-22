@@ -8,7 +8,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const posts = await getBlogPosts();
     blogUrls = posts.map((post) => ({
       url: `https://moonyth.app/blog/${post.slug}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.updated || post.date),
       changeFrequency: "weekly",
       priority: 0.8,
     }));

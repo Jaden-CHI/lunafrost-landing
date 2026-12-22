@@ -1,5 +1,5 @@
 ---
-title: 'LocalAI: GPU 없이 OpenAI 호환 로컬 AI 서버 구축하기'
+title: "LocalAI로 옮기기 전에 호환성을 확인할 세 요청"
 slug: localai-openai-compatible-local-ai-server-guide
 date: '2026-11-14'
 category: AI Tools
@@ -13,9 +13,7 @@ tags:
   - API서버
   - Go
   - 음성인식
-description: >-
-  GPU 없이 텍스트·음성·이미지·비전을 하나의 OpenAI 호환 API로 서빙하는 오픈소스 로컬 AI 엔진 LocalAI의 핵심 기능과
-  v4.11·v4.12 신기능을 실전 관점에서 정리합니다.
+description: "짧은 한국어 문장, 긴 입력, 잘못된 모델 이름을 차례로 보내는 시험을 권한다."
 cover: /images/posts/daily-2026-11-14/commons-105212008.webp
 published: true
 automated: true
@@ -39,8 +37,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.flickr.com/people/60309882@N00">walknboston</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: pinokio-local-ai-one-click-browser
 ---
-> **TL;DR** — LocalAI는 클라우드 없이 소비자급 하드웨어에서 텍스트·음성·이미지·비전을 단일 OpenAI 호환 REST API로 서빙하는 오픈소스 엔진입니다. `base_url` 하나만 바꾸면 기존 OpenAI 클라이언트 코드가 그대로 동작하며, v4.11부터 모델 페일오버 체인·Decisions API·화자 분리 오디오 씬이 추가됐습니다.
+첫 응답이 정상이어도 마지막 요청에서 프로그램이 무한 재시도하면 주소만 바꿔서는 운영할 수 없다. 상태 코드와 화면의 오류 안내를 한 쌍으로 기록한다.
+
+LocalAI는 클라우드 없이 소비자급 하드웨어에서 텍스트·음성·이미지·비전을 단일 OpenAI 호환 REST API로 서빙하는 오픈소스 엔진입니다. `base_url` 하나만 바꾸면 기존 OpenAI 클라이언트 코드가 그대로 동작하며, v4.11부터 모델 페일오버 체인·Decisions API·화자 분리 오디오 씬이 추가됐습니다.
 
 ---
 

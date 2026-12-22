@@ -1,5 +1,5 @@
 ---
-title: 'Claude Haiku 5.5 실전 가이드: 초저가 대용량 AI API'
+title: "Claude Haiku 분류 작업에서 검토 비용 계산하기"
 slug: claude-haiku-5-5-guide-low-cost-api
 date: '2026-10-13'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - Haiku
   - Batch API
   - 비용최적화
-description: >-
-  2026년 10월 출시된 Claude Haiku 5.5의 공식 스펙, 가격표, Batch API 활용법, 주의사항을 한국 개발자 관점에서
-  정리했습니다.
+description: "하루 1,000건 중 사람이 다시 읽는 비율이 3%에서 8%로 오르는 예를 보자."
 cover: /images/posts/claude-haiku-5-5-guide-low-cost-api/commons-95608092.webp
 published: true
 automated: true
@@ -34,9 +32,12 @@ coverCredit:
   verifiedAt: '2026-10-19T04:50:26.833Z'
   originalArtist: mikemacmarketing
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: claude-haiku-5-5-multiagent-cost-optimization
 ---
-## TL;DR
+한 건에 2분이면 하루 100분이 추가된다. 모델 요금 절감액과 비교할 값은 이 100분의 인건비다. 아래 요금표를 현재 견적으로 쓰기 전에는 계약 단가부터 바꿔 넣자.
 
+## 핵심 내용
 - Claude Haiku 5.5가 2026년 10월 7일 출시. 모델 ID는 `claude-haiku-5-5`
 - 입력 $0.10/MTok, 출력 $0.50/MTok (100K 토큰 이하) — 이전 세대(Haiku 4.5) 대비 각각 90% 절감
 - 컨텍스트 윈도우 1M 토큰, 최대 출력 128K 토큰, Adaptive Thinking 지원

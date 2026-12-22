@@ -1,5 +1,5 @@
 ---
-title: dlt로 REST API를 DuckDB에 5분 만에 연결하기
+title: "dlt와 DuckDB로 증분 적재할 때 빠진 행 찾기"
 slug: dlt-rest-api-duckdb-pipeline
 date: '2026-11-28'
 category: App Dev
@@ -11,9 +11,7 @@ tags:
   - Python
   - ELT
   - 오픈소스
-description: >-
-  오픈소스 Python 라이브러리 dlt로 REST API 데이터를 DuckDB에 적재하는 파이프라인을 구성하는 방법을 공식 문서 기준으로
-  정리했습니다.
+description: "첫 페이지 끝에 10시 정각의 주문 A, 다음 페이지 첫 줄에 같은 시각의 주문 B가 있다고 하자."
 cover: /images/posts/daily-2026-11-28/commons-64417238.webp
 published: true
 automated: true
@@ -39,8 +37,12 @@ coverCredit:
     class="new" title="User:Variablepuma (page does not exist)">Dylan
     Speidel</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: docetl-llm-declarative-etl-pipeline
 ---
-> **TL;DR** `pip install dlt` 한 줄로 설치하고, `dlt init rest_api duckdb`로 프로젝트를 초기화하면 REST API → DuckDB 파이프라인 뼈대가 바로 완성됩니다. 스키마 추론·중첩 정규화·증분 로딩을 자동으로 처리해 주기 때문에, 데이터 적재 보일러플레이트를 직접 짤 필요가 없습니다.
+마지막 시각보다 큰 행만 받으면 B가 사라진다. 경계 시각을 포함해 다시 읽고 주문 ID로 합친 뒤 A와 B가 각각 한 행인지 확인한다.
+
+`pip install dlt` 한 줄로 설치하고, `dlt init rest_api duckdb`로 프로젝트를 초기화하면 REST API → DuckDB 파이프라인 뼈대가 바로 완성됩니다. 스키마 추론·중첩 정규화·증분 로딩을 자동으로 처리해 주기 때문에, 데이터 적재 보일러플레이트를 직접 짤 필요가 없습니다.
 
 ---
 

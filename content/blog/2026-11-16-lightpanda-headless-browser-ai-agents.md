@@ -1,5 +1,5 @@
 ---
-title: 'Lightpanda: AI 에이전트를 위해 처음부터 다시 만든 헤드리스 브라우저'
+title: "Lightpanda 비교 전에 정적 HTML로 충분한지 확인하기"
 slug: lightpanda-headless-browser-ai-agents
 date: '2026-11-16'
 category: AI Tools
@@ -12,9 +12,7 @@ tags:
   - Playwright
   - 브라우저 자동화
   - 오픈소스
-description: >-
-  Chromium 포크가 아닌 Zig로 처음부터 작성한 헤드리스 브라우저 Lightpanda. CDP·WebDriver·MCP 세 프로토콜을
-  동시 지원하며 2026년 10월 1.0.0 정식 출시. 개발자와 AI 에이전트 인프라 팀이 알아야 할 사항을 정리했습니다.
+description: "이 사이트의 블로그 목록처럼 첫 응답에 글 링크가 있으면 브라우저를 띄우지 않고도 목록을 셀 수 있다."
 cover: /images/posts/daily-2026-11-16/commons-177736078.webp
 published: true
 automated: true
@@ -40,8 +38,12 @@ coverCredit:
     class="new" title="User:Anaf Ibn Shahibul 2 (page does not exist)">Anaf Ibn
     Shahibul 2</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: crawl4ai-llm-ready-web-scraping-guide
 ---
-> **TL;DR** — Lightpanda는 Chromium 포크가 아닌, Zig로 처음부터 새로 작성한 헤드리스 브라우저입니다. 2026년 10월 1.0.0 정식 출시와 함께 CDP·WebDriver·MCP 세 가지 웹 자동화 프로토콜을 모두 기본 지원하는 첫 번째 브라우저가 됐습니다. 그래픽 렌더링은 의도적으로 제외했고, Playwright·Puppeteer·Selenium과 그대로 연동됩니다. 라이선스는 AGPL-3.0-only입니다.
+비교 대상으로는 첫 응답이 비어 있고 선택 후에 표가 채워지는 페이지도 넣는다. 두 결과를 합산하면 실제로 렌더링이 필요한 경우의 비용이 가려진다.
+
+Lightpanda는 Chromium 포크가 아닌, Zig로 처음부터 새로 작성한 헤드리스 브라우저입니다. 2026년 10월 1.0.0 정식 출시와 함께 CDP·WebDriver·MCP 세 가지 웹 자동화 프로토콜을 모두 기본 지원하는 첫 번째 브라우저가 됐습니다. 그래픽 렌더링은 의도적으로 제외했고, Playwright·Puppeteer·Selenium과 그대로 연동됩니다. 라이선스는 AGPL-3.0-only입니다.
 
 ---
 

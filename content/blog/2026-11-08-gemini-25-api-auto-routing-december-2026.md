@@ -1,5 +1,5 @@
 ---
-title: "Gemini 2.5 API 전환 후 확인할 응답과 비용"
+title: "Gemini API 전환에서 응답 형식과 비용 비교하기"
 slug: gemini-25-api-auto-routing-december-2026
 date: '2026-11-08'
 category: AI Tools
@@ -10,7 +10,7 @@ tags:
   - breaking change
   - LLM
   - 개발자
-description: "기존 Gemini 2.5 요청이 정상 응답하더라도 처리 모델과 과금, 출력 형식이 달라질 수 있어 점검할 항목을 정리합니다."
+description: "같은 영수증을 전환 전후에 읽혀 합계가 12000이라는 숫자인지 쉼표가 든 문자열인지 확인한다."
 cover: /images/posts/daily-2026-11-08/commons-92188968.webp
 published: true
 automated: true
@@ -35,7 +35,11 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.flickr.com/people/9361468@N05">quapan</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: openai-gpt5-o3-api-shutdown-migration
 ---
+눈으로는 같아 보여도 정산 프로그램에서 다른 결과가 난다. 자동으로 처리된 건과 사람이 고친 건을 구분해야 전환 비용을 과소평가하지 않는다.
+
 > 2026-11-08 누락분을 2026-11-14에 보완 발행한 글입니다.
 
 ## 12월 1일 이후에는 호출 성공만 확인하지 않기

@@ -1,5 +1,5 @@
 ---
-title: 'open-code-review: Alibaba 2년 실전 검증 AI 코드 리뷰 CLI'
+title: "open-code-review로 댓글 수보다 유용한 결과 측정하기"
 slug: alibaba-open-code-review-ai-cli
 date: '2026-11-19'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - Alibaba
   - 개발도구
   - 코드품질
-description: >-
-  Alibaba가 2년간 내부에서 수백만 건의 결함을 탐지하며 검증한 AI 코드 리뷰 CLI `open-code-review`를 소개합니다.
-  하이브리드 아키텍처, 40개 이상 언어 지원, Claude Code·GitHub Copilot·OpenCode 연동까지 정리했습니다.
+description: "수정 전에는 실패하고 수정 후에는 통과하는 테스트가 있는 작은 변경을 고른다."
 cover: /images/posts/daily-2026-11-19/commons-182489025.webp
 published: true
 automated: true
@@ -36,8 +34,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.linkedin.com/in/beckett-l-687b7713b/">Beckett LeClair</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: gemini-api-cli-agent-ci-pipeline
 ---
-> **TL;DR** `alibaba/open-code-review`는 Alibaba가 2년간 내부 AI 코드 리뷰 도구로 운영하며 수백만 건의 결함을 탐지한 뒤 2026년 5월 Apache-2.0으로 오픈소스 공개한 CLI입니다. 결정론적 파이프라인과 LLM 에이전트를 조합한 하이브리드 설계가 핵심이며, Claude Code·GitHub Copilot·OpenCode 등 주요 에이전트에 플러그인으로 붙일 수 있습니다.
+리뷰 도구에 수정 전 버전을 보여 주고 실패 입력을 정확히 짚는지 본다. 수정 후에도 같은 경고를 반복한다면 검토 시간 절감분에서 그 확인 시간을 빼야 한다.
+
+`alibaba/open-code-review`는 Alibaba가 2년간 내부 AI 코드 리뷰 도구로 운영하며 수백만 건의 결함을 탐지한 뒤 2026년 5월 Apache-2.0으로 오픈소스 공개한 CLI입니다. 결정론적 파이프라인과 LLM 에이전트를 조합한 하이브리드 설계가 핵심이며, Claude Code·GitHub Copilot·OpenCode 등 주요 에이전트에 플러그인으로 붙일 수 있습니다.
 
 ---
 

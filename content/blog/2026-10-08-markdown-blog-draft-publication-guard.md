@@ -1,5 +1,5 @@
 ---
-title: Markdown 블로그 초안이 공개되지 않게 막는 법
+title: "Markdown 초안이 목록과 상세 주소에 노출되지 않게 하려면"
 slug: markdown-blog-draft-publication-guard
 date: '2026-10-08'
 category: App Dev
@@ -8,7 +8,7 @@ tags:
   - Next.js
   - 블로그
   - 테스트
-description: Markdown 기반 블로그에서 공개 여부를 엄격하게 검사하고 목록·상세 페이지·사이트맵이 같은 규칙을 따르도록 구성하는 방법입니다.
+description: "12월 22일 이 저장소에서 Node.js 22.17.0으로 existingPosts를 실행했다."
 published: true
 automated: true
 recoveredAt: '2026-10-19T04:55:35.603Z'
@@ -29,9 +29,26 @@ coverCredit:
   verifiedAt: '2026-10-19T04:55:35.603Z'
   originalArtist: tony_duell
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: github-actions-blog-draft-pr-review-workflow
 ---
-## TL;DR
+Markdown 80건 중 published가 불리언 true인 파일은 74건이었다. 나머지 6건 중에는 공개 글과 주소가 같은 초안도 있다. 주소의 200 응답만으로는 초안 노출을 판별할 수 없어 실제 반환한 제목과 본문까지 대조해야 한다.
 
+## 파일 개수를 확인한 명령
+
+저장소 루트에서 실행한 읽기 전용 검사다. 글이 추가되면 숫자는 달라진다.
+
+~~~sh
+node --input-type=module -e '
+import { existingPosts } from "./scripts/blog-content.mjs";
+const posts = existingPosts("content/blog");
+console.log(posts.length, posts.filter(p => p.published === true).length);
+'
+~~~
+
+출력은 `80 74`였다. 이 검사는 현재 체크아웃한 브랜치의 파일만 센다. 검토용 브랜치에서 공개 플래그를 미리 설정해도 운영 브랜치에 병합되기 전에는 운영 사이트의 숫자가 바뀌지 않는다.
+
+## 핵심 내용
 - 공개 상태는 제목이나 파일 경로가 아니라 명확한 메타데이터로 관리합니다.
 - 목록에서만 초안을 숨기면 주소를 아는 사람이 상세 페이지에 접근할 수 있습니다.
 - 문자열과 불리언을 구별하는 검증을 테스트에 포함해야 합니다.

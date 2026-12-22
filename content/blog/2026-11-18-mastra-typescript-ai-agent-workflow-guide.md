@@ -1,5 +1,5 @@
 ---
-title: 'Mastra 실전 가이드: TypeScript AI 에이전트·워크플로·메모리'
+title: "Mastra에서 대화 기억과 작업 상태를 나누는 기준"
 slug: mastra-typescript-ai-agent-workflow-guide
 date: '2026-11-18'
 category: AI Tools
@@ -12,9 +12,7 @@ tags:
   - MCP
   - Node.js
   - 에이전트프레임워크
-description: >-
-  Gatsby 팀이 만든 오픈소스 TypeScript AI 에이전트 프레임워크 Mastra의 핵심 구성
-  요소(에이전트·워크플로·메모리·평가·MCP)와 빠른 시작 방법을 1차 출처 기준으로 정리합니다.
+description: "고객이 어제 고른 배송지를 기억하는 것과 어제 발송이 끝났는지는 다른 문제다."
 cover: /images/posts/daily-2026-11-18/commons-157413772.webp
 published: true
 automated: true
@@ -38,8 +36,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Mohammed_Qays"
     title="User:Mohammed Qays">Mohammed Qays</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: vercel-ai-sdk-7-workflowagent-harnessagent-guide
 ---
-> **TL;DR** Mastra는 Gatsby 팀이 만든 Apache 2.0 오픈소스 TypeScript AI 에이전트 프레임워크다. 에이전트·워크플로·메모리·평가(evals)·MCP를 단일 패키지에 묶어 제공하며, `npm create mastra@latest` 한 줄로 시작할 수 있다. Python 전용 프레임워크(CrewAI 등)를 쓰기 어려운 TypeScript 풀스택 팀에게 검토할 만한 선택지다.
+예제의 대화 기록을 비운 뒤에도 주문 번호로 발송 상태를 복원할 수 있어야 한다. 아래 코드 조각은 구성 요소를 설명하는 용도이며 그대로 구동하는 완성 앱은 아니다.
+
+Mastra는 Gatsby 팀이 만든 Apache 2.0 오픈소스 TypeScript AI 에이전트 프레임워크다. 에이전트·워크플로·메모리·평가(evals)·MCP를 단일 패키지에 묶어 제공하며, `npm create mastra@latest` 한 줄로 시작할 수 있다. Python 전용 프레임워크(CrewAI 등)를 쓰기 어려운 TypeScript 풀스택 팀에게 검토할 만한 선택지다.
 
 ---
 

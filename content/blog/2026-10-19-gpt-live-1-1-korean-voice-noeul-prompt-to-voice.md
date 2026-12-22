@@ -1,5 +1,5 @@
 ---
-title: GPT-Live-1.1 한국어 음성 Noeul과 Prompt-to-Voice 실전 가이드
+title: "GPT-Live 음성 선택을 위한 한국어 청취 비교법"
 slug: gpt-live-1-1-korean-voice-noeul-prompt-to-voice
 date: '2026-10-19'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - OpenAI
   - 보이스앱
   - 한국어AI
-description: >-
-  OpenAI GPT-Live-1.1에 추가된 한국어 전용 목소리 Noeul과 텍스트 설명만으로 커스텀 음성을 만드는
-  Prompt-to-Voice를 활용해 음성 AI 앱을 만드는 방법을 정리했습니다.
+description: "두 목소리에 “101동 1001호”와 “10월 1일”을 같은 속도로 읽게 하고 파일 이름을 A와 B로 가린다."
 cover: >-
   /images/posts/gpt-live-1-1-korean-voice-noeul-prompt-to-voice/commons-85252166.webp
 published: true
@@ -36,9 +34,12 @@ coverCredit:
   verifiedAt: '2026-10-19T04:53:34.966Z'
   originalArtist: tony_duell
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: gpt-live-1-1-korean-voice-ai-app-guide
 ---
-## TL;DR
+청취자가 받아 적은 숫자를 먼저 대조한 뒤 선호도를 묻는다. 듣기 좋은 음성과 전달 오류가 적은 음성이 다르면 안내 방송에서는 후자를 택할 근거가 생긴다.
 
+## 핵심 내용
 - OpenAI가 [GPT-Live-1.1을 출시](https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704)하면서 한국어 전용 목소리 **Noeul**을 포함한 9개 자연어 목소리를 추가했습니다.
 - [Prompt-to-Voice](https://developers.openai.com/api/docs/guides/live)가 모든 API 고객에게 공개됐고, 커스텀 목소리 생성 자체는 **무료**입니다.
 - Full-Duplex 구조와 Native Decisions 통합으로 사용자가 말하는 도중에도 앱이 반응할 수 있습니다.

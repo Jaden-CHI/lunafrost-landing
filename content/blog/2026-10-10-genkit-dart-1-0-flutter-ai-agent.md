@@ -1,5 +1,5 @@
 ---
-title: 'Genkit Dart 1.0, Flutter 앱에 AI 에이전트 붙이기'
+title: "Flutter와 Genkit에서 늦게 도착한 답변 처리하기"
 slug: genkit-dart-1-0-flutter-ai-agent
 date: '2026-10-10'
 category: App Dev
@@ -10,9 +10,7 @@ tags:
   - AI Agent
   - pub.dev
   - Human-in-the-loop
-description: >-
-  2026년 10월 8일 정식 출시된 Genkit Dart 1.0의 핵심 기능과 Flutter 풀스택 AI 앱 개발 패턴을 공식 자료 기반으로
-  정리합니다.
+description: "검색창에 서울을 입력한 직후 부산으로 바꾼 경우를 생각해 보자."
 cover: /images/posts/genkit-dart-1-0-flutter-ai-agent/ai-pattern-recognition.webp
 published: true
 automated: true
@@ -25,9 +23,12 @@ coverCredit:
   license: Unsplash License
   licenseUrl: 'https://unsplash.com/license'
   alt: 패턴 인식을 시각화한 다채로운 입체 점 배열
+updated: "2026-12-22"
+related: claude-async-tools-messages-api
 ---
-## TL;DR
+서울 응답을 2초 늦춘 가짜 서버로 두 응답의 순서를 뒤집으면 화면이 살아 있는지만 검사하는 코드의 한계가 드러난다. 마지막 검색어뿐 아니라 결과 카드의 지역명도 부산이어야 한다.
 
+## 핵심 내용
 Google이 2026년 10월 8일 **Genkit Dart 1.0** 안정 버전을 [공식 발표](https://flutter.dev/blog/announcing-genkit-dart-1-0)했다. Gemini, Claude, OpenAI를 단일 API로 교체할 수 있고, 타입 안전한 flow, Human-in-the-loop 인터럽트, 로컬 개발자 UI까지 갖춘 프로덕션 수준 AI 에이전트 프레임워크가 [pub.dev](https://dart.dev/blog/announcing-genkit-dart-1-0)에서 지금 바로 사용 가능하다.
 
 ---

@@ -1,5 +1,5 @@
 ---
-title: Dify 셀프호스트 도입 판단과 RAG 검증 계획
+title: "Dify에서 배송 규정 검색과 답변 오류 구분하기"
 slug: dify-self-host-rag-chatbot-ai-workflow-guide
 date: '2026-11-07'
 category: AI Tools
@@ -11,7 +11,7 @@ tags:
   - LLM
   - Docker
   - 오픈소스
-description: Dify 도입 전 살펴볼 운영 부담과 라이선스 조건, 문서 챗봇을 평가하는 구체적인 검증 계획을 정리합니다. 직접 설치한 후기가 아닌 문서 기반 분석입니다.
+description: "질문 하나에 문서 두 개를 준비한다."
 cover: /images/posts/daily-2026-11-07/commons-97505116.webp
 published: true
 automated: true
@@ -37,7 +37,11 @@ coverCredit:
     href="https://www.flickr.com/people/87273935@N00">Peter Shanks</a> from
     Hobart, Australia
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: leann-local-rag-lightweight-vector-db
 ---
+구판에는 무료 반품이 7일, 개정판에는 14일이라고 적고 시행일도 넣는다. 검색 목록에 구판만 있다면 색인 문제부터, 개정판이 맨 위인데 7일이라고 답하면 근거 선택부터 조사한다. 두 오류의 수정 위치가 다르다.
+
 > 2026-11-07 누락분을 2026-11-14에 발행했으며, 2026-11-21에 도입 판단과 검증 계획 중심으로 수정했습니다.
 >
 > **검증 범위:** AI 편집 도우미가 공식 설치 문서와 라이선스를 대조한 문서 기반 분석입니다. Dify를 직접 설치하거나 답변 품질을 측정한 사용기가 아닙니다. 아래 평가 기준은 제안이며 실측 결과가 아닙니다.

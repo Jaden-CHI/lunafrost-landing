@@ -1,5 +1,5 @@
 ---
-title: 'Gemini 4 Argon 실전 가이드: 1M 토큰과 Thinking Level 활용법'
+title: "Gemini 장문 입력에서 근거 누락을 찾는 방법"
 slug: gemini-4-argon-guide-1m-token-thinking-level
 date: '2026-10-16'
 category: AI Tools
@@ -12,9 +12,7 @@ tags:
   - GitHubCopilot
   - VercelAI
   - 에이전트
-description: >-
-  2026년 10월 GA된 Gemini 4 Argon의 핵심 사양, Thinking Level 3단계 실무 매핑, GitHub
-  Copilot·Vercel AI Gateway 연동 예제까지 공식 자료만으로 정리했습니다.
+description: "같은 계약 조항을 문서의 처음, 가운데, 마지막에 번갈아 넣고 질문은 고정한다."
 cover: >-
   /images/posts/gemini-4-argon-guide-1m-token-thinking-level/commons-127063241.webp
 published: true
@@ -39,9 +37,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.flickr.com/people/97024820@N00">Dave Ruske</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: context-mode-ai-coding-agent-context-window-saver
 ---
-## TL;DR
+답변에 날짜가 맞아도 폐기된 조항을 인용했다면 실패다. 근거 문단 번호까지 비교하면 긴 입력 자체가 필요한지, 관련 부분만 골라 보내도 되는지 판단하기 쉬워진다.
 
+## 핵심 내용
 - **Gemini 4 Argon**(`gemini-4-argon`)은 2026년 10월 13일 GA. 복잡한 코딩·에이전트·수학·과학 작업 특화 모델
 - **1M 토큰** 컨텍스트 창, Long Decode 활성화 시 최대 1M 토큰 출력 가능
 - **Thinking Level** low·medium·high 3단계로 비용과 정확도를 직접 제어

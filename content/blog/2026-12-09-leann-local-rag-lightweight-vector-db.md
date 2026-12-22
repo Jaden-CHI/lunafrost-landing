@@ -1,5 +1,5 @@
 ---
-title: 'LEANN: 임베딩 저장 없이 로컬 RAG를 돌리는 경량 벡터 DB'
+title: "LEANN 색인에서 삭제한 문서가 다시 검색되는지 확인하기"
 slug: leann-local-rag-lightweight-vector-db
 date: '2026-12-09'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - Python
   - 임베딩
   - 오픈소스
-description: >-
-  그래프 기반 선택적 재연산으로 벡터 저장소를 97% 줄이는 오픈소스 경량 벡터 DB LEANN의 작동 원리, 설치 방법, Python API
-  사용법을 1차 출처 기준으로 정리했습니다.
+description: "테스트 문서에 다른 파일에는 없는 문구를 넣고 검색한 뒤 그 문서만 삭제한다."
 cover: /images/posts/daily-2026-12-09/commons-131731459.webp
 published: true
 automated: true
@@ -34,9 +32,12 @@ coverCredit:
   verifiedAt: '2026-12-09T09:35:48.881Z'
   originalArtist: José Antonio Ortigueira Amor
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: dify-self-host-rag-chatbot-ai-workflow-guide
 ---
-## TL;DR
+색인을 갱신하고 같은 질문을 새 대화에서 반복한다. 검색 후보에 삭제 문서가 남았는지와 답변이 옛 문장을 되풀이하는지를 나눠 봐야 색인과 대화 기록을 구별할 수 있다.
 
+## 핵심 내용
 - LEANN은 임베딩 벡터를 디스크에 저장하지 않고, **가지치기된 그래프 구조만 저장**한 뒤 검색 시점에 임베딩을 재연산하는 경량 벡터 DB다.
 - 프로젝트 README와 기반 논문([arxiv:2506.08276](https://arxiv.org/abs/2506.08276))은 전통적인 벡터 DB 대비 **97% 저장소 절감**을 주장한다(독립 재현 벤치마크는 직접 확인하지 못했다).
 - `uv pip install leann`으로 설치하고, `LeannBuilder → LeannSearcher → LeannChat` 세 클래스로 로컬 RAG 파이프라인을 구성한다.

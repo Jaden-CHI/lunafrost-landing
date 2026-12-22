@@ -1,5 +1,5 @@
 ---
-title: 'Emdash Classic: AI 에이전트를 Git Worktree에서 병렬 실행하기'
+title: "Emdash와 Git Worktree에서 병렬 작업 분리하기"
 slug: emdash-classic-parallel-ai-agents-git-worktree
 date: '2026-12-16'
 category: AI Tools
@@ -10,7 +10,7 @@ tags:
   - Claude Code
   - 오픈소스
   - 병렬 개발
-description: "Emdash Classic으로 여러 코딩 에이전트를 Git worktree에서 병렬로 사용할 때 포트와 테스트 데이터, 통합 검사를 나누는 방법을 정리합니다."
+description: "이번 사이트 개편은 기존 작업 폴더에 미커밋 변경이 있어 origin/main에서 별도 worktree를 만드는 방식으로 진행했다."
 cover: /images/posts/daily-2026-12-16/commons-199291480.webp
 published: true
 automated: true
@@ -34,8 +34,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Shixart1985"
     title="User:Shixart1985">Shixart1985</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: opencode-terminal-ai-coding-agent-guide
 ---
-> **TL;DR** — Emdash Classic은 Claude Code, Codex, OpenCode 같은 CLI 에이전트를 각각의 Git worktree에서 동시에 실행하는 오픈소스(Apache-2.0) 데스크톱 앱이다. 앱 자체는 무료이며 에이전트 API 비용은 별도다. 2026년 11월 기준 신규 기능 개발은 팀용 클라우드 제품 Emdash 2.0으로 이전됐고, Classic은 버그 수정 모드로 유지된다.
+새 폴더에서 의존성을 설치하고 변경 목록을 따로 확인했다. 이 경험은 Git 작업 폴더 분리에 관한 것이며 Emdash 제품을 실행한 결과는 아니다.
+
+Emdash Classic은 Claude Code, Codex, OpenCode 같은 CLI 에이전트를 각각의 Git worktree에서 동시에 실행하는 오픈소스(Apache-2.0) 데스크톱 앱이다. 앱 자체는 무료이며 에이전트 API 비용은 별도다. 2026년 11월 기준 신규 기능 개발은 팀용 클라우드 제품 Emdash 2.0으로 이전됐고, Classic은 버그 수정 모드로 유지된다.
 
 ---
 

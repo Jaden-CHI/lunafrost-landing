@@ -1,5 +1,5 @@
 ---
-title: 'Genie 4 Interactions API: 개발자를 위한 세계 생성 모델'
+title: "Genie 세션에서 장면이 유지되는지 비교하는 법"
 slug: genie-4-interactions-api-gemini-interactive-world
 date: '2026-11-22'
 category: AI Tools
@@ -12,10 +12,7 @@ tags:
   - 생성형 AI
   - 게임 개발
   - AI API
-description: >-
-  Google이 2026년 11월 19일 Genie 4를 Gemini API Interactions API로 개발자에게 공개했다. 실시간 조작
-  가능한 인터랙티브 세계를 생성하는 완전히 새로운 카테고리의 API로, WebRTC·WebSocket 연결, 세션 수명 주기 관리, 과금
-  구조와 주요 제한 사항을 정리한다.
+description: "문 왼쪽에 빨간 의자를 두고 방을 나갔다가 돌아오는 동선을 그려 본다."
 cover: /images/posts/daily-2026-11-22/commons-57567656.webp
 published: true
 automated: true
@@ -42,8 +39,12 @@ coverCredit:
     href="https://www.flickr.com/people/73143485@N02">deepsonic</a> from
     Switzerland
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: ltx-2-5-local-multishot-video-audio-guide
 ---
-> **TL;DR** Google이 2026년 11월 19일 Genie 4를 Gemini API의 `v1beta Interactions API`로 개발자에게 공개했다. 고정 영상 클립이 아니라 실시간으로 조작 가능한 인터랙티브 세계를 스트리밍하는 완전히 새로운 카테고리의 API다. 유료 Gemini API 키가 필요하며, 과금은 프레임당 240 video tokens 기준으로 세계 1초당 약 $0.10, 세션 최대 120초다.
+같은 세션에서 돌아온 경우와 새 세션으로 시작한 경우를 구분해 기록한다. 의자가 사라진 것과 카메라가 반대쪽을 보고 있는 것을 혼동하지 않도록 문도 함께 찍는다.
+
+Google이 2026년 11월 19일 Genie 4를 Gemini API의 `v1beta Interactions API`로 개발자에게 공개했다. 고정 영상 클립이 아니라 실시간으로 조작 가능한 인터랙티브 세계를 스트리밍하는 완전히 새로운 카테고리의 API다. 유료 Gemini API 키가 필요하며, 과금은 프레임당 240 video tokens 기준으로 세계 1초당 약 $0.10, 세션 최대 120초다.
 
 ---
 

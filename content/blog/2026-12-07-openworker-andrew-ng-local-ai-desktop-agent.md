@@ -1,5 +1,5 @@
 ---
-title: 'OpenWorker: 채팅 대신 완성 결과물을 건네는 로컬 AI 에이전트'
+title: "OpenWorker가 돌려준 결과물을 인수하는 기준"
 slug: openworker-andrew-ng-local-ai-desktop-agent
 date: '2026-12-07'
 category: AI Tools
@@ -12,9 +12,7 @@ tags:
   - 앤드류 응
   - Tauri
   - MCP
-description: >-
-  앤드류 응이 만든 오픈소스 데스크톱 AI 코워커 OpenWorker. 대화 대신 파일·보고서 같은 완성된 결과물을 직접 전달하는 로컬 퍼스트
-  에이전트의 아키텍처와 사용법을 정리했습니다.
+description: "매출 보고서라면 PDF를 열 수 있다는 것만으로는 부족하다."
 cover: /images/posts/daily-2026-12-07/commons-104989018.webp
 published: true
 automated: true
@@ -40,8 +38,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.flickr.com/people/86464736@N00/">switthoft</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: plannotator-ai-agent-plan-code-review-workspace
 ---
-> **TL;DR** — OpenWorker는 앤드류 응(Andrew Ng)이 만든 MIT 라이선스 로컬 퍼스트 데스크톱 AI 에이전트다. 기존 AI 도구처럼 텍스트를 돌려주는 대신, 파일·터미널·SaaS 커넥터에 걸쳐 작업을 수행한 뒤 열 수 있는 완성 결과물(deliverable)을 디스크에 기록한다. 2026년 7월 23일 오픈 베타로 공개됐고, 2026년 12월 7일 GitHub Trending 3위(하루 +427 스타)를 기록했다. ([gitstock.org, 2026-12-07 관측](https://gitstock.org/trending/2026-12-07))
+원본 표에서 하루 매출을 바꾸고 보고서를 다시 만들었을 때 월 합계와 그래프가 함께 바뀌는지 본다. 재생성할 수 없는 산출물은 일회성 보고서로는 쓸 수 있어도 반복 업무에는 맞지 않는다.
+
+OpenWorker는 앤드류 응(Andrew Ng)이 만든 MIT 라이선스 로컬 퍼스트 데스크톱 AI 에이전트다. 기존 AI 도구처럼 텍스트를 돌려주는 대신, 파일·터미널·SaaS 커넥터에 걸쳐 작업을 수행한 뒤 열 수 있는 완성 결과물(deliverable)을 디스크에 기록한다. 2026년 7월 23일 오픈 베타로 공개됐고, 2026년 12월 7일 GitHub Trending 3위(하루 +427 스타)를 기록했다. ([gitstock.org, 2026-12-07 관측](https://gitstock.org/trending/2026-12-07))
 
 ---
 

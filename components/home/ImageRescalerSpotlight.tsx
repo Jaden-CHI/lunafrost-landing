@@ -6,15 +6,15 @@ import { motion } from 'framer-motion';
 const features = [
   {
     title: '고해상도 업스케일',
-    body: '원본 품질을 살리면서 확대해도 선명한 결과물을 빠르게 확인합니다.',
+    body: '웹용 1.4배, 배너용 2배 등 용도에 따라 출력 크기를 선택합니다.',
   },
   {
-    title: '배경·텍스처 정리',
-    body: '콘텐츠에 맞게 디테일을 다듬고, 시각적 집중도를 높여줍니다.',
+    title: '선명도 보정',
+    body: '대비와 윤곽을 보정합니다. 원본에 없던 세부 묘사를 복원하지는 않습니다.',
   },
   {
     title: '디자인용 프리뷰',
-    body: '웹사이트, 광고, 앱 화면까지 바로 쓸 수 있는 고급형 미리보기 경험.',
+    body: '원본과 비교한 뒤 WebP, JPEG, PNG 중 하나로 저장합니다.',
   },
 ];
 
@@ -35,7 +35,7 @@ export default function ImageRescalerSpotlight() {
                 className="block font-[family-name:var(--font-mono)] text-[11px] uppercase tracking-[0.3em]"
                 style={{ color: 'var(--tertiary)' }}
               >
-                ATTACHED SOURCE · IMAGE RESCALER
+                BROWSER TOOL · IMAGE RESCALER
               </span>
               <h2
                 className="font-[family-name:var(--font-inter)] font-bold leading-[1.08]"
@@ -47,8 +47,7 @@ export default function ImageRescalerSpotlight() {
                 className="max-w-2xl leading-[1.75]"
                 style={{ fontSize: '16px', color: 'var(--text-muted)' }}
               >
-                첨부된 컨셉을 바탕으로, 업스케일부터 비교 미리보기까지 한 번에 체험할 수 있는 제품형 데모를 구성했습니다.
-                웹, 배너, 포스터용 결과물까지 바로 떠올릴 수 있도록 정리된 흐름으로 보여줍니다.
+                브라우저에서 사진 크기를 조절하고 결과를 비교해 보세요. 파일을 변환 서버로 보내지 않고 기기에서 처리합니다.
               </p>
             </motion.div>
 
@@ -114,7 +113,7 @@ export default function ImageRescalerSpotlight() {
                   Image Rescaler
                 </div>
                 <div className="rounded-full border border-[color:var(--tertiary)]/40 px-3 py-1 text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--tertiary)' }}>
-                  Live
+                  Example
                 </div>
               </div>
 
@@ -140,11 +139,11 @@ export default function ImageRescalerSpotlight() {
                     Resolution
                   </div>
                   <div className="mt-1 text-2xl font-semibold" style={{ color: 'var(--text)' }}>
-                    2048 × 1365
+                    2048 × 1536
                   </div>
                 </div>
                 <div className="rounded-full border border-[color:var(--border)] px-3 py-2 text-[11px] uppercase tracking-[0.2em]" style={{ color: 'var(--tertiary)' }}>
-                  +38% Sharper
+                  2×
                 </div>
               </div>
 
@@ -159,7 +158,7 @@ export default function ImageRescalerSpotlight() {
                     </div>
                   </div>
                   <div className="rounded-full border border-[color:var(--tertiary)]/35 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--tertiary)' }}>
-                    AI Style
+                    Canvas
                   </div>
                 </div>
               </div>

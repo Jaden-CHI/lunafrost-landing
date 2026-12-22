@@ -1,5 +1,5 @@
 ---
-title: "DeepSeek API로 검색·파일·음성 작업을 나눠 검증하기"
+title: "DeepSeek 작업을 검색·파일·음성으로 나눌 때 남길 기록"
 slug: deepseek-app-tools-api-web-search-file-voice
 date: '2026-11-15'
 category: AI Tools
@@ -11,7 +11,7 @@ tags:
   - 파일파싱
   - OCR
   - 개발자도구
-description: "웹 검색과 문서 추출, 음성 안내를 연결할 때 앱 기능과 API 지원 범위를 구분하는 방법을 예제로 살펴봅니다."
+description: "회의 날짜가 잘못 읽혔다면 검색 결과의 날짜, 문서에서 추출한 날짜, 음성 합성에 전달한 문자열을 거꾸로 대조한다."
 cover: /images/posts/daily-2026-11-15/commons-95608091.webp
 published: true
 automated: true
@@ -33,7 +33,11 @@ coverCredit:
   verifiedAt: '2026-11-15T04:45:20.611Z'
   originalArtist: mikemacmarketing
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: gemini-25-api-auto-routing-december-2026
 ---
+마지막 문자열까지 맞는데 낭독만 틀렸다면 검색을 반복할 필요가 없다. 중간 기록에는 원문 전체 대신 해당 문장과 문서 위치만 남긴다.
+
 검색 결과를 찾아 회의 문서와 대조한 뒤 한 문장으로 읽어 주는 기능을 만든다고 하자. 앱에서 이 작업을 할 수 있어도 개발자용 API가 같은 기능을 한 요청에 제공한다는 뜻은 아니다. 이전 글의 단일 엔드포인트와 일괄 요금 설명은 이 구분이 불분명해 제외했다.
 
 ## 먼저 텍스트 입력만으로 기준 만들기

@@ -1,5 +1,5 @@
 ---
-title: 'parakeet.cpp: Python 없이 로컬에서 돌리는 Whisper 대안 ASR'
+title: "parakeet.cpp와 Whisper의 전사 시간을 비교하는 법"
 slug: parakeet-cpp-local-asr-without-python
 date: '2026-12-01'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 음성인식
   - whisper대안
   - 오픈소스
-description: >-
-  C++17/ggml로 포팅된 NVIDIA Parakeet 음성 인식 엔진 parakeet.cpp를 소개합니다. 단일 바이너리와 GGUF
-  파일만으로 VAD·화자 분리·음향 이벤트 태깅까지 로컬에서 실행하는 방법을 정리했습니다.
+description: "10분 녹음이 2분에 텍스트로 바뀌고 맞춤법을 고치는 데 8분이 든다고 가정하자."
 cover: /images/posts/daily-2026-12-01/commons-116509317.webp
 published: true
 automated: true
@@ -35,8 +33,12 @@ coverCredit:
   verifiedAt: '2026-12-01T14:14:00.178Z'
   originalArtist: Yuri Litvinenko / 30pin
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: hex-local-voice-dictation-offline-rust
 ---
-> **TL;DR** `parakeet.cpp`는 NVIDIA NeMo Parakeet 음성 인식 모델을 C++17/ggml로 포팅한 오픈소스 프로젝트입니다. Python 런타임 없이 단일 바이너리와 단일 GGUF 파일만으로 전사·VAD·화자 분리·음향 이벤트 태깅을 실행할 수 있으며, CPU와 주요 GPU 백엔드(CUDA·ROCm·Vulkan·Metal)를 모두 지원합니다. MIT 라이선스이고, 저자는 LocalAI 개발자인 mudler입니다.
+다른 도구가 전사 4분, 교정 3분이라면 최종 파일은 두 번째가 3분 빠르다. 인터뷰라면 사람 이름과 발언자 구분을 고치는 시간까지 포함한다.
+
+`parakeet.cpp`는 NVIDIA NeMo Parakeet 음성 인식 모델을 C++17/ggml로 포팅한 오픈소스 프로젝트입니다. Python 런타임 없이 단일 바이너리와 단일 GGUF 파일만으로 전사·VAD·화자 분리·음향 이벤트 태깅을 실행할 수 있으며, CPU와 주요 GPU 백엔드(CUDA·ROCm·Vulkan·Metal)를 모두 지원합니다. MIT 라이선스이고, 저자는 LocalAI 개발자인 mudler입니다.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'MAI Code 2: GitHub Copilot에 상륙한 Microsoft 자체 코딩 모델'
+title: "MAI Code를 자동 완성과 여러 파일 수정으로 나눠 평가하기"
 slug: mai-code-2-github-copilot-microsoft
 date: '2026-11-29'
 category: AI Tools
@@ -9,9 +9,7 @@ tags:
   - Microsoft
   - 코딩 모델
   - AI 개발 도구
-description: >-
-  Microsoft가 2026년 11월 17일 Ignite에서 MAI Code 2와 MAI Code 2 Flash를 공개했습니다. 플랜별
-  가용성, 토큰 가격, MAI-Code-1.1-Flash 폐지 일정 등 개발자가 지금 확인해야 할 사항을 정리합니다.
+description: "함수 이름 하나를 바꾸는 과제에 호출부와 테스트, 문서 예제를 함께 넣는다."
 cover: /images/posts/daily-2026-11-29/commons-166659933.webp
 published: true
 automated: true
@@ -35,8 +33,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:PolarManne"
     title="User:PolarManne">PolarManne</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: alibaba-open-code-review-ai-cli
 ---
-> **TL;DR** — Microsoft가 2026년 11월 17일 Ignite에서 MAI Code 2와 MAI Code 2 Flash를 GitHub Copilot 전 플랜에 출시했습니다. MAI Code 2 Flash는 Free·Student 포함 모든 플랜에 제공되며, 기존 MAI-Code-1.1-Flash는 2026년 12월 18일 폐지됩니다. 해당 모델을 고정 사용 중이라면 지금 전환 계획을 세워야 합니다.
+첫 제안이 빠른 도구라도 예전 이름이 두 파일에 남으면 사람이 다시 찾아야 한다. 코드 입력 시간과 남은 참조를 고치는 시간을 따로 기록해 실제 업무 비중으로 비교한다.
+
+Microsoft가 2026년 11월 17일 Ignite에서 MAI Code 2와 MAI Code 2 Flash를 GitHub Copilot 전 플랜에 출시했습니다. MAI Code 2 Flash는 Free·Student 포함 모든 플랜에 제공되며, 기존 MAI-Code-1.1-Flash는 2026년 12월 18일 폐지됩니다. 해당 모델을 고정 사용 중이라면 지금 전환 계획을 세워야 합니다.
 
 ---
 

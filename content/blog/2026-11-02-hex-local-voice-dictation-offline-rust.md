@@ -1,5 +1,5 @@
 ---
-title: 'Hex: 오프라인 음성 받아쓰기, 클라우드 없이 어디서나'
+title: "Hex 오프라인 받아쓰기에서 개발 용어 비교하기"
 slug: hex-local-voice-dictation-offline-rust
 date: '2026-11-02'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 오픈소스
   - macOS
   - 생산성
-description: >-
-  anomalyco/hex는 Rust로 만든 로컬 우선 음성 받아쓰기 도구입니다. Option 키를 누르고 말하면 현재 포커스된 앱에 바로
-  붙여넣습니다. 클라우드 API 없이 온디바이스 전사, TypeScript 커스텀 변환, 개발자 SDK까지 지원합니다.
+description: "“PR 42번에서 main 대신 dev를 선택”을 음성 표본으로 삼으면 조사 하나가 빠진 경우와 브랜치 이름이 바뀐 경우를 구별할 수 있다."
 cover: /images/posts/daily-2026-11-02/commons-178640971.webp
 published: true
 automated: true
@@ -41,8 +39,12 @@ coverCredit:
     class="new" title="User:Kenny Sunmboye (page does not exist)">Kenny
     Sunmboye</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: parakeet-cpp-local-asr-without-python
 ---
-> **TL;DR** — [anomalyco/hex](https://github.com/anomalyco/hex)는 Rust로 만든 오픈소스 로컬 음성 받아쓰기 도구다. Option 키를 누른 채 말하고 손을 떼면 현재 포커스된 앱에 전사 텍스트가 붙여넣어진다. 온디바이스 처리라 오디오가 외부 서버로 나가지 않고, TypeScript 설정 파일로 커스텀 변환까지 정의할 수 있다.
+원고를 다시 읽지 않고 실제로 수정해야 하는 키 입력 수를 세면 짧은 메모용으로 쓸지 결정하기 쉽다.
+
+[anomalyco/hex](https://github.com/anomalyco/hex)는 Rust로 만든 오픈소스 로컬 음성 받아쓰기 도구다. Option 키를 누른 채 말하고 손을 떼면 현재 포커스된 앱에 전사 텍스트가 붙여넣어진다. 온디바이스 처리라 오디오가 외부 서버로 나가지 않고, TypeScript 설정 파일로 커스텀 변환까지 정의할 수 있다.
 
 ---
 

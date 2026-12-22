@@ -1,5 +1,5 @@
 ---
-title: GPT-Live-1.1 한국어 음성 AI 앱 실전 가이드
+title: "GPT-Live 한국어 예약 통화에서 정정 처리하기"
 slug: gpt-live-1-1-korean-voice-ai-app-guide
 date: '2026-10-17'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 커스텀보이스
   - Decisions API
   - 앱개발
-description: >-
-  Noeul 한국어 보이스, Prompt-to-Voice 커스텀 보이스, Decisions API 연동까지 — GPT-Live-1.1로 음성
-  AI 앱을 만드는 방법을 공식 문서 기반으로 정리합니다.
+description: "시험 대화의 마지막 문장을 “금요일 세 시요, 아니 네 시로 바꿀게요”로 정한다."
 cover: /images/posts/gpt-live-1-1-korean-voice-ai-app-guide/commons-149787898.webp
 published: true
 automated: true
@@ -37,9 +35,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.youtube.com/@siliconangle">SiliconANGLE theCUBE</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: pipecat-voice-ai-agent-pipeline-guide
 ---
-## TL;DR
+통화 기록에는 두 시각이 모두 있어도 예약 후보는 오후 4시 한 건만 남아야 한다. 확정 전에 끊어 보는 두 번째 시험에서는 저장된 예약이 없어야 한다.
 
+## 핵심 내용
 - GPT-Live-1.1이 **한국어 전용 보이스 Noeul**을 포함해 API에 9개 신규 보이스를 추가했습니다.
 - **Prompt-to-Voice**로 텍스트 설명만으로 커스텀 보이스를 무료 생성할 수 있습니다(GPT-Live 세션 요금만 과금).
 - **Decisions API 네이티브 연동**으로 사용자가 말하는 도중에도 저지연 의사결정이 가능합니다.

@@ -1,5 +1,5 @@
 ---
-title: 'OpenCode 실전 가이드: 터미널 AI 코딩 에이전트'
+title: "OpenCode에 계획만 요청했는지 확인하는 방법"
 slug: opencode-terminal-ai-coding-agent-guide
 date: '2026-11-04'
 category: AI Tools
@@ -12,9 +12,7 @@ tags:
   - Ollama
   - BYOK
   - CLI
-description: >-
-  오픈소스 터미널 AI 코딩 에이전트 OpenCode(anomalyco/opencode)의 설치부터 로컬 모델 연결, BYOK 설정까지 공식
-  자료 기반으로 정리한 실전 가이드.
+description: "작업 전후에 git status --short 결과를 저장해 비교한다."
 cover: /images/posts/daily-2026-11-04/commons-97505111.webp
 published: true
 automated: true
@@ -39,8 +37,12 @@ coverCredit:
     href="https://www.flickr.com/people/87273935@N00">Peter Shanks</a> from
     Hobart, Australia
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: emdash-classic-parallel-ai-agents-git-worktree
 ---
-> **TL;DR** — OpenCode는 MIT 라이선스의 터미널 우선 AI 코딩 에이전트다. 공식 설치 한 줄로 시작하고, Ollama 로컬 모델부터 Claude·OpenAI 같은 클라우드 API(BYOK)까지 75개 이상의 프로바이더를 지원한다. 도구 자체는 무료이며, 비용은 선택한 모델 프로바이더에서만 발생한다.
+원래 있던 수정까지 에이전트의 변경으로 오해하지 않으려면 같은 파일의 diff도 대조해야 한다. 계획 단계에서 잠금 파일이 바뀌었다면 패키지 설치가 필요했는지부터 따져 본다.
+
+OpenCode는 MIT 라이선스의 터미널 우선 AI 코딩 에이전트다. 공식 설치 한 줄로 시작하고, Ollama 로컬 모델부터 Claude·OpenAI 같은 클라우드 API(BYOK)까지 75개 이상의 프로바이더를 지원한다. 도구 자체는 무료이며, 비용은 선택한 모델 프로바이더에서만 발생한다.
 
 ---
 

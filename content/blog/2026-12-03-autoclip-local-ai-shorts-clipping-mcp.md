@@ -1,5 +1,5 @@
 ---
-title: 'AutoClip: 로컬 AI로 긴 영상을 쇼츠로 자르는 오픈소스 도구'
+title: "AutoClip이 자른 쇼츠에서 빠진 전제 찾기"
 slug: autoclip-local-ai-shorts-clipping-mcp
 date: '2026-12-03'
 category: AI Tools
@@ -12,9 +12,7 @@ tags:
   - 영상편집
   - AI에이전트
   - CLI
-description: >-
-  구독료 없이 로컬 AI로 긴 영상을 쇼츠·릴스 클립으로 자동 변환하는 오픈소스 AutoClip(MIT)의 핵심 기능, MCP 에이전트 연동,
-  CLI 사용법을 정리합니다.
+description: "“그래서 무료입니다” 앞에 “학교 계정으로 가입할 때만”이 있었다면 짧은 클립은 가격을 잘못 전달한다."
 cover: /images/posts/daily-2026-12-03/commons-192577834.webp
 published: true
 automated: true
@@ -40,8 +38,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Shixart1985"
     title="User:Shixart1985">Shixart1985</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: ai-youtube-shorts-automation-pipeline
 ---
-> **TL;DR** [`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip)은 MIT 라이선스 로컬 우선 AI 클리핑 도구입니다. 긴 영상을 TikTok·릴스·YouTube Shorts용 하이라이트 클립으로 자동 변환하고, MCP 서버를 내장해 Claude Code·Cursor·OpenCode 같은 AI 에이전트가 클립 파이프라인을 직접 호출할 수 있습니다. 최신 버전은 v1.6.6(2026-12-01 릴리스)이며, GitHub 스타 ★20.7k를 기록 중입니다(관측: 2026-12-02, [github.com/zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)).
+후보의 첫 문장에 조건이나 대명사가 나오면 원본에서 앞 문장을 확인한다. 자막만 고칠지 시작점을 앞당길지는 소리만 들어도 뜻이 맞는지로 결정한다.
+
+[`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip)은 MIT 라이선스 로컬 우선 AI 클리핑 도구입니다. 긴 영상을 TikTok·릴스·YouTube Shorts용 하이라이트 클립으로 자동 변환하고, MCP 서버를 내장해 Claude Code·Cursor·OpenCode 같은 AI 에이전트가 클립 파이프라인을 직접 호출할 수 있습니다. 최신 버전은 v1.6.6(2026-12-01 릴리스)이며, GitHub 스타 ★20.7k를 기록 중입니다(관측: 2026-12-02, [github.com/zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)).
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'presenterm: 터미널에서 Markdown으로 발표하는 오픈소스 슬라이드 도구'
+title: "presenterm에서 코드가 잘리는 슬라이드 찾기"
 slug: presenterm-markdown-terminal-slide-tool
 date: '2026-12-05'
 category: AI Tools
@@ -14,9 +14,7 @@ tags:
   - 코드하이라이팅
   - Mermaid
   - Rust
-description: >-
-  Markdown 파일 하나로 터미널에서 슬라이드를 만들고 PDF·HTML로 내보낼 수 있는 오픈소스 도구 presenterm을 소개합니다.
-  코드 하이라이팅, Mermaid 그래프, 발표자 노트까지 지원합니다.
+description: "실제 발표할 창 크기로 터미널을 줄이고 가장 긴 명령의 마지막 옵션이 보이는지 확인한다."
 cover: /images/posts/daily-2026-12-05/commons-149277146.webp
 published: true
 automated: true
@@ -42,8 +40,12 @@ coverCredit:
     <a rel="nofollow" class="external text"
     href="https://www.flickr.com/people/21051491@N02">I G</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: cli-anything-gui-to-cli-for-ai-agents
 ---
-> **TL;DR** — [presenterm](https://github.com/mfontanini/presenterm)은 Markdown 파일 하나로 터미널에서 슬라이드를 만들고, PDF·HTML로 내보낼 수 있는 Rust 기반 오픈소스 도구입니다. PowerPoint나 Google Slides 없이도 코드 하이라이팅, Mermaid 그래프, 발표자 노트까지 갖춘 발표 환경을 구축할 수 있습니다. BSD-2-Clause 라이선스로 무료입니다.
+줄바꿈 때문에 아래 설명이 밀리면 글꼴을 줄이기 전에 명령을 두 단계로 나눈다. 명령을 복사해 실행할 자료와 관객에게 보여 줄 요약은 달라도 된다.
+
+[presenterm](https://github.com/mfontanini/presenterm)은 Markdown 파일 하나로 터미널에서 슬라이드를 만들고, PDF·HTML로 내보낼 수 있는 Rust 기반 오픈소스 도구입니다. PowerPoint나 Google Slides 없이도 코드 하이라이팅, Mermaid 그래프, 발표자 노트까지 갖춘 발표 환경을 구축할 수 있습니다. BSD-2-Clause 라이선스로 무료입니다.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'vercel-labs/agent-desktop: AI 에이전트가 데스크톱을 직접 조작한다'
+title: "agent-desktop에서 잘못된 창에 쓰는 오류 줄이기"
 slug: vercel-labs-agent-desktop-accessibility-tree-cli
 date: '2026-11-05'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 접근성 트리
   - CLI
   - Computer Use
-description: >-
-  Vercel Labs가 2026년 10월 공개한 오픈소스 CLI. 스크린샷 없이 OS 접근성 트리로 데스크톱 앱을 읽고 조작하는 방법을 1차
-  자료 기반으로 정리했습니다.
+description: "이름이 같은 빈 문서를 두 창에 열고 맨 위에 각각 A와 B를 적는다."
 cover: /images/posts/daily-2026-11-05/commons-202787675.webp
 published: true
 automated: true
@@ -43,8 +41,12 @@ coverCredit:
     Das, Anseena Anees Sabeena, Rukshanda Rahman, Barna Biswas, Fahad Ahmed, and
     Adib Hossain
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: gpt-6-1-terra-computer-use-api-guide
 ---
-> **TL;DR** `agent-desktop`은 Vercel Labs가 2026년 10월 28일 Apache-2.0으로 공개한 npm CLI입니다. 픽셀 매칭이나 스크린샷 없이 OS 접근성 트리(macOS AX API · Windows UI Automation · Linux AT-SPI)를 읽어 AI 에이전트가 데스크톱 앱을 직접 조작할 수 있게 합니다. 모델은 내장되어 있지 않으며, Claude Code · Codex · Cursor 등 셸을 실행할 수 있는 에이전트라면 모두 연동됩니다.
+A에만 한 줄을 추가하게 한 뒤 두 파일을 다시 연다. A에 문장이 들어간 것과 B가 그대로인 것을 별개로 확인해야 두 창 모두에 기록한 오류를 놓치지 않는다.
+
+`agent-desktop`은 Vercel Labs가 2026년 10월 28일 Apache-2.0으로 공개한 npm CLI입니다. 픽셀 매칭이나 스크린샷 없이 OS 접근성 트리(macOS AX API · Windows UI Automation · Linux AT-SPI)를 읽어 AI 에이전트가 데스크톱 앱을 직접 조작할 수 있게 합니다. 모델은 내장되어 있지 않으며, Claude Code · Codex · Cursor 등 셸을 실행할 수 있는 에이전트라면 모두 연동됩니다.
 
 ---
 

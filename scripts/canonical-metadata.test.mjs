@@ -48,10 +48,11 @@ function plain(value) { return JSON.parse(JSON.stringify(value)); }
 
 const posts = evaluate(read('lib/posts.ts'), 'lib/posts.ts');
 
-test('All 15 static sitemap routes have their own absolute canonical, not the homepage', async t => {
+test('All static sitemap routes have their own absolute canonical, not the homepage', async t => {
   const sitemap = exported('app/sitemap.ts', 'sitemap', { getBlogPosts: async () => [] });
   const sitemapPaths = (await sitemap()).map(entry => new URL(entry.url).pathname);
-  assert.deepEqual([...sitemapPaths].sort(), [...routes].sort());
+  assert.deepEqual([...sitemapPaths].sort(), [...routes, '/tools/moageul'].sort());
+  assert.ok(read('public/tools/moageul/index.html').includes(`rel="canonical" href="${origin}/tools/moageul"`));
   for (const route of routes) {
     await t.test(route, () => {
       const metadata = exported(pageFile(route), 'metadata');

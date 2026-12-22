@@ -1,5 +1,5 @@
 ---
-title: '작은 팀의 CI 운영: 중복 실행과 산출물 관리'
+title: "작은 팀의 CI에서 취소해도 되는 작업 구분하기"
 slug: small-team-ci-concurrency-artifact-policy
 date: '2026-10-30'
 category: App Dev
@@ -7,9 +7,7 @@ tags:
   - GitHub Actions
   - CI
   - Developer Workflow
-description: >-
-  작은 프로젝트의 CI에서 검사와 배포의 실행 정책을 분리하고 산출물을 필요한 만큼 보관하는 방법을 정리합니다. 오래된 검사 취소, 배포 충돌
-  방지, 로그 보관 기간과 비밀정보 제외를 실제 운영 규칙으로 만드는 체크리스트입니다.
+description: "글 생성 중에 다른 커밋이 도착해도 이미 비용이 발생한 조사 응답은 남겨 둘 가치가 있다."
 published: true
 automated: true
 recoveredAt: '2026-10-31T11:50:49.223Z'
@@ -33,7 +31,11 @@ coverCredit:
     href="https://www.flickr.com/people/88781579@N05">Rob Swystun</a> from
     Winnipeg, Canada
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: scheduled-blog-failure-recovery-checklist
 ---
+이 블로그의 초안 작업은 blog-draft 그룹에서 실행 중인 작업을 취소하지 않도록 설정했다. 반면 이전 커밋의 맞춤법 검사는 최신 검사로 대체해도 잃는 결과가 작다.
+
 ## 자동화에도 정리 기준이 필요하다
 
 커밋할 때마다 검사가 실행되면 편리하지만, 연속으로 수정할 때 이전 커밋의 검사가 계속 남을 수 있다. 반대로 배포 작업을 무조건 취소하도록 만들면 진행 중인 외부 변경이 중간에 끊길 수 있다. 같은 CI 안에서도 검사와 배포는 다른 규칙이 필요하다.

@@ -1,5 +1,5 @@
 ---
-title: Claude Inference Hooks & User Profiles 실전 가이드
+title: "Claude 사용자 설정이 다른 계정에 섞이지 않게 하려면"
 slug: claude-inference-hooks-user-profiles-guide
 date: '2026-10-22'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - Enterprise AI
   - AI 보안
   - API
-description: >-
-  2026년 10월 GA 출시된 Claude Inference Hooks와 User Profiles로 B2B SaaS에 실시간 AI 보안
-  레이어를 붙이는 방법을 공식 문서 기반으로 정리합니다.
+description: "한 브라우저에서 A는 영어 답변을 저장하고 B는 언어 설정을 비워 둔다."
 cover: /images/posts/daily-2026-10-22/commons-153667928.webp
 published: true
 automated: true
@@ -34,8 +32,12 @@ coverCredit:
   verifiedAt: '2026-10-22T03:14:42.676Z'
   originalArtist: Windell Oskay
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: fullstack-app-without-backend-with-supabase
 ---
-> **TL;DR** — 2026년 10월 20일, Anthropic이 Claude Enterprise 조직을 위한 **Inference Hooks(GA)**와 **User Profiles(GA)**를 동시 출시했다. Inference Hooks는 모든 Claude 프롬프트를 모델 실행 전에 자체 HTTPS 서버로 라우팅해 허용/거부를 판정할 수 있게 해주고, User Profiles는 최종 고객 단위로 안전 조치를 분리한다. B2B SaaS나 다중 사용자 플랫폼을 Claude API 위에 얹고 있다면 지금 바로 적용할 수 있다.
+B의 첫 답변에 A의 설정이 남았을 때는 모델 성향을 추측하기보다 서버가 조립한 요청에서 언어 값을 확인한다. 개인 설정을 지운 뒤 기존 대화와 새 대화도 따로 비교한다.
+
+2026년 10월 20일, Anthropic이 Claude Enterprise 조직을 위한 **Inference Hooks(GA)**와 **User Profiles(GA)**를 동시 출시했다. Inference Hooks는 모든 Claude 프롬프트를 모델 실행 전에 자체 HTTPS 서버로 라우팅해 허용/거부를 판정할 수 있게 해주고, User Profiles는 최종 고객 단위로 안전 조치를 분리한다. B2B SaaS나 다중 사용자 플랫폼을 Claude API 위에 얹고 있다면 지금 바로 적용할 수 있다.
 
 ---
 

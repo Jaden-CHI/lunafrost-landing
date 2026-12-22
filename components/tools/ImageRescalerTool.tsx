@@ -236,13 +236,13 @@ export default function ImageRescalerTool() {
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl space-y-4">
               <div className="font-[family-name:var(--font-mono)] text-[11px] uppercase tracking-[0.3em]" style={{ color: 'var(--tertiary)' }}>
-                AI STUDIO · IMAGE RESCALER
+                CANVAS · IMAGE RESCALER
               </div>
               <h1 className="font-[family-name:var(--font-inter)] text-3xl font-semibold leading-tight md:text-4xl" style={{ color: 'var(--text)' }}>
                 업스케일부터 비교, 내보내기까지 한 번에 — Studio 모드
               </h1>
               <p className="leading-[1.75]" style={{ color: 'var(--text-muted)' }}>
-                AI Studio 스타일의 작업 흐름으로 재구성한 데모입니다. 업로드한 이미지를 즉시 업스케일하고, 결과를 미리 보고, 원하는 포맷으로 내보낼 수 있습니다.
+                브라우저에서 사진을 확대하고 대비와 윤곽을 보정합니다. 원본과 비교한 뒤 WebP, JPEG 또는 PNG로 저장하세요.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
@@ -311,10 +311,10 @@ export default function ImageRescalerTool() {
               </div>
               <div className="mt-2 flex flex-wrap items-center gap-2">
                 <span className="rounded-full border border-[color:var(--border)] px-2.5 py-1 text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--text-muted)' }}>
-                  Smart Upscale
+                  Canvas Resize
                 </span>
                 <span className="rounded-full border border-[color:var(--border)] px-2.5 py-1 text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--text-muted)' }}>
-                  Detail Recovery
+                  Sharpening
                 </span>
                 <span className="rounded-full border border-[color:var(--border)] px-2.5 py-1 text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--text-muted)' }}>
                   Instant Preview

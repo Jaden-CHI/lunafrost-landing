@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getBlogPost, getBlogPosts } from "@/lib/posts";
 import { notFound } from "next/navigation";
 import Header from "@/components/layout/Header";
@@ -37,6 +38,7 @@ export async function generateMetadata({
         images: post.cover ? [post.cover] : [],
         type: "article",
         publishedTime: post.date,
+        modifiedTime: post.updated || post.date,
       },
     };
   } catch {
@@ -57,6 +59,9 @@ export default async function BlogPostPage({
     notFound();
   }
   if (!post) notFound();
+  const posts = await getBlogPosts();
+  const related = posts.find(p => p.slug === post.related) ??
+    posts.find(p => p.slug !== slug && p.category === post.category);
 
   return (
     <>
@@ -67,7 +72,7 @@ export default async function BlogPostPage({
         <article className="max-w-3xl mx-auto px-6 py-16">
           {/* Header */}
           <header className="mb-10">
-            <div className="flex items-center gap-4 text-sm mb-4" style={{ color: "var(--text-muted)" }}>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm mb-4" style={{ color: "var(--text-muted)" }}>
               {post.category && (
                 <span
                   className="px-3 py-1 rounded-full text-xs border"
@@ -76,7 +81,12 @@ export default async function BlogPostPage({
                   {post.category}
                 </span>
               )}
+              <Link href="/about" className="underline">Moonyth</Link>
+              {post.recoveredAt && <span>편성일</span>}
               {post.date && <time dateTime={post.date}>{formatDate(post.date)}</time>}
+              {post.recoveredAt && <span>보완 발행 {new Date(post.recoveredAt).toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul" })}</span>}
+              {post.updated && <span>수정 <time dateTime={post.updated}>{formatDate(post.updated)}</time></span>}
+              {post.automated && <span>AI 초안 기반</span>}
               <span>{estimateReadingTime(post.content)} 읽기</span>
             </div>
 
@@ -109,7 +119,7 @@ export default async function BlogPostPage({
             <div className="relative w-full h-80 mb-10 rounded-lg overflow-hidden">
               <Image
                 src={post.cover}
-                alt={post.title}
+                alt=""
                 fill
                 className="object-cover"
                 priority
@@ -124,6 +134,9 @@ export default async function BlogPostPage({
             </ReactMarkdown>
           </div>
 
+          {related && <aside className="my-8 border-t pt-5 leading-7" style={{borderColor: "var(--border)"}}>
+            함께 읽기 · <Link className="underline" href={`/blog/${related.slug}`}>{related.title}</Link>
+          </aside>}
           <ShareButtons title={post.title} url={`/blog/${post.slug}`} />
         </article>
       </main>

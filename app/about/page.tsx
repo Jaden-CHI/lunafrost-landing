@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import type { Metadata } from "next";
@@ -5,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "https://moonyth.app/about" },
   title: "About",
-  description: "AI 트렌드, 앱 개발, 콘텐츠 전략을 탐구하는 Moonyth에 대해",
+  description: "Moonyth가 개발하는 앱과 웹 도구, 기술 블로그의 편집 원칙",
 };
 
 export default function AboutPage() {
@@ -31,8 +32,9 @@ export default function AboutPage() {
               Moonyth
             </h2>
             <p className="leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              AI 트렌드, 앱 개발, 콘텐츠 전략을 탐구하는 공간입니다.
-              기술과 창작의 경계를 걸으며, 직접 만들고 경험한 것들을 기록합니다.
+              lunafrost를 운영하는 개발자 Moonyth입니다. 골프와 낚시 일정을 잡을 때 날씨를 확인하는 Golf Windy와 Fishing Windy,
+              브라우저에서 문서를 편집하는 <Link className="underline" href="/tools/moageul/">모아글</Link>을 만들고 있습니다.
+              <Link className="underline" href="/apps"> 프로젝트 목록</Link>에서 앱과 확장 프로그램을 살펴볼 수 있습니다.
             </p>
           </section>
 
@@ -43,12 +45,13 @@ export default function AboutPage() {
               className="font-[family-name:var(--font-inter)] text-2xl font-bold mb-4"
               style={{ color: "var(--tertiary)" }}
             >
-              lunafrost란?
+              글을 쓰고 고치는 기준
             </h2>
             <p className="leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              서리처럼 조용하지만 선명하게 — AI와 코드, 콘텐츠가 교차하는 지점을
-              탐구하는 공간입니다. AI Tools, App Development, Content Strategy,
-              YouTube 콘텐츠를 다룹니다.
+              이 사이트의 <Link className="underline" href="/blog/scheduled-blog-failure-recovery-checklist">발행 실패 기록</Link>처럼
+              운영 과정에서 확인한 사실과 외부 문서를 바탕으로 제안한 검증 방법을 구분합니다.
+              조사와 초안 작성에는 AI를 사용합니다. 기존에는 자동 공개한 글도 있으며, 지금은 초안을 검토한 뒤 병합하는 방식으로 바꿨습니다.
+              글의 예시 수치는 실측으로 표시하지 않는 한 설명을 위한 가정입니다. 오류를 발견하시면 글 주소와 재현 조건을 아래 이메일로 보내 주세요.
             </p>
           </section>
 

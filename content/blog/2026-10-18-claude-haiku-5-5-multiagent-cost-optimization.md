@@ -1,5 +1,5 @@
 ---
-title: Claude Haiku 5.5로 멀티에이전트 파이프라인 비용 줄이기
+title: "여러 Claude 작업에 같은 원문을 보낼 때의 비용"
 slug: claude-haiku-5-5-multiagent-cost-optimization
 date: '2026-10-18'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - 비용최적화
   - 서브에이전트
   - AI파이프라인
-description: >-
-  Anthropic이 출시한 Claude Haiku 5.5의 가격 구조, 멀티에이전트 서브에이전트 활용법, 마이그레이션 주의사항을 공식 문서
-  기반으로 정리합니다.
+description: "12쪽짜리 문서를 세 역할에 모두 보내면 입력량은 페이지 기준 36쪽이다."
 cover: >-
   /images/posts/claude-haiku-5-5-multiagent-cost-optimization/commons-196076573.webp
 published: true
@@ -38,9 +36,12 @@ coverCredit:
     href="//commons.wikimedia.org/w/index.php?title=User:Revaldinho&amp;action=edit&amp;redlink=1"
     class="new" title="User:Revaldinho (page does not exist)">Revaldinho</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: claude-haiku-5-5-guide-low-cost-api
 ---
-## TL;DR
+공통 요약 2쪽과 각자 맡은 4쪽만 보내면 18쪽이다. 토큰 비용이 정확히 절반이라는 뜻은 아니다. 요약 생성비와 역할 간 참조가 빠져 다시 읽은 부분도 계산에 더한다.
 
+## 핵심 내용
 - Claude Haiku 5.5는 2026년 10월 7일 출시, 100K 토큰 이하 요청에서 Haiku 4.5 대비 **90% 저렴**
 - 프롬프트 캐싱 최소 길이가 4,096 → **512 토큰**으로 단축돼 소규모 요청도 캐싱 적용 가능
 - `CLAUDE_CODE_SUBAGENT_MODEL` 환경 변수 하나로 서브에이전트 전체를 Haiku로 전환 가능

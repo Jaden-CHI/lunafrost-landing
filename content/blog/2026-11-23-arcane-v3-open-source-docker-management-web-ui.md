@@ -1,5 +1,5 @@
 ---
-title: 'Arcane v3: 오픈소스 Docker 관리 Web UI 완전 가이드'
+title: "Arcane에서 컨테이너 재생성 전 확인할 데이터"
 slug: arcane-v3-open-source-docker-management-web-ui
 date: '2026-11-23'
 category: Tech Trends
@@ -13,9 +13,7 @@ tags:
   - GitOps
   - Go
   - SvelteKit
-description: >-
-  Go + SvelteKit으로 만든 오픈소스 Docker 관리 도구 Arcane v3의 주요 기능, 설치법, 2.x→3.x 마이그레이션
-  포인트를 정리했습니다.
+description: "테스트 환경에서 표시 이름을 바꾸고 작은 파일 하나를 저장한다."
 cover: /images/posts/daily-2026-11-23/commons-155108582.webp
 published: true
 automated: true
@@ -39,8 +37,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Serhio_Magpie" title="User:Serhio
     Magpie">Serhio Magpie</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: pinokio-local-ai-one-click-browser
 ---
-> **TL;DR** — Arcane은 Go 백엔드 + SvelteKit 프론트엔드로 만든 BSD-3-Clause 오픈소스 Docker Web UI입니다. 2026년 11월 14일 v3.0.0이 출시됐고, 같은 달 18일 v3.1.0까지 연속 릴리스됐습니다. 컨테이너·이미지·볼륨·네트워크·Compose 프로젝트·멀티호스트 에이전트를 한 화면에서 관리할 수 있으며, 유료 티어 없이 완전 오픈소스로 제공됩니다.
+재시작 후와 컨테이너를 새로 만든 후에 각각 두 값이 남는지 확인한다. 전자만 통과하면 업데이트 때 데이터가 사라질 수 있으므로 실제 서비스에 적용하기 전 저장 위치와 복원 절차를 점검한다.
+
+Arcane은 Go 백엔드 + SvelteKit 프론트엔드로 만든 BSD-3-Clause 오픈소스 Docker Web UI입니다. 2026년 11월 14일 v3.0.0이 출시됐고, 같은 달 18일 v3.1.0까지 연속 릴리스됐습니다. 컨테이너·이미지·볼륨·네트워크·Compose 프로젝트·멀티호스트 에이전트를 한 화면에서 관리할 수 있으며, 유료 티어 없이 완전 오픈소스로 제공됩니다.
 
 ---
 

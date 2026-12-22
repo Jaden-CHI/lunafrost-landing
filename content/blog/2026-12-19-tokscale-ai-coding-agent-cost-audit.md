@@ -1,5 +1,5 @@
 ---
-title: 'tokscale: AI 코딩 에이전트 비용을 터미널 한 줄로 감사하기'
+title: "tokscale 사용량과 실제 청구서가 다를 때 대조할 항목"
 slug: tokscale-ai-coding-agent-cost-audit
 date: '2026-12-19'
 category: AI Tools
@@ -14,9 +14,7 @@ tags:
   - 오픈소스
   - Rust
   - CI
-description: >-
-  Claude Code, Codex, OpenCode 등 여러 AI 코딩 에이전트를 함께 쓸 때 월 비용을 통합 파악하기 어렵다는 문제를
-  해결하는 오픈소스 CLI 도구 tokscale의 설치 방법, 핵심 기능, 도입 조건을 정리합니다.
+description: "한 계정으로 두 컴퓨터에서 작업한 날과 한 컴퓨터만 사용한 날을 나눠 본다."
 cover: /images/posts/daily-2026-12-19/commons-159311380.webp
 published: true
 automated: true
@@ -103,9 +101,10 @@ coverCredit:
     href="https://www.flickr.com/people/200717224@N03">Department for Science,
     Innovation and Technology</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: amazon-ergo-open-weight-coding-model-guide
 ---
-> 문서 조사 기반 글입니다. 제품 설치·실행 결과가 아니며, 예제와 검증 절차는 별도 확인이 필요합니다. 조사일: 2026-12-19.
-
+한쪽의 로컬 기록만 읽었다면 첫날에만 차이가 커질 수 있다. 요금표로 계산한 추정액에 맞춰 청구서를 고치기 전에 누락된 기기와 월 정액 포함분부터 확인한다.
 
 > **확인 날짜:** 2026-12-19 KST  
 > **조사 범위:** [junhoyeo/tokscale GitHub README](https://github.com/junhoyeo/tokscale), [hermesatlas.com 프로젝트 페이지](https://hermesatlas.com/projects/junhoyeo/tokscale), [tomrochette.com 분석 페이지](https://tomrochette.com/agents/session-analytics/tokscale/).  

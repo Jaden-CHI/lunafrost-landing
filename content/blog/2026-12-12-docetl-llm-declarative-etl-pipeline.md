@@ -1,5 +1,5 @@
 ---
-title: 'DocETL: 비정형 문서를 LLM으로 처리하는 선언형 ETL'
+title: "DocETL로 문서를 표로 바꿀 때 빈칸을 구분하는 방법"
 slug: docetl-llm-declarative-etl-pipeline
 date: '2026-12-12'
 category: AI Tools
@@ -11,9 +11,7 @@ tags:
   - 오픈소스
   - YAML
   - Python
-description: >-
-  UC Berkeley가 만든 오픈소스 DocETL은 YAML 또는 Python API로 LLM 기반 비정형 문서 파이프라인을 선언형으로
-  구성합니다. map·reduce·resolve 등 의미론적 연산자와 MOAR 옵티마이저로 비용·정확도를 함께 최적화합니다.
+description: "계약서 세 장에 각각 “수수료 없음”, “수수료 미정”, 수수료 항목 자체가 없는 경우를 넣는다."
 cover: /images/posts/daily-2026-12-12/commons-198937996.webp
 published: true
 automated: true
@@ -39,8 +37,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:Shixart1985"
     title="User:Shixart1985">Shixart1985</a>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: dlt-rest-api-duckdb-pipeline
 ---
-> **TL;DR** — DocETL은 UC Berkeley EPIC Data Lab이 만든 MIT 라이선스 오픈소스로, YAML 또는 Python API로 LLM 기반 비정형 문서 파이프라인을 선언적으로 구성합니다. `map / reduce / filter / resolve` 등 의미론적 연산자가 LLM 호출을 오케스트레이션하고, MOAR 옵티마이저가 비용과 정확도를 함께 최적화합니다. Python ≥ 3.10, LLM API 키만 있으면 시작할 수 있습니다.
+세 결과가 모두 0이면 월 비용을 실제보다 낮게 계산한다. 금액과 근거 문장, 미정 여부를 다른 열에 저장하면 나중에 사람이 읽어야 할 문서만 추릴 수 있다.
+
+DocETL은 UC Berkeley EPIC Data Lab이 만든 MIT 라이선스 오픈소스로, YAML 또는 Python API로 LLM 기반 비정형 문서 파이프라인을 선언적으로 구성합니다. `map / reduce / filter / resolve` 등 의미론적 연산자가 LLM 호출을 오케스트레이션하고, MOAR 옵티마이저가 비용과 정확도를 함께 최적화합니다. Python ≥ 3.10, LLM API 키만 있으면 시작할 수 있습니다.
 
 ---
 

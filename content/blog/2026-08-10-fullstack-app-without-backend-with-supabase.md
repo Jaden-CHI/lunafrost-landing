@@ -1,14 +1,16 @@
 ---
-title: "Supabase로 백엔드 없이 풀스택 앱 만들기"
+title: "Supabase 할 일 앱에서 계정 간 데이터 분리하기"
 slug: "fullstack-app-without-backend-with-supabase"
 date: "2026-08-10"
 category: "App Dev"
 tags: ["Supabase", "풀스택", "백엔드리스", "PostgreSQL", "인증"]
-description: "Supabase를 활용해 별도의 백엔드 서버 없이 인증, 데이터베이스, 실시간 기능까지 갖춘 풀스택 앱을 구축하는 방법을 단계별로 알아봅니다."
+description: "공유 기기에서 A가 작성한 메모를 B가 보는 문제는 서버와 화면에서 따로 생긴다."
 cover: "/images/posts/fullstack-app-without-backend-with-supabase/data-servers.webp"
 published: true
+updated: "2026-12-22"
+related: signup-form-labels-and-error-feedback
 ---
-# Supabase로 백엔드 없이 풀스택 앱 만들기
+로그아웃 직후 이전 목록을 비우고 B의 요청 결과와 대조하자. 응답이 빈 배열인데도 A의 메모가 보이면 접근 정책을 고치기 전에 화면 캐시부터 확인할 일이다.
 
 "백엔드를 직접 짜야 한다"는 생각이 사이드 프로젝트의 발목을 잡은 경험, 한 번쯤 있지 않으신가요? Express 서버 세팅, 인증 로직 구현, DB 스키마 설계... 시작도 전에 지쳐버리는 그 느낌. Supabase는 바로 그 문제를 정면으로 해결합니다.
 

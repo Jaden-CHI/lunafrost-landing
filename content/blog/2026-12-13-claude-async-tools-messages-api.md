@@ -1,5 +1,5 @@
 ---
-title: 'Claude Async Tools: 에이전트 툴 호출이 비동기로 바뀐다'
+title: "Claude 비동기 도구의 응답 순서가 뒤집힐 때"
 slug: claude-async-tools-messages-api
 date: '2026-12-13'
 category: AI Tools
@@ -10,9 +10,7 @@ tags:
   - Async Tools
   - AI 에이전트
   - 툴 호출
-description: >-
-  2026년 12월 9일 Anthropic이 Messages API에 Async Tools를 정식 출시했습니다. 동기 블로킹 방식에서 비동기
-  방식으로 전환되는 프로토콜 변화와 개발자가 반드시 알아야 할 제약 사항을 정리합니다.
+description: "배송지 변경 전 견적 A와 변경 후 견적 B를 동시에 기다린다고 하자."
 cover: /images/posts/daily-2026-12-13/commons-84529171.webp
 published: true
 automated: true
@@ -37,8 +35,12 @@ coverCredit:
     href="https://www.flickr.com/people/47121680@N00">Jonathan Cutrer</a> from
     San Angelo, Texas, United States
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: genkit-dart-1-0-flutter-ai-agent
 ---
-> **TL;DR** — 2026년 12월 9일, Anthropic이 Messages API에 Async Tools를 GA(정식 출시)했다. Claude가 느린 툴 호출 결과를 기다리는 동안 멈추지 않고 다른 작업을 계속할 수 있게 된다. 기존 통합 코드의 툴 응답 방식이 바뀌므로 전환 전에 반드시 코드 검토가 필요하다.
+B가 먼저 끝났을 때 뒤늦은 A가 최종 금액을 덮으면 안 된다. 요청 번호뿐 아니라 주소 버전을 함께 비교하고 이전 결과는 이력으로만 남긴다.
+
+2026년 12월 9일, Anthropic이 Messages API에 Async Tools를 GA(정식 출시)했다. Claude가 느린 툴 호출 결과를 기다리는 동안 멈추지 않고 다른 작업을 계속할 수 있게 된다. 기존 통합 코드의 툴 응답 방식이 바뀌므로 전환 전에 반드시 코드 검토가 필요하다.
 
 ---
 

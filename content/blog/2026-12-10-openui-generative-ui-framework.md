@@ -1,5 +1,5 @@
 ---
-title: 'OpenUI: LLM이 텍스트 대신 인터랙티브 UI를 돌려주는 오픈소스 프레임워크'
+title: "OpenUI가 만든 주문 화면에서 금액을 검증하는 방법"
 slug: openui-generative-ui-framework
 date: '2026-12-10'
 category: App Dev
@@ -12,10 +12,7 @@ tags:
   - TypeScript
   - React
   - 스트리밍
-description: >-
-  thesysdev/openui는 LLM이 텍스트 대신 버튼·카드·폼 같은 인터랙티브 UI를 스트리밍으로 반환할 수 있도록 표준화하는 MIT
-  라이선스 풀스택 Generative UI 프레임워크입니다. React, Vue, Svelte, Angular를 지원하며 2026년 10월
-  1.0을 릴리스했습니다.
+description: "수량을 1개에서 3개로 바꾼 뒤 할인 입력란을 비워 본다."
 cover: /images/posts/daily-2026-12-10/commons-134006179.webp
 published: true
 automated: true
@@ -40,8 +37,12 @@ coverCredit:
     href="https://www.flickr.com/people/91261194@N06">Jernej Furman</a> from
     Slovenia
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: signup-form-labels-and-error-feedback
 ---
-> **TL;DR** `thesysdev/openui`는 LLM이 텍스트 대신 버튼·카드·폼·차트 같은 인터랙티브 UI를 스트리밍으로 반환할 수 있게 해주는 MIT 라이선스 Generative UI 프레임워크입니다. 자체 경량 직렬화 언어(OpenUI Lang)를 중심으로 React, Vue, Svelte, Angular 렌더러를 제공하며, 2026년 10월 15일 1.0을 릴리스했습니다. 2026-12-10 기준 GitHub 주간 트렌딩 1위(★22,074)를 기록했습니다.
+화면 합계와 서버가 계산한 합계가 다르면 결제를 계속하지 않고 다시 확인하게 한다. 예쁜 폼이 나왔다는 평가와 입력 변경 뒤에도 금액이 맞는다는 평가는 분리해야 한다.
+
+`thesysdev/openui`는 LLM이 텍스트 대신 버튼·카드·폼·차트 같은 인터랙티브 UI를 스트리밍으로 반환할 수 있게 해주는 MIT 라이선스 Generative UI 프레임워크입니다. 자체 경량 직렬화 언어(OpenUI Lang)를 중심으로 React, Vue, Svelte, Angular 렌더러를 제공하며, 2026년 10월 15일 1.0을 릴리스했습니다. 2026-12-10 기준 GitHub 주간 트렌딩 1위(★22,074)를 기록했습니다.
 
 ---
 

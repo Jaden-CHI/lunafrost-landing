@@ -20,9 +20,9 @@ export default function HomePage() {
       <Header />
       <main>
         <HeroSection />
-        <ImageRescalerSpotlight />
         <LatestArticles />
         <PortfolioCards />
+        <ImageRescalerSpotlight />
         <AboutSection />
         <Newsletter />
       </main>

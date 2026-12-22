@@ -1,5 +1,5 @@
 ---
-title: 'SwarmUI: 노코드 로컬 이미지·영상 생성 Web UI 완전 가이드'
+title: "SwarmUI에서 대기 시간과 생성 시간 나누기"
 slug: swarmui-local-image-video-generation-webui-guide
 date: '2026-11-20'
 category: AI Tools
@@ -14,9 +14,7 @@ tags:
   - Flux
   - 텍스트-투-이미지
   - 셀프호스트
-description: >-
-  ComfyUI를 백엔드로 삼아 폼 기반 UI만으로 로컬 이미지·영상을 생성하는 오픈소스 허브 SwarmUI의 구조, 지원 모델, 멀티-GPU
-  설계를 공식 자료 기반으로 정리했습니다.
+description: "작업 한 개를 보낸 뒤 같은 설정으로 네 개를 연속 요청한다."
 cover: /images/posts/daily-2026-11-20/commons-202599857.webp
 published: true
 automated: true
@@ -38,8 +36,12 @@ coverCredit:
   verifiedAt: '2026-11-20T05:41:11.045Z'
   originalArtist: 'Lizzy Ofusori, Tebogo Bokaba, and Siyabonga'
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: amuse-tensorstack-local-ai-studio-windows
 ---
-> **TL;DR** SwarmUI는 ComfyUI를 백엔드로 쓰면서 노드 연결 없이 폼 기반 UI만으로 이미지·영상을 생성할 수 있는 MIT 라이선스 무료 오픈소스 웹 인터페이스입니다. 멀티-GPU 작업 분배와 멀티-유저 계정을 하나의 설치로 지원하며, Flux·Wan·LTX-V·Krea 2 등 최신 모델을 빠르게 반영합니다.
+접수, 첫 생성 시작, 파일 저장 시각을 따로 적으면 마지막 요청이 느린 원인이 대기열인지 생성 자체인지 구분된다. 첫 실행 때만 발생하는 모델 로딩은 별도 행으로 남긴다.
+
+SwarmUI는 ComfyUI를 백엔드로 쓰면서 노드 연결 없이 폼 기반 UI만으로 이미지·영상을 생성할 수 있는 MIT 라이선스 무료 오픈소스 웹 인터페이스입니다. 멀티-GPU 작업 분배와 멀티-유저 계정을 하나의 설치로 지원하며, Flux·Wan·LTX-V·Krea 2 등 최신 모델을 빠르게 반영합니다.
 
 ---
 

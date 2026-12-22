@@ -1,5 +1,5 @@
 ---
-title: 'MiniMax H3 × FreeVideo: 소비자 GPU로 오디오-비디오 동시 생성'
+title: "MiniMax와 FreeVideo로 대화 장면을 나누는 방법"
 slug: minimax-h3-freevideo-local-audio-video
 date: '2026-11-24'
 category: Content
@@ -13,9 +13,7 @@ tags:
   - 소비자GPU
   - 텍스트-투-비디오
   - 스테레오오디오
-description: >-
-  MiniMax H3는 텍스트·키프레임 입력 하나로 비디오와 스테레오 오디오를 동시에 출력하는 오픈소스 모델이다. FreeVideo를 쓰면
-  VRAM 8GB 소비자 GPU에서도 로컬 실행이 가능하다. 공식 출처만으로 정리한 설치 전 필독 가이드.
+description: "두 사람이 번갈아 말하는 대본에서 화자가 바뀌는 지점과 화면이 전환되는 지점을 다르게 표시한다."
 cover: /images/posts/daily-2026-11-24/commons-167276435.webp
 published: true
 automated: true
@@ -41,9 +39,12 @@ coverCredit:
     <a href="//commons.wikimedia.org/wiki/User:The_Harvett_Vault"
     title="User:The Harvett Vault">Jayvee Enaguas (The Harvett Vault)</a></div>
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: voicestudio-local-voice-cloning-dubbing-mcp
 ---
-## TL;DR
+목소리가 다음 컷으로 이어지는 장면을 영상 길이에 맞춰 자르면 단어 뒷부분이 사라질 수 있다. 편집할 때는 양쪽 구간의 음성을 겹쳐 듣고 중복된 음절도 찾는다.
 
+## 핵심 내용
 - **MiniMax H3**는 2026-08-03 공개된 오픈 웨이트 영상 생성 모델로, 비디오와 스테레오 오디오를 **한 번의 추론**으로 동시 출력한다.
 - 최대 사양은 2K 해상도·15초·24FPS·32kHz 스테레오이며, 텍스트·첫/마지막 키프레임·참조 이미지/영상/오디오를 혼합 입력할 수 있다.
 - **FreeVideo**는 MiniMax H3를 VRAM 8GB·RAM 16GB 소비자 GPU에서 실행하는 Apache 2.0 오픈소스 추론 엔진이다.

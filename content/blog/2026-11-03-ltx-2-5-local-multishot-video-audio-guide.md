@@ -1,5 +1,5 @@
 ---
-title: 'LTX-2.5 완전 가이드: 로컬 멀티샷 영상·오디오 생성'
+title: "LTX 멀티샷 영상에서 컷 사이 연속성 확인하기"
 slug: ltx-2-5-local-multishot-video-audio-guide
 date: '2026-11-03'
 category: AI Tools
@@ -13,9 +13,7 @@ tags:
   - 멀티샷
   - 오디오생성
   - 파인튜닝
-description: >-
-  Lightricks가 2026년 8월 공개한 22B 오픈웨이트 모델 LTX-2.5로 ComfyUI에서 멀티샷 영상·오디오를 로컬 생성하는
-  방법을 1차 출처 기반으로 정리했습니다.
+description: "첫 장면 끝에서 왼손에 있던 컵이 다음 장면 시작에서 어느 손에 있는지 비교하자."
 cover: /images/posts/daily-2026-11-03/commons-134006119.webp
 published: true
 automated: true
@@ -40,8 +38,12 @@ coverCredit:
     href="https://www.flickr.com/people/91261194@N06">Jernej Furman</a> from
     Slovenia
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: wan-2-2-comfyui-local-ai-video-guide
 ---
-> **TL;DR** Lightricks가 2026년 8월 11일 공개한 LTX-2.5는 22B 파라미터 오픈웨이트 영상+오디오 모델이다. ComfyUI 공식 워크플로만으로 로컬 GPU에서 멀티샷 시퀀스, 4K HDR 클립, 텍스트-투-오디오를 한 번에 생성할 수 있다. 클라우드 API 없이 고화질 영상을 만들고 싶은 개발자·크리에이터에게 검토할 만한 선택지다.
+전체를 재생하면 지나치기 쉬운 오류다. 경계 양쪽의 정지 화면을 붙여 놓고 같은 소품, 위치, 빛 방향 중 무엇이 달라졌는지 기록하면 재생성할 컷이 좁혀진다.
+
+Lightricks가 2026년 8월 11일 공개한 LTX-2.5는 22B 파라미터 오픈웨이트 영상+오디오 모델이다. ComfyUI 공식 워크플로만으로 로컬 GPU에서 멀티샷 시퀀스, 4K HDR 클립, 텍스트-투-오디오를 한 번에 생성할 수 있다. 클라우드 API 없이 고화질 영상을 만들고 싶은 개발자·크리에이터에게 검토할 만한 선택지다.
 
 ---
 

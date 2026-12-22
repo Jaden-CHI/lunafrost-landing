@@ -1,14 +1,16 @@
 ---
-title: "브라우저가 대신 일한다 — 한국인 3명이 만든 AI 에이전트 브라우저 'Aside'"
+title: "Aside에 브라우저 작업을 맡기기 전 정할 경계"
 slug: "aside-ai-agent-browser"
 date: "2026-08-16"
 category: "Tech Trends"
 tags: ["기술동향", "AI 에이전트", "브라우저", "보안"]
-description: "API 연동 없이 로그인된 사이트를 사람처럼 직접 조작하는 크로미움 기반 AI 브라우저. 뭐가 다르고, 보안 담당자 눈에는 어떻게 보이는지 정리했다."
+description: "세 쇼핑몰의 배송비를 비교할 때에는 상품명과 배송지 조건, 확인 시각을 표 한 행에 묶는다."
 cover: "/covers/aside-agent-browser-benchmark.svg"
 published: true
+updated: "2026-12-22"
+related: browser-use-ai-agent-browser-automation
 ---
-# 브라우저가 대신 일한다 — 한국인 3명이 만든 AI 에이전트 브라우저 'Aside'
+로그인 뒤에만 보이는 금액은 0원이 아니라 미확인으로 둔다. 결제 없이도 결과를 원문과 맞춰 볼 수 있는 작업부터 시작하는 이유다.
 
 ## 탭 100개 켜놓고 일하는 사람들에게
 

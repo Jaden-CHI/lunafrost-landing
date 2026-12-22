@@ -12,7 +12,9 @@ Approved 2026-10-31. Audience: Korean developers and creators.
 | Sunday | updates | Significant model or platform changes |
 
 `scripts/blog-editorial.mjs` owns the executable schedule and research instructions.
-Manual `BLOG_TOPIC` overrides the lane. Publication time and daily duplicate guards are unchanged.
+Manual `BLOG_TOPIC` overrides the lane. The 09:00 KST schedule creates a proposal, not a live article. The workflow pushes only to a blog/draft-* branch. The PR is public on GitHub, and previews may be accessible. Never include private material. The published flag is prepared for the destination branch: merging is the manual approval and publication action. Do not enable auto-merge.
+
+Before merging, check primary sources, remove unsupported claims, test examples or label them as proposals, inspect the image and attribution, and check pending PRs for duplicate subjects, covers and dates. A provider outage can leave an empty cover: add the licensed file and attribution on the PR branch. Close rejected proposals without merging. Rerun tests against current main after edits.
 Failed days are not silently reassigned. Recovery is explicit; this is a target weekly mix, not a guarantee that seven posts will pass verification.
 
 ## Research Rules

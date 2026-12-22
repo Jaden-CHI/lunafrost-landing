@@ -1,5 +1,5 @@
 ---
-title: 'context-mode: AI 코딩 에이전트 컨텍스트 창 절약 도구'
+title: "context-mode로 줄인 로그에 첫 오류가 남았는지 확인하기"
 slug: context-mode-ai-coding-agent-context-window-saver
 date: '2026-12-14'
 category: AI Tools
@@ -11,7 +11,7 @@ tags:
   - SQLite
   - 개발 도구
   - 로컬 플러그인
-description: "context-mode가 긴 도구 출력을 로컬에 보관하고 필요한 내용을 찾는 방식과 압축 과정에서 첫 오류를 놓치지 않는지 평가하는 방법입니다."
+description: "이 사이트의 12월 22일 실행 로그 끝에는 종료 코드 1과 Node 버전 경고가 있었다."
 cover: /images/posts/daily-2026-12-14/commons-84529164.webp
 published: true
 automated: true
@@ -36,8 +36,12 @@ coverCredit:
     href="https://www.flickr.com/people/47121680@N00">Jonathan Cutrer</a> from
     San Angelo, Texas, United States
   changes: Resized and converted to WebP
+updated: "2026-12-22"
+related: gemini-4-argon-guide-1m-token-thinking-level
 ---
-> **TL;DR** `context-mode`는 AI 코딩 에이전트가 파일 읽기·명령 실행·웹 페이지 가져오기로 쌓아 올리는 대용량 툴 출력을 에이전트 컨텍스트 창 밖의 로컬 SQLite에 저장하는 플러그인입니다. Claude Code, Codex, Gemini CLI 등과 연동하는 도구로,, 무료·텔레메트리 없음·로컬 실행이 핵심입니다.
+앞쪽에는 공유 이미지 검색의 HTTP 429와 후보 소진 메시지가 있었다. 요약본으로 재시도 대상을 결정할 때는 마지막 경고보다 실패한 공급처와 작업 단계가 남았는지 본다.
+
+`context-mode`는 AI 코딩 에이전트가 파일 읽기·명령 실행·웹 페이지 가져오기로 쌓아 올리는 대용량 툴 출력을 에이전트 컨텍스트 창 밖의 로컬 SQLite에 저장하는 플러그인입니다. Claude Code, Codex, Gemini CLI 등과 연동하는 도구로,, 무료·텔레메트리 없음·로컬 실행이 핵심입니다.
 
 ---
 
