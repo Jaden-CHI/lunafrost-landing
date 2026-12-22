@@ -50,7 +50,7 @@ export default function AboutPage() {
             <p className="leading-relaxed" style={{ color: "var(--text-muted)" }}>
               이 사이트의 <Link className="underline" href="/blog/scheduled-blog-failure-recovery-checklist">발행 실패 기록</Link>처럼
               운영 과정에서 확인한 사실과 외부 문서를 바탕으로 제안한 검증 방법을 구분합니다.
-              조사와 초안 작성에는 AI를 사용합니다. 기존에는 자동 공개한 글도 있으며, 지금은 초안을 검토한 뒤 병합하는 방식으로 바꿨습니다.
+              조사와 초안 작성에는 AI를 사용합니다. 기존에는 자동 공개한 글도 있으며, 지금은 검토를 마친 글만 예약 발행하거나 직접 병합합니다.
               글의 예시 수치는 실측으로 표시하지 않는 한 설명을 위한 가정입니다. 오류를 발견하시면 글 주소와 재현 조건을 아래 이메일로 보내 주세요.
             </p>
           </section>

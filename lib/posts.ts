@@ -19,6 +19,7 @@ function parsePost(filename: string): BlogPost | null {
       title: data.title ?? "",
       slug: data.slug ?? filename.replace(/\.md$/, ""),
       date: data.date ? String(data.date) : "",
+      fieldNoteDate: data.fieldNoteDate,
       updated: data.updated,
       related: data.related,
       recoveredAt: data.recoveredAt,
@@ -37,7 +38,7 @@ export async function getBlogPosts(): Promise<BlogPost[]> {
     .filter((f) => f.endsWith(".md"))
     .map(parsePost)
     .filter((p): p is BlogPost => p !== null)
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    .sort((a, b) => (b.fieldNoteDate || b.date).localeCompare(a.fieldNoteDate || a.date));
 
   const seenSlugs = new Set<string>();
   const seenTitles = new Set<string>();

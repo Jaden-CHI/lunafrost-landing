@@ -4,6 +4,7 @@ export interface BlogPost {
   slug: string;
   date: string;
   updated?: string;
+  fieldNoteDate?: string;
   related?: string;
   recoveredAt?: string;
   automated?: boolean;

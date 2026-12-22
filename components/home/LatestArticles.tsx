@@ -44,7 +44,7 @@ function FeaturedArticleCard({ article }: { article: BlogPost }) {
           )}
           {article.date && (
             <span className="font-[family-name:var(--font-mono)] text-[10px]" style={{ color: 'var(--text-muted)' }}>
-              {formatDate(article.date)}
+              {article.fieldNoteDate && article.updated ? '수정 ' : ''}{formatDate(article.fieldNoteDate || article.date)}
             </span>
           )}
         </div>
@@ -87,7 +87,7 @@ function RecentArticleCard({ article }: { article: BlogPost }) {
           )}
           {article.date && (
             <span className="font-[family-name:var(--font-mono)] text-[10px]" style={{ color: 'var(--text-muted)' }}>
-              {formatDate(article.date)}
+              {article.fieldNoteDate && article.updated ? '수정 ' : ''}{formatDate(article.fieldNoteDate || article.date)}
             </span>
           )}
         </div>

@@ -55,7 +55,7 @@ export default function BlogCard({ post }: { post: BlogPost }) {
                 {post.category}
               </span>
             )}
-            {post.date && <time dateTime={post.date}>{formatDate(post.date)}</time>}
+            {post.date && <time dateTime={post.fieldNoteDate || post.date}>{post.fieldNoteDate && post.updated ? "수정 " : ""}{formatDate(post.fieldNoteDate || post.date)}</time>}
           </div>
 
           <h3
