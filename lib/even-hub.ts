@@ -21,6 +21,15 @@ export const evenHubApps = [
     previewAlt: "Glass Navi의 300m 앞 우회전 화살표와 경로 지도",
     links: [installGuide],
   },
+  {
+    id: "focusline",
+    title: "FocusLine",
+    description: "발표 대본을 안경에 한 줄씩 보여 줍니다. 목표 시간에 맞춰 자동으로 넘기거나, 발표자의 목소리를 따라 읽는 위치를 맞춥니다.",
+    note: "음성 따라가기 모드에만 개인 OpenAI 또는 Groq API 키가 필요합니다.",
+    tech: ["Even Realities G2", "텔레프롬프터", "음성 인식"],
+    previewAlt: "FocusLine이 발표자의 목소리에 맞춰 현재 읽는 줄을 강조하는 안경 화면",
+    links: [{ name: "FocusLine 소개", url: "https://focusline-phi.vercel.app/" }, installGuide],
+  },
 ].map((app) => ({
   ...app,
   status: "Even Hub 출시",

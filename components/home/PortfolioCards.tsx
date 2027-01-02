@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { StatusDot } from '@/components/ui/StatusDot';
 import { evenHubApps } from '@/lib/even-hub';
+import { webProjects } from '@/lib/web-projects';
 import { pangPangStores } from '@/lib/pangpang';
 
 type Status = 'running' | 'shipped' | 'wip';
@@ -197,7 +198,10 @@ function FeaturedCard({ project }: { project: typeof projects[0] }) {
   );
 }
 
-type SmallProject = Omit<typeof projects[number], 'id' | 'featured'> & { iconBackground?: string };
+type SmallProject = Omit<typeof projects[number], 'id' | 'featured'> & {
+  iconBackground?: string;
+  statusLabel?: string;
+};
 
 function SmallCard({ project, index }: { project: SmallProject; index: number }) {
   const linkProps = project.external
@@ -212,14 +216,14 @@ function SmallCard({ project, index }: { project: SmallProject; index: number })
     >
       <Link href={project.href} className="no-underline block h-full" {...linkProps}>
         <article
-          className="pf-card border h-full flex flex-col p-5 sm:p-8"
+          className="pf-card @container border h-full flex flex-col p-5 sm:p-8"
           style={{
             borderColor: 'var(--border)',
             background: 'var(--surface)',
             backdropFilter: 'blur(12px)',
           }}
         >
-          <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-4 gap-3">
+          <div className="flex flex-col @min-[320px]:flex-row @min-[320px]:justify-between @min-[320px]:items-start mb-4 gap-3">
             <div className="flex min-w-0 items-start gap-3">
               {'icon' in project && project.icon ? (
                 <Image
@@ -246,7 +250,7 @@ function SmallCard({ project, index }: { project: SmallProject; index: number })
                 </h3>
               </div>
             </div>
-            <StatusDot status={project.status} />
+            <StatusDot status={project.status} label={project.statusLabel} />
           </div>
 
           <p className="text-sm leading-relaxed flex-grow mb-6" style={{ color: 'var(--text-muted)' }}>
@@ -320,6 +324,23 @@ export default function PortfolioCards() {
         ))}
       </div>
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
+        {webProjects.map((project, index) => (
+          <SmallCard
+            key={project.id}
+            index={index}
+            project={{
+              ...project,
+              status: 'shipped',
+              statusLabel: project.status,
+              href: project.links[0].url,
+              linkLabel: project.links[0].name,
+              external: true,
+              isAI: true,
+            }}
+          />
+        ))}
+      </div>
+      <div className="mt-6 grid gap-6 lg:grid-cols-3">
         {evenHubApps.map((app, index) => (
           <SmallCard
             key={app.id}

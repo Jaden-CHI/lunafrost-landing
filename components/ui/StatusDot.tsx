@@ -4,7 +4,7 @@ const STATUS_CONFIG = {
   wip:     { dot: 'status-wip',     color: '#f5c98a', label: '개발 중' },
 } as const;
 
-export function StatusDot({ status }: { status: keyof typeof STATUS_CONFIG }) {
+export function StatusDot({ status, label }: { status: keyof typeof STATUS_CONFIG; label?: string }) {
   const cfg = STATUS_CONFIG[status];
   return (
     <span
@@ -12,7 +12,7 @@ export function StatusDot({ status }: { status: keyof typeof STATUS_CONFIG }) {
       style={{ color: cfg.color }}
     >
       <span className={`status-dot ${cfg.dot}`} />
-      {cfg.label}
+      {label ?? cfg.label}
     </span>
   );
 }

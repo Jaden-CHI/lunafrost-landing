@@ -1,6 +1,7 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { evenHubApps } from "@/lib/even-hub";
+import { webProjects } from "@/lib/web-projects";
 import { pangPangStores } from "@/lib/pangpang";
 import Image from "next/image";
 import type { Metadata } from "next";
@@ -113,6 +114,7 @@ const projects: Project[] = [
     ],
     icon: "/pangpangdefense-icon.png",
   },
+  ...webProjects,
   ...evenHubApps,
   {
     title: "사이 (Saitable)",
@@ -184,15 +186,15 @@ export default function AppsPage() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-6 gap-8">
           {projects.map((project) => (
             <div
               key={project.title}
               id={project.id}
-              className={`scroll-mt-28 p-5 sm:p-8 rounded-lg border ${project.preview ? "flex flex-col" : ""}`}
+              className={`scroll-mt-28 rounded-lg border p-5 ${project.preview ? "flex flex-col md:col-span-6 lg:col-span-2 xl:p-6" : "md:col-span-3 sm:p-8"}`}
               style={{ borderColor: "var(--border)", background: "var(--surface)" }}
             >
-              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
+              <div className={`flex flex-col gap-3 mb-4 ${project.preview ? "" : "sm:flex-row sm:items-start sm:justify-between"}`}>
                 <div className="flex min-w-0 items-center gap-3">
                   {project.icon ? (
                     <Image
@@ -234,7 +236,7 @@ export default function AppsPage() {
                   width={576}
                   height={288}
                   unoptimized
-                  className="mb-5 w-full rounded-lg bg-black"
+                  className="mx-auto mb-5 w-full max-w-[576px] rounded-lg bg-black"
                 />
               )}
 
