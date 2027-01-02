@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
 import { StatusDot } from '@/components/ui/StatusDot';
+import { evenHubApps } from '@/lib/even-hub';
 import { pangPangStores } from '@/lib/pangpang';
 
 type Status = 'running' | 'shipped' | 'wip';
@@ -196,7 +197,9 @@ function FeaturedCard({ project }: { project: typeof projects[0] }) {
   );
 }
 
-function SmallCard({ project, index }: { project: typeof projects[0]; index: number }) {
+type SmallProject = Omit<typeof projects[number], 'id' | 'featured'> & { iconBackground?: string };
+
+function SmallCard({ project, index }: { project: SmallProject; index: number }) {
   const linkProps = project.external
     ? { target: '_blank', rel: 'noopener noreferrer' }
     : {};
@@ -224,8 +227,8 @@ function SmallCard({ project, index }: { project: typeof projects[0]; index: num
                   alt={`${project.title} icon`}
                   width={44}
                   height={44}
-                  className="rounded-xl border"
-                  style={{ borderColor: 'var(--border)' }}
+                  className="h-11 w-11 shrink-0 rounded-xl border object-scale-down"
+                  style={{ borderColor: 'var(--border)', background: project.iconBackground }}
                 />
               ) : null}
               <div className="min-w-0 space-y-0.5">
@@ -314,6 +317,22 @@ export default function PortfolioCards() {
         <FeaturedCard project={featured} />
         {others.map((p, i) => (
           <SmallCard key={p.id} project={p} index={i} />
+        ))}
+      </div>
+      <div className="mt-6 grid gap-6 lg:grid-cols-2">
+        {evenHubApps.map((app, index) => (
+          <SmallCard
+            key={app.id}
+            index={index}
+            project={{
+              ...app,
+              category: 'SMART GLASSES · EVEN HUB',
+              status: 'shipped',
+              href: `/apps#${app.id}`,
+              linkLabel: '안경 화면과 설치 안내 보기',
+              isAI: false,
+            }}
+          />
         ))}
       </div>
     </section>

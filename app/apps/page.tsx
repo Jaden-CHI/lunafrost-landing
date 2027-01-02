@@ -1,5 +1,6 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { evenHubApps } from "@/lib/even-hub";
 import { pangPangStores } from "@/lib/pangpang";
 import Image from "next/image";
 import type { Metadata } from "next";
@@ -7,10 +8,14 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "https://moonyth.app/apps" },
   title: "Apps & Projects",
-  description: "모바일 앱, 브라우저 확장 프로그램, 웹 플랫폼 및 구축 프로젝트 쇼케이스",
+  description: "모바일 앱, Even Realities G2 스마트 안경 앱, 브라우저 확장 프로그램, 웹 플랫폼 및 구축 프로젝트 쇼케이스",
 };
 
 interface Project {
+  id?: string;
+  preview?: string;
+  previewAlt?: string;
+  note?: string;
   title: string;
   description: string;
   tech: string[];
@@ -108,6 +113,7 @@ const projects: Project[] = [
     ],
     icon: "/pangpangdefense-icon.png",
   },
+  ...evenHubApps,
   {
     title: "사이 (Saitable)",
     description: "장기, 오목, 체스를 한곳에서 가볍게 즐기는 온라인 보드게임 라운지. 한 수의 여유를 위한 웹서비스입니다.",
@@ -174,7 +180,7 @@ export default function AppsPage() {
             Apps & Projects
           </h1>
           <p style={{ color: "var(--text-muted)" }}>
-            iOS·Android 앱, 브라우저 확장 프로그램, 웹서비스와 비즈니스 플랫폼 구축 프로젝트
+            iOS·Android 앱, 스마트 안경 앱, 브라우저 확장 프로그램, 웹서비스와 비즈니스 플랫폼 구축 프로젝트
           </p>
         </div>
 
@@ -182,7 +188,8 @@ export default function AppsPage() {
           {projects.map((project) => (
             <div
               key={project.title}
-              className="p-5 sm:p-8 rounded-lg border"
+              id={project.id}
+              className={`scroll-mt-28 p-5 sm:p-8 rounded-lg border ${project.preview ? "flex flex-col" : ""}`}
               style={{ borderColor: "var(--border)", background: "var(--surface)" }}
             >
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
@@ -193,7 +200,7 @@ export default function AppsPage() {
                       alt={`${project.title} icon`}
                       width={48}
                       height={48}
-                      className="h-12 w-12 shrink-0 rounded-xl border object-contain p-1"
+                      className={`h-12 w-12 shrink-0 rounded-xl border p-1 ${project.preview ? "object-scale-down" : "object-contain"}`}
                       style={{ borderColor: "var(--border)", background: project.iconBackground ?? "#fff" }}
                     />
                   ) : (
@@ -220,8 +227,20 @@ export default function AppsPage() {
                 </span>
               </div>
 
+              {project.preview && (
+                <Image
+                  src={project.preview}
+                  alt={project.previewAlt ?? ""}
+                  width={576}
+                  height={288}
+                  unoptimized
+                  className="mb-5 w-full rounded-lg bg-black"
+                />
+              )}
+
               <p className="text-sm leading-relaxed mb-6" style={{ color: "var(--text-muted)" }}>
                 {project.description}
+                {project.note && <span className="block mt-1">{project.note}</span>}
               </p>
 
               <div className="flex flex-wrap gap-2 mb-6">
@@ -236,7 +255,7 @@ export default function AppsPage() {
                 ))}
               </div>
 
-              <div className="flex gap-4 flex-wrap">
+              <div className="mt-auto flex gap-4 flex-wrap">
                 {project.links.map((link) => (
                   <a
                     key={link.name}
