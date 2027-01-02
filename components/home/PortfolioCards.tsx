@@ -205,7 +205,7 @@ type SmallProject = Omit<typeof projects[number], 'id' | 'featured'> & {
 
 function SmallCard({ project, index }: { project: SmallProject; index: number }) {
   const linkProps = project.external
-    ? { target: '_blank', rel: 'noopener noreferrer' }
+    ? { target: '_blank', rel: 'noopener noreferrer', prefetch: false }
     : {};
   return (
     <motion.div
