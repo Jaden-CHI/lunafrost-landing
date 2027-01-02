@@ -1,5 +1,6 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { pangPangStores } from "@/lib/pangpang";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -55,10 +56,20 @@ export default function PangPangDefenseSupportPage() {
         <div className="pb-4 mb-8" style={{ borderBottom: "3px solid var(--tertiary)" }} />
 
         <div className="space-y-10" style={{ color: "var(--text-muted)" }}>
-          <p className="leading-relaxed">
-            귀여운 동물 블록을 맞춰 하늘에서 내려오는 외계인을 막는 퍼즐 디펜스 게임입니다.
-            적 바로 옆에서 같은 동물 3개를 맞춰 공격하고, 특수 블록과 아이템으로 20개 스테이지의 성을 지켜 보세요.
-          </p>
+          <div>
+            <p className="leading-relaxed">
+              팡팡 디펜스가 App Store에 출시되었습니다. 적 바로 옆에서 같은 동물 블록 3개를 맞춰
+              외계인을 공격하고, 특수 블록과 아이템으로 성을 지켜 보세요.
+            </p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a href={pangPangStores.appStore} className="cta-primary text-sm font-semibold">
+                App Store에서 받기
+              </a>
+              <a href={pangPangStores.googlePlay} className="cta-secondary text-sm font-semibold">
+                Google Play에서 받기
+              </a>
+            </div>
+          </div>
 
           <div className="w-10 h-px opacity-30" style={{ background: "var(--border)" }} />
 

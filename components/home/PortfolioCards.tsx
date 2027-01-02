@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
 import { StatusDot } from '@/components/ui/StatusDot';
+import { pangPangStores } from '@/lib/pangpang';
 
 type Status = 'running' | 'shipped' | 'wip';
 
@@ -106,6 +107,20 @@ const projects = [
     external: true,
     isAI: false,
     icon: '/fishinghwindy-logo-thumb.png',
+  },
+  {
+    id: 10,
+    featured: false,
+    title: '팡팡 디펜스',
+    category: 'GAME · APP STORE',
+    description: '같은 동물 블록 3개를 맞춰 외계인으로부터 성을 지키는 퍼즐 게임입니다. 이제 iPhone에서도 광고와 인앱 결제 없이 즐길 수 있습니다.',
+    tech: ['iOS', 'Android', 'Match 3'],
+    status: 'shipped' as Status,
+    href: pangPangStores.appStore,
+    linkLabel: 'App Store에서 보기',
+    external: true,
+    isAI: false,
+    icon: '/pangpangdefense-icon.png',
   },
 ];
 
@@ -255,7 +270,7 @@ function SmallCard({ project, index }: { project: typeof projects[0]; index: num
             className="font-[family-name:var(--font-mono)] text-[10px] uppercase tracking-[0.12em]"
             style={{ color: 'var(--tertiary)' }}
           >
-            자세히 보기 →
+            {project.linkLabel ?? '자세히 보기'} →
           </span>
         </article>
       </Link>

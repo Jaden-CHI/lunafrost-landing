@@ -1,5 +1,6 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { pangPangStores } from "@/lib/pangpang";
 import Image from "next/image";
 import type { Metadata } from "next";
 
@@ -101,7 +102,8 @@ const projects: Project[] = [
     tech: ["iOS", "Android", "Capacitor", "Offline Game"],
     status: "iOS/Android 출시",
     links: [
-      { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.pangpangdefense" },
+      { name: "App Store", url: pangPangStores.appStore },
+      { name: "Google Play", url: pangPangStores.googlePlay },
       { name: "게임 지원", url: "/pangpangdefense" },
     ],
     icon: "/pangpangdefense-icon.png",
